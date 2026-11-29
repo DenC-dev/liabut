@@ -744,3 +744,15 @@ Written after E16 and the earlier exploratory results had been inspected. This a
 - **E16 correction.** The original script aligned the first phonetic variant for every token and therefore coded the *ma-p token as `p`. The script now uses the phonological /b/ form for this target; `derived/alcantara2015_idate/tokens.csv` and the E16 audit output are corrected. The other 16 aligned entries were checked; no other first-variant mismatch changed an aligned PMP target.
 - **Effect on the existing analysis.** None of E16's eleven binary character codings changes: *ma-p is a separate target from plain *p and *b. The existing `p_lenited=1` coding still rests on two other Idaté tokens (*panaq > `ana` ‘shoot’; *əpat > `at` ‘four’). No tree, support value, or C1 verdict was recomputed.
 - **Scope.** The new source audits and correction are documented in `results/literature/ferreira2005_idate_dictionary_audit.md` and `results/literature/alcantara2015_allophony_token_audit.md`. The classification question C1 remains unresolved; the *ma-p item is not diagnostic because similar *ma-p > b reflexes occur outside the focal group and the lexical item's inheritance versus contact status is unsettled.
+
+
+### Addendum 16 (2026-11-29, post hoc): locality control for Ferreira (2005)
+
+The source audit established that Ferreira (2005) describes Laclubar, not the Cribas locality represented by the focal D1 lect `idat1237-cribas`.
+
+- Ferreira's introduction lists Laclubar's six sucos: Batara, Fatumakerek, Funar, Manelima, Orlalan and Sananain.
+- Timor-Leste's 2003 administrative list places Cribas under Manatuto-Vila, separately from the Laclubar post; the six Laclubar sucos match Ferreira's list.
+- **Interpretation.** Ferreira's exact matches with D1 (for example `at`, `hitu`, `butin`) are cross-locality corroborations. Differences in other forms may be dialectal, orthographic or elicitation differences; they are not automatically errors or chronological changes.
+- **Data handling.** Ferreira's forms are not merged into the Cribas lect. Laclubar is a candidate separate Idaté lect. A future analysis may add it as a separate taxon only after a sufficiently broad, standardized concept crosswalk and a review of the source's permission terms.
+- **Effect.** No D1 matrix, tree, support value or C1 verdict changes. C1 remains unresolved.
+
