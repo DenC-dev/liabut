@@ -8,11 +8,21 @@ Luísa Ferreira, *Ma Ta Su’ar Idate, Mai Ita Koalia Idate*. Timor Loro Sa’e-
 
 The book identifies Laclubar as its speech community and describes Idaté as a language used in daily life alongside Tetun. The author says some forms in the language were not fully known to her and invites comments and corrections. The volume contains a basic word list (pp. 1–12), grammar and example sentences (pp. 13–26), and an alphabetical Idaté–Tetun–English vocabulary (pp. 27–39). It marks some Portuguese-origin words with (P).
 
+## Locality control: Laclubar is not the D1 Cribas locality
+
+Ferreira's introduction identifies the speech community as Laclubar and lists six sucos: Batara, Fatumakerek, Funar, Manelima, Orlalan and Sananain. The D1 lect used in the main analysis is explicitly `idat1237-cribas`. Timor-Leste's administrative records list Cribas under Manatuto-Vila, separately from the Laclubar post, whose six sucos match Ferreira's list (Jornal da República, 13 June 2003; see https://www.mj.gov.tl/jornal/?q=node%2F5031). Thus Ferreira's source is not a second transcription of the same Cribas variety: it is a Laclubar locality sample.
+
+This changes how the crosswalk should be interpreted:
+
+- Exact matches such as `at`, `hitu` and `butin` are cross-locality corroborations.
+- Differences such as `wer` vs `we`, `talinan` vs `talinar`, `nean` vs `near`, and `yibar` vs `ibar` may reflect locality-level variation, orthographic practice, or elicitation differences; they must not automatically be treated as errors or chronological change.
+- Ferreira's forms should **not** be merged into the Cribas D1 lect. If a larger, standardized crosswalk can be assembled with permission, Laclubar should be treated as a separate candidate lect and tested against Cribas as an intra-Idaté comparison.
+
 ## Why this matters to Liabut
 
 The repository's D1 Idaté lect (`idat1237-cribas`) currently has 149 form rows, all attributed to `dawson14`. Ferreira is an independently authored 2005 Laclubar source, predating Dawson's 2014 survey. It therefore provides a second published witness for Idaté lexical forms and a way to check whether some apparent forms or sound correspondences are collector-specific.
 
-This is not yet a new phylogenetic result. The dictionary is not a standardized 152-item word list, uses its own orthography, contains compounds and phrases, and has no IPA or full phonological explanation. Its entries must be mapped by meaning and compared form-by-form; dictionary items must not be added as independent cognate judgements.
+This is not yet a new phylogenetic result. The dictionary is not a standardized 152-item word list, uses its own orthography, contains compounds and phrases, and has no IPA or full phonological explanation. It also represents Laclubar rather than the Cribas D1 locality, so it must not be pooled into that lect. Its entries must be mapped by meaning and compared form-by-form; dictionary items must not be added as independent cognate judgements.
 
 ## Targeted cross-check against D1
 
