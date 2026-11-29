@@ -105,6 +105,6 @@
   "scope": "All 17 lexical entries represented in the 41-token E16 table were checked for a first-phonetic-variant versus phonological mismatch at an aligned target; this is the only mismatch affecting a coded PMP target.",
   "effect": "No change to E16's 11-character binary coding: ma-p is not the plain p or b target in the character set.",
   "corroborating_source": "Ferreira (2005:4) independently lists Idaté butin 'white' alongside Tetun mutin; Ferreira (2005:1) also lists at 'four' and hitu 'seven'.",
-  "interpretation": "The corrected white token is a candidate *ma-p > b reflex, not a plain *p retention. It remains excluded from the primary lexical matrix because the repository flags it as an Indonesian/Tetun lookalike; inheritance versus contact is unresolved."
+  "interpretation": "The corrected white token is a candidate *ma-p > b reflex, not a plain *p retention. The Indonesian-loan screen excludes it from the primary matrix as resembling putih; a separate Tetun-lookalike sensitivity screen flags it but records a probably inherited *ma-p > b versus Tetun m analysis. The competing interpretations remain unresolved."
  }
 }
