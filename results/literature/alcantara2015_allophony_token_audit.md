@@ -4,7 +4,7 @@
 
 ## Primary evidence
 
-Alcantara (2015), printed p. 142 (USP PDF pp. 67–68), identifies /b/ as the phoneme and [p] as a sociolinguistically conditioned allophone. She reports [p] in word-initial position and less often intervocalically, with variation associated with speaker age and education. She gives the variants [ˈputin] ~ [ˈbutin] ‘white’ but the phonological representation is /ˈbutin/.
+Alcantara (2015), printed p. 142 (USP PDF pp. 67–68), identifies /b/ as the phoneme and [p] as a sociolinguistically conditioned allophone. She reports [p] in word-initial position and less often intervocalically, with variation associated with speaker age and education. She gives the variants [ˈputin] ~ [ˈbutin] ‘white’ but the phonological representation is /ˈbutin/. Ferreira (2005:4) independently lists Idaté `butin` ‘white’ alongside Tetun `mutin`, corroborating the lexical form and the underlying /b/ reading.
 
 Source: https://teses.usp.br/teses/disponiveis/8/8139/tde-11052015-171431/publico/2015_MaressaXavierAlcantara_VCorr.pdf
 
@@ -27,7 +27,7 @@ The script now uses the phonological transcription for the `ma-p` target and pre
 
 This correction **does not change E16's existing 11-character binary coding**. The `ma-p` token is not the plain `p` target used for `p_lenited`, nor the `b` target used for `b_lenited`. E16's Idaté `p_lenited=1` remains based on two separate *p tokens that both have zero reflexes in the selected forms. The corrected row should not be cited as evidence that Idaté retains inherited *p.
 
-The important methodological result is that surface [p] in Idaté cannot be treated as a direct inherited *p reflex without checking the phonological representation and the speaker-conditioned variation. The corrected token audit is recorded in `results/literature/e16_alcantara_idate.json`. Any future expansion of the Idaté dataset must preserve both phonetic variants and underlying phonological analysis.
+The important methodological result is that surface [p] in Idaté cannot be treated as a direct inherited *p reflex without checking the phonological representation and the speaker-conditioned variation. The Ferreira dictionary provides an earlier independent attestation of the same /b/-initial lexical form, although the word remains excluded from the primary matrix as a possible Indonesian/Tetun lookalike. The corrected token audit is recorded in `results/literature/e16_alcantara_idate.json`. Any future expansion of the Idaté dataset must preserve both phonetic variants and underlying phonological analysis.
 
 ## Scope and limitations
 
