@@ -21,7 +21,7 @@ Seq,Concept,PMP,Index,Target,Position,Form,Reflex,Class,NED
 59,to come,maRi,0,m,initial,ma,m,m,0.5
 59,to come,maRi,2,R,medial,ma,-,∅,0.5
 74,white,maputiq,0,m,initial,putin,-,∅,0.429
-74,white,maputiq,2,ma-p,medial,putin,p,p,0.429
+74,white,maputiq,2,ma-p,medial,butin,b,labial stop,0.429
 74,white,maputiq,4,t,medial,putin,t,coronal stop,0.429
 74,white,maputiq,6,q,final,putin,n,n,0.429
 135,louse,kutu,0,k,initial,utu,-,∅,0.25
