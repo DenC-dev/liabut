@@ -10,6 +10,22 @@ This scan looked for research on Timor's languages that Liabut had not yet used.
 
 Two findings could be tested, and were (Addendum 5, E13 and E14, both post hoc). The rest is context for the report, or material for future work.
 
+## Addendum — 29 November 2026
+
+### Newly audited Idaté primary sources
+
+- **Ferreira (2005), *Ma Ta Su’ar Idate, Mai Ita Koalia Idate*.** A digitised 39-page Laclubar Idaté–Tetun–English dictionary has been located. It supplies an additional lexical witness, but it is not a standardized comparative list and has no open redistribution licence. A form-by-form comparison with the 149-row D1 Idaté lect is documented in `results/literature/ferreira2005_idate_dictionary_audit.md`.
+- **Alcantara (2015), phonetic versus phonological coding.** The thesis reports an 800-word, 420-sentence corpus collected with 73 speakers, but Appendix 2 contains 184 examples rather than the full corpus. It explicitly analyzes /b/ as a phoneme with sociolinguistically conditioned [p] variation (age and education are reported factors); for ‘white’, the surface variants [putin]~[butin] are analyzed phonologically as /butin/ (p. 142). The previous E16 tokenization used the first phonetic variant and therefore incorrectly labeled the *ma-p token as p. The source script and token table now use the underlying /b/ for this target. This correction does not change E16's 11-character binary coding, because *ma-p is not the plain *p character. Full audit: `results/literature/alcantara2015_allophony_token_audit.md`.
+- **dos Santos (2006), *Dialetu idaté*.** Alcantara's bibliography identifies this as an undergraduate thesis at Universidade Timor Lorosa’e. It is a potentially important earlier Idaté description, but no complete copy has yet been located. The author appears to have published a related Tetum-language historical/cultural essay, “Lian Idate” (2010), on his blog; that essay is not a substitute for the 2006 thesis.
+- **Albuquerque (2014), *A língua portuguesa em Timor-Leste: uma abordagem ecolinguística*.** This University of Brasília doctoral thesis, p. 98 n. 37, says Hull's 2001a/2004 historical-comparative studies contain analytical errors and limitations in data presentation, while acknowledging their importance. The note does not enumerate the errors, so it is a warning to audit Hull's underlying arguments, not evidence that any particular Liabut coding is wrong.
+
+### New source leads and access
+
+- Ferreira (2005) scan: https://vici.marianklamer.org/uploads/1/2/4/7/124768088/ferreira_2005_idate_dictionary-ocr.pdf
+- Alcantara (2015) USP thesis: https://teses.usp.br/teses/disponiveis/8/8139/tde-11052015-171431/publico/2015_MaressaXavierAlcantara_VCorr.pdf
+- dos Santos (2006) is cited in Alcantara's bibliography and in the selected bibliography of Timor-Leste languages; access remains unresolved.
+- Albuquerque (2014) thesis: https://repositorio.unb.br/bitstream/10482/36180/1/2014_DaviBorgesdeAlbuquerque.pdf
+
 ## What bears on Liabut's questions
 
 ### Older classifications that already grouped Idaté-Lakalei with Central Timor
@@ -836,7 +852,7 @@ No new analysis. A check of every dataset, coding, script output and document fo
 
 ## Not yet used, and worth getting
 
-- **Alcantara's full corpus.** It has 800 words and 420 sentences, of which only 184 forms are published. The full corpus would give enough Idaté *ŋ, *j, *k and *d words to code every character.
+- **Alcantara's full corpus.** The thesis describes 800 words and 420 sentences collected with 73 speakers, but Appendix 2 publishes only the 184 examples used in the dissertation. The underlying corpus/recordings were not located as an open download. These 184 forms are already transcribed in `derived/alcantara2015_idate/`; a further data request or permission-based access would be needed to obtain the full corpus.
 - **Purwa et al. (1994).** *Struktur bahasa Idate*: an Indonesian-era grammar, and the source of ASJP's Idaté list.
 - **Mandaru, Haan and Liufeto (1998).** *Morfologi dan sintaksis bahasa Kemak*, from the same national language centre. Both are probably in the Indonesian ministry's repository (repositori.kemendikdasmen.go.id), but that site blocks automated access, so they have to be downloaded by hand.
 - **Capell's Galoli notes.** Typed phrase lists and a draft paper, "Galoli: a language of Portuguese Timor" (PARADISEC, series TGAL).
@@ -856,6 +872,9 @@ No new analysis. A check of every dataset, coding, script output and document fo
 - Albuquerque, Davi Borges de. 2009. Pré-história, história e contatos lingüísticos em Timor Leste. *Domínios de Lingu@gem* 3(2): 75–93.
 - Albuquerque, Davi Borges de. 2010. As línguas do Timor Leste: perspectivas e prospectivas. *Língua e Literatura* 27: 313–335.
 - Alcantara, Maressa Xavier. 2015. *Descrição fonética e fonológica da língua idaté do Timor Leste*. MA thesis, Universidade de São Paulo. doi:10.11606/D.8.2014.tde-11052015-171431.
+- Albuquerque, Davi Borges de. 2014. *A língua portuguesa em Timor-Leste: uma abordagem ecolinguística*. PhD thesis, Universidade de Brasília.
+- dos Santos, Hercu Pereira. 2006. *Dialetu idaté*. Undergraduate thesis, Universidade Timor Lorosa’e.
+- Ferreira, Luísa. 2005. *Ma Ta Su’ar Idate, Mai Ita Koalia Idate*. Timor Loro Sa’e-Nippon Culture Center.
 - Capell, Arthur. 1944. Peoples and languages of Timor. *Oceania* 14(4): 311–337.
 - Carvalho (2001), as cited in J. Fogaça (2015); not seen.
 - Donohue, Mark and Charles E. Grimes. 2008. Yet more on the position of the languages of eastern Indonesia and East Timor. *Oceanic Linguistics* 47(1): 114–158.
