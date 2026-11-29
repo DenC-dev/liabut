@@ -21,13 +21,13 @@ The affected row in `derived/alcantara2015_idate/tokens.csv` was therefore incor
 | Reflex | `p` | `b` |
 | Class | `p` | `labial stop` |
 
-The script now uses the phonological transcription for the `ma-p` target and preserves the phonetic transcription for other targets, because the phonological transcription suppresses glottalization that is relevant to the separate *k > ʔ check. This is a narrowly scoped correction, not a general replacement of phonetic data with phonological data.
+The script now uses the phonological transcription for the `ma-p` target and preserves the phonetic transcription for other targets, because the phonological transcription suppresses glottalization that is relevant to the separate *k > ʔ check. A cross-check of all 17 lexical entries represented in the 41-token E16 table found this to be the only first-phonetic-variant/phonological mismatch that changes an aligned PMP consonant target. Entries 5 and 170 also show [b]~[β]~[p] variation, but their first variant is [b], matching the underlying /b/. This is a narrowly scoped correction, not a general replacement of phonetic data with phonological data.
 
 ## Effect on results
 
 This correction **does not change E16's existing 11-character binary coding**. The `ma-p` token is not the plain `p` target used for `p_lenited`, nor the `b` target used for `b_lenited`. E16's Idaté `p_lenited=1` remains based on two separate *p tokens that both have zero reflexes in the selected forms. The corrected row should not be cited as evidence that Idaté retains inherited *p.
 
-The important methodological result is that surface [p] in Idaté cannot be treated as a direct inherited *p reflex without checking the phonological representation and the speaker-conditioned variation. Any future expansion of the Idaté dataset must preserve both phonetic variants and underlying phonological analysis.
+The important methodological result is that surface [p] in Idaté cannot be treated as a direct inherited *p reflex without checking the phonological representation and the speaker-conditioned variation. The corrected token audit is recorded in `results/literature/e16_alcantara_idate.json`. Any future expansion of the Idaté dataset must preserve both phonetic variants and underlying phonological analysis.
 
 ## Scope and limitations
 
