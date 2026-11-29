@@ -15,6 +15,7 @@ Every dataset Liabut uses, where it came from, the exact version, its licence, a
 | Concepticon, Leipzig-Jakarta list (Tadmor 2009) | `data/screen/leipzig_jakarta_tadmor2009.tsv` | CC BY 4.0 | Stable concepts |
 | Grimes and Edwards (2026), *The Austronesian languages of eastern Indonesia and Timor-Leste* | Language Science Press, LaTeX source `langsci/526` commit `9169a5c` (2026-03-18) | CC BY 4.0 | Classification and comparative tables, re-released as data in `derived/ge2026_tables/` under the same licence |
 | Alcantara (2015), MA thesis, Universidade de São Paulo | 184 forms transcribed from the thesis | Author's data, not covered by this repository's licence | E16 only; reproduced for research with attribution |
+| Ferreira, Luísa (2005), *Ma Ta Su’ar Idate, Mai Ita Koalia Idate* | 39-page Idaté–Tetun–English dictionary, Laclubar; digitised OCR copy located | © Timor Loro Sa’e-Nippon Culture Center; no open redistribution licence located | Source audit only; not yet included in D1 or phylogenetic analyses; see `results/literature/ferreira2005_idate_dictionary_audit.md` |
 | Natural Earth | 10m land and boundaries | Public domain | Maps |
 | Alegreya, Gentium Book Plus | `paper/fonts/` | SIL Open Font License 1.1 | Paper and website |
 
@@ -24,7 +25,7 @@ LexiRumah compiles lists from many collectors; the `Source` column of `data/d1/f
 
 ## What is not available
 
-- **Fuller lists for Idaté and Lakalei.** Grimes and Edwards (2026, Appendix A) give the same surveys (Klamer 2002; Dawson 2014) plus Ferreira (2005) as their sources for these two languages; their 494-item word list (Appendix D) is a questionnaire, not a collected dataset. Their appendices on DataverseNO (doi:10.18710/3CT9RO, CC BY-NC 4.0) contain the language list and the questionnaire only.
+- **Fuller lists for Idaté and Lakalei remain unavailable as machine-readable, standardized comparative datasets.** A digitised copy of Ferreira's (2005) 39-page Laclubar Idaté dictionary has now been located and audited (see `results/literature/ferreira2005_idate_dictionary_audit.md`). It is a valuable additional lexical source, but it is not a standardized 152-item list and its copyright does not permit assuming open redistribution. Grimes and Edwards (2026, Appendix A) cite Klamer (2002), Dawson (2014) and Ferreira (2005) for these languages; their 494-item word list (Appendix D) is a questionnaire, not a collected dataset. Their appendices on DataverseNO (doi:10.18710/3CT9RO, CC BY-NC 4.0) contain the language list and questionnaire only.
 - **Hull (1998)**, **Hull (2001b)** and **Carvalho (2001)** could not be obtained.
 
 ## Material written with AI assistance
