@@ -120,19 +120,27 @@ def reflexes():
                                      Concepticon_ID=params[pid]["Concepticon_ID"]))
             v = first_variant(f["Phonetic"])
             toks = ipa2tokens(v, merge_vowels=False)
-            by_concept[pid].append((f["Seq"], v, toks))
+            # For PMP *ma-p, use the underlying phonological form. Alcantara (2015:142)
+            # explicitly analyses [p]~[b] in 'white' as /b/ with sociolinguistic [p] allophony.
+            vp = first_variant(f["Phonological"])
+            phon_toks = ipa2tokens(vp, merge_vowels=False)
+            by_concept[pid].append((f["Seq"], v, toks, vp, phon_toks))
     write_csv(os.path.join(OUT, "concepts.csv"), concept_rows)
     tokens = []
     for pid, flist in by_concept.items():
         seen = set()
         for ptoks, ma_p in pmp.get(pid, []):
             best = None
-            for seq, v, toks in flist:
-                if v in seen:
+            for seq, v, toks, vp, phon_toks in flist:
+                # The *ma-p reflex is coded phonologically, not from the first phonetic
+                # variant; other targets retain the phonetic transcription so glottalization
+                # remains visible for the *k > ʔ diagnostic.
+                form, form_toks = (vp, phon_toks) if ma_p else (v, toks)
+                if form in seen:
                     continue
-                d = ned(sca_string(ptoks), sca_string(toks))
+                d = ned(sca_string(ptoks), sca_string(form_toks))
                 if d <= 0.5 and (best is None or d < best[0]):
-                    best = (d, seq, v, toks)
+                    best = (d, seq, form, form_toks)
             if not best:
                 continue
             seen.add(best[2])
