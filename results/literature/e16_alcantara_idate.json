@@ -87,5 +87,22 @@
    "current": "1",
    "status": "no data"
   }
+ },
+ "token_audit": {
+  "source": "Alcantara 2015, Appendix 2 entry 74, p. 142; phonological discussion of /b/ and [p] allophony, pp. 67-68",
+  "affected_token": {
+   "seq": 74,
+   "concept": "white",
+   "pmp": "maputiq",
+   "target": "ma-p",
+   "old_form": "putin",
+   "old_reflex": "p",
+   "corrected_form": "butin",
+   "corrected_reflex": "b",
+   "corrected_class": "labial stop"
+  },
+  "basis": "The source gives phonetic [ˈpu.tin] ~ [ˈbu.tin] but phonological /ˈbu.tin/; [p] is a sociolinguistically conditioned allophone of /b/.",
+  "scope": "All 17 lexical entries represented in the 41-token E16 table were checked for a first-phonetic-variant versus phonological mismatch at an aligned target; this is the only mismatch affecting a coded PMP target.",
+  "effect": "No change to E16's 11-character binary coding: ma-p is not the plain p or b target in the character set."
  }
 }
