@@ -26,7 +26,7 @@ LexiRumah compiles lists from many collectors; the `Source` column of `data/d1/f
 ## What is not available
 
 - **Fuller lists for Idaté and Lakalei remain unavailable as machine-readable, standardized comparative datasets.** A digitised copy of Ferreira's (2005) 39-page Laclubar Idaté dictionary has now been located and audited (see `results/literature/ferreira2005_idate_dictionary_audit.md`). It is a valuable additional lexical source, but it is not a standardized 152-item list and its copyright does not permit assuming open redistribution. Grimes and Edwards (2026, Appendix A) cite Klamer (2002), Dawson (2014) and Ferreira (2005) for these languages; their 494-item word list (Appendix D) is a questionnaire, not a collected dataset. Their appendices on DataverseNO (doi:10.18710/3CT9RO, CC BY-NC 4.0) contain the language list and questionnaire only.
-- **Hull (1998)**, **Hull (2001b)** and **Carvalho (2001)** could not be obtained.
+- **Hull (1998)**, **Hull (2001b)**, **Carvalho (2001)** and **dos Santos (2006), *Dialetu idaté*** could not be obtained. Alcantara (2015) cites the latter as an undergraduate thesis at Universidade Timor Lorosa’e; a related 2010 blog essay by the author is not a substitute for the thesis.
 
 ## Material written with AI assistance
 
