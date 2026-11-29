@@ -20,7 +20,9 @@ The table below records high-value glosses in Ferreira and the corresponding cur
 
 | Concept / gloss | Ferreira (2005) | Current D1 Idaté | Initial assessment |
 |---|---|---|---|
-| four | `at` (p. 1) | `at` / `aːt` | Exact lexical match; useful independent check on the *p reflex in the inherited numeral |
+| four | `at` (p. 1) | `at` / `aːt` | Exact lexical match; Tetun equivalent is `hat`; useful independent check on *p loss in this inherited numeral |
+| seven | `hitu` (p. 1) | `hitu` | Exact lexical match; PMP *pitu has initial `h`; confirms the other major *p reflex pattern |
+| white | `butin` (p. 4), Tetun `mutin` | `butin` | Exact Idaté match; candidate *ma-p > b correspondence, but repository screens it as an Indonesian `putih` lookalike and a Tetun lookalike, so it remains ambiguous and excluded from the primary matrix |
 | water | `wer` (p. 38) | `we` / `weː` | Shared root with a final rhotic discrepancy; check transcription and dialect/phonetic status |
 | ear | `talinan` (p. 37) | `talinar` | Near-match; final nasal/rhotic difference needs source-level checking |
 | tooth | `nean` (p. 35) | `near` | Near-match; final nasal/rhotic difference |
@@ -32,19 +34,20 @@ The table below records high-value glosses in Ferreira and the corresponding cur
 | leaf | `rok` (p. 36) | `airo` | Lexical disagreement; investigate whether `rok` means leaf broadly or is a specific leaf/plant term |
 | far | `arok` (p. 28) | `aro` | Near-match; final stop discrepancy |
 
-The current D1 values above were read from `data/d1/forms.csv` for `idat1237-cribas`. The source pages are identifiable in the scan: four at p. 1; water p. 38; ear and leaf pp. 36–37; tooth p. 35; mouth p. 39; cry p. 37; laugh, fall and new p. 34; far p. 28.
+The current D1 values above were read from `data/d1/forms.csv` for `idat1237-cribas`. The source pages are identifiable in the scan: four and seven p. 1; white p. 4; water p. 38; ear and leaf pp. 36–37; tooth p. 35; mouth p. 39; cry p. 37; laugh, fall and new p. 34; far p. 28.
 
 ## Consequences for the decisive tests
 
 1. **Do not rerun the full tree with this dictionary immediately.** First build a source-audit layer that distinguishes exact matches, orthographic variants, morphology, semantic mismatch and genuine lexical replacement.
-2. **Revisit the *p > h / loss diagnostic.** Ferreira's `at` ‘four’ agrees with the existing D1 `at` and the PMP comparison used in the paper. This is an independent published Idaté attestation, not a new independent sound-change environment: it is the same lexical item.
-3. **Revisit the decisive lexical sets.** `sero` ‘cry’, `mali` ‘laugh’, `manahu` ‘fall’, `rok` ‘leaf’, `nean` ‘tooth’, and `yibar` ‘mouth’ should be compared against the exact cognate-set and Grimes–Edwards table entries before any recoding.
-4. **Do not treat agreement as independent confirmation of ancestry.** Ferreira and Dawson may represent different collectors and dates, but the forms can still reflect the same Laclubar speech community, contact history, and lexical tradition.
-5. **Permissions:** the scanned volume bears © Timor Loro Sa’e-Nippon Culture Center. No open redistribution licence was located. Cite it and keep any transcription limited to research/audit needs unless permission for broader reproduction is obtained.
+2. **Revisit the *p > h / loss diagnostic.** Ferreira's `at` ‘four’ and `hitu` ‘seven’ agree with the D1 Idaté forms and the expected PMP *əpat and *pitu reflexes. The dictionary directly contrasts Idaté `at` with Tetun `hat`, while both have `hitu` for seven. These are independent published attestations of the two distinct reflex outcomes, not new cognate sets.
+3. **Treat `butin` ‘white’ cautiously.** Ferreira lists Idaté `butin` and Tetun `mutin` (p. 4), matching the D1 form. The repository already flags the item as an Indonesian `putih` lookalike and a Tetun lookalike; its own Tetun-screen verdict says it is probably inherited with Idaté *ma-p > b versus Tetun m. It is a useful candidate for a dedicated borrowing-versus-inheritance audit, but should not be added to the primary matrix without adjudication.
+4. **Revisit the decisive lexical sets.** `sero` ‘cry’, `mali` ‘laugh’, `manahu` ‘fall’, `rok` ‘leaf’, `nean` ‘tooth’, and `yibar` ‘mouth’ should be compared against the exact cognate-set and Grimes–Edwards table entries before any recoding.
+5. **Do not treat agreement as independent confirmation of ancestry.** Ferreira and Dawson may represent different collectors and dates, but the forms can still reflect the same Laclubar speech community, contact history, and lexical tradition.
+6. **Permissions:** the scanned volume bears © Timor Loro Sa’e-Nippon Culture Center. No open redistribution licence was located. Cite it and keep any transcription limited to research/audit needs unless permission for broader reproduction is obtained.
 
 ## Source limitations
 
-The OCR is imperfect (including inconsistent spellings of the title and language name). The author explicitly notes uncertainty about some forms. The dictionary's English glosses and Tetun equivalents are useful metadata, but they do not substitute for elicitation, IPA transcription, cognacy judgements, or specialist review. The dictionary is a source lead and independent lexical witness, not a decisive classification test.
+The OCR is imperfect (including inconsistent spellings of the title and language name). The author explicitly notes uncertainty about some forms. The dictionary's English glosses and Tetun equivalents are useful metadata, but they do not substitute for elicitation, IPA transcription, cognacy judgements, or specialist review. The dictionary is an independently authored lexical witness, not a decisive classification test. Its numeral entries strengthen the existing *p reflex audit; its `butin` entry opens a separate, unresolved question about *ma-p > b and contact.
 
 ## Immediate next research step
 
