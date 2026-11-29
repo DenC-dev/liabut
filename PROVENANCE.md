@@ -15,7 +15,7 @@ Every dataset Liabut uses, where it came from, the exact version, its licence, a
 | Concepticon, Leipzig-Jakarta list (Tadmor 2009) | `data/screen/leipzig_jakarta_tadmor2009.tsv` | CC BY 4.0 | Stable concepts |
 | Grimes and Edwards (2026), *The Austronesian languages of eastern Indonesia and Timor-Leste* | Language Science Press, LaTeX source `langsci/526` commit `9169a5c` (2026-03-18) | CC BY 4.0 | Classification and comparative tables, re-released as data in `derived/ge2026_tables/` under the same licence |
 | Alcantara (2015), MA thesis, Universidade de São Paulo | 184 forms transcribed from the thesis | Author's data, not covered by this repository's licence | E16 only; reproduced for research with attribution |
-| Ferreira, Luísa (2005), *Ma Ta Su’ar Idate, Mai Ita Koalia Idate* | 39-page Idaté–Tetun–English dictionary, Laclubar; digitised OCR copy located | © Timor Loro Sa’e-Nippon Culture Center; no open redistribution licence located | Source audit only; not yet included in D1 or phylogenetic analyses; see `results/literature/ferreira2005_idate_dictionary_audit.md` |
+| Ferreira, Luísa (2005), *Ma Ta Su’ar Idate, Mai Ita Koalia Idate* | 39-page Idaté–Tetun–English dictionary, Laclubar locality; digitised OCR copy located | © Timor Loro Sa’e-Nippon Culture Center; no open redistribution licence located | Source audit only; Laclubar is distinct from focal D1 Cribas locality; not pooled into D1; see `results/literature/ferreira2005_idate_dictionary_audit.md` |
 | Natural Earth | 10m land and boundaries | Public domain | Maps |
 | Alegreya, Gentium Book Plus | `paper/fonts/` | SIL Open Font License 1.1 | Paper and website |
 
