@@ -899,6 +899,15 @@ Token tests (`e58_token_tests.csv`, both atlases, Lakalei-Idate tokens near-iden
 
 ## Not yet used, and worth getting
 
+- **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
+  - **PARADISEC collection VD1** (Dawson et al. 2014, a UC Berkeley project): Idaté word lists and texts. The same project's Habun and Midiki lists have 226 items (Habun: doi:10.26278/5dc58332aff5f). These are probably fuller versions of the Dawson lists in D1.
+  - **Ferreira and Morito (2005a, b)**: Idaté texts in the TL-NCC periodical *Hakerek kona ba Timor Loro Sa'e* 14 and 15.
+
+  The same audit lists comparison sources:
+  - **Galoli:** Sadnyana (1994), *Struktur bahasa Galolen*, in the same ministry repository as Purwa (1994). It would add Galoli tokens, which E58's reading of \*b > h and \*k > ∅ rests on.
+  - **Mambae:** Grimes, Marçal and Fereira (2014), *Introductory Dictionary of Mambae (Same)*.
+  - **Tokodede:** the Lekede'e Study Group's (2006) Tokodede–Tetun–English dictionary.
+  - **Welaun:** da Silva's (2012) Wekais–Tetun dictionary.
 - **Alcantara's full corpus.** The thesis describes 800 words and 420 sentences collected with 73 speakers, but Appendix 2 publishes only the 184 examples used in the dissertation. The underlying corpus/recordings were not located as an open download. These 184 forms are already transcribed in `derived/alcantara2015_idate/`; a further data request or permission-based access would be needed to obtain the full corpus.
 - **Purwa et al. (1994).** *Struktur bahasa Idate*: an Indonesian-era grammar, and the source of ASJP's Idaté list.
 - **Mandaru, Haan and Liufeto (1998).** *Morfologi dan sintaksis bahasa Kemak*, from the same national language centre. Both are probably in the Indonesian ministry's repository (repositori.kemendikdasmen.go.id), but that site blocks automated access, so they have to be downloaded by hand.
