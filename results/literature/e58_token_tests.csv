@@ -1,0 +1,6 @@
+character,target,NCT_ct_tb,Welaun,Galoli,TB_other,LI_all,LI_non_Tetun_like,LI_distinct_etyma,p_LI_vs_NCT,p_LI_vs_TB_other
+*p: retained p/f (CT) vs h/∅ (Timor-Babar),p,91:2,0:9,0:5,4:43,2:15,1:5,4,1.73043228422409e-06,0.46546781266933474
+*ŋ: > g/k (CT) vs > n (Timor-Babar),ŋ,31:17,6:4,0:7,0:48,0:18,0:10,4,0.00016167820413786856,1.0
+*j: > l (Nuclear CT) vs > r (Timor-Babar),j,35:0,4:2,4:3,4:35,2:7,2:1,2,0.07894736842105264,0.048780487804878044
+"*b: > h (Mambae, Kemak, Liquiçá Tokodede) vs f/w (Tetun, Habu, Eastern Timor)",b,83:0,1:13,5:0,6:25,18:0,15:0,5,1.0,1.0603847936457864e-07
+*k: > ∅/ʔ vs k retained,k,85:30,18:3,6:0,15:28,9:6,9:6,6,0.3561604412382554,0.12902609796269077

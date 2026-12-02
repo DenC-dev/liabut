@@ -1,0 +1,17 @@
+GE_table,change,scope_in_CT,Lakalei_Idate_forms,LI_status,Timor_Babar_comparanda,class
+05-04,*ŋ > **g/k,"Proto-CT (Mambae, Kemak, Tokodede, Welaun)","talina 'ear', naran 'name', Idaté sanulu 'ten', sene/senar 'fry' (n); Lakalei saˈkulu 'ten' (k, isolated)","Not shared; one isolated k, probably a Mambae loan","n throughout (Tetun, Habun, Waimaʔa, Naueti, Galoli)",proto_ct_not_shared
+05-05,"*R > ∅ (the *baqəRu, *duRi class)",Proto-CT,"morin 'new', lurik 'bone', meran 'red', wɛːr 'water', oor 'bamboo' keep r; rius, raan lose it",Not shared; Lakalei-Idate keeps r where all of Central Timor loses it,mostly ∅,proto_ct_not_shared
+05-11,*-uR# > o,Proto-CT,"telor 'egg' (R kept), yiʔan/hiʔon 'tail'",Not shared,"Tetun tolun, Habun telin",proto_ct_not_shared
+05-14,*z > s,"Proto-CT, Welaun included","lala 'path', arook/roon 'far', wari 'rain' (l/r)",Not shared,"d/y (Tetun dalan, dook; Habun yala)",proto_ct_not_shared
+05-13,*j > l,Nuclear Central Timor (Welaun l/r),"yila/ila 'how much', lelo 'sun', melu-k 'bile' (l); naran, maran, huran (r); inun (n)","Partial (3 l, 3 r)","r in Tetun, Habun, Eastern Timor; Galoli l/r, like Lakalei-Idate",partial
+05-01,*p = **p (a retention),Proto-CT retention,"aat 'four', yila 'how much', wai 'fire', nean 'teeth', hitu 'seven', mihis 'thin'",Lakalei-Idate has the Timor-Babar innovation *p > h/∅,h/∅ throughout Timor-Babar (and Welaun),ct_retention_li_tb
+05-15,*b > h,"Mambae, Kemak, Liquiçá Tokodede only (Welaun f, Maubara Tokodede v)","hatu 'stone', huan 'fruit', hula 'moon', hitu 'star', hahi 'pig'","Shared, but not Proto-CT",Galoli h; Tetun f; Habun and Eastern Timor w,shared_not_proto_ct
+05-16,*k > ∅,"Mambae, Kemak (Tokodede keeps k)","utu 'louse', lau 'go', saen 'go up', ɔː '2sg', yiʔan 'tail'","Shared, but not Proto-CT","Galoli ∅; Tetun utu, ai, ó",shared_not_proto_ct
+05-08,*ma-p > b,Central Timor,"butin 'white', banas 'hot', benu 'full'","Shared, not exclusive","Habun butin, Midiki buti, Naueti buta/benu, Waimaʔa buto; only Tetun has m",shared_not_exclusive
+05-07,word-final *ə > a,Central Timor,"nean 'teeth', metan 'black', lalan 'inside'","Shared, not exclusive","Tetun laran, metan",shared_not_exclusive
+05-12,non-final *ə > e,Central Timor,"telu 'three', telor 'egg', lelo 'sun'","Shared, not exclusive","Waimaʔa, Naueti, Midiki telu; Habun relen (Tetun o)",shared_not_exclusive
+05-17,"*-ay > e, *-aw > o",Central Timor,"mate 'die', ater 'liver', lelo 'sun', malaho 'rat' (but lau 'go')","Shared, not exclusive","Tetun mate, aten, loro, laho",shared_not_exclusive
+05-10,*d > r,Central Timor,"raan, rius, roːn (r); lurik, larek (l)","Shared, not exclusive",Tetun r,shared_not_exclusive
+05-18,"*w > b (Kemak), ∅ (Mambae)",within Central Timor,"walu 'eight', wɛːr 'water' (w kept)",Not shared,w,sub_ct_not_shared
+"05-19, 05-20",Kemak *t > ʧ; Kemak-Tokodede *n > ∅ with lengthening,within Central Timor,"butin, hatu, banas, morin",Not shared,,sub_ct_not_shared
+05-09,**mb > b,Central Timor,,No usable Lakalei-Idate data,,no_data

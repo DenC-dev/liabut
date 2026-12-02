@@ -1,0 +1,83 @@
+{
+ "note": "Post hoc (Addendum 17).",
+ "white_forms": {
+  "Welaun": "baras",
+  "Kemak": "buti",
+  "Tokodede": "buti",
+  "NW. Mambae": "buti",
+  "C. Mambae": "buti",
+  "S. Mambae": "buti",
+  "Kailaku Kemak": "buti",
+  "Marobo Kemak": "buʧi",
+  "Saneri Kemak": "buʧi",
+  "E. Tetun": "mutin",
+  "Habun": "butin",
+  "Midiki": "buti",
+  "Waimaʔa": "buto",
+  "Naueti": "buta",
+  "Lakalei": "butin",
+  "Idate": "butin",
+  "Bobot (We.)": "babutu̥",
+  "Bobot (At.)": "‹babút›",
+  "Masiwang": "buti"
+ },
+ "initial_b_in_white": [
+  "Bobot (At.)",
+  "Bobot (We.)",
+  "C. Mambae",
+  "Habun",
+  "Idate",
+  "Kailaku Kemak",
+  "Kemak",
+  "Lakalei",
+  "Marobo Kemak",
+  "Masiwang",
+  "Midiki",
+  "NW. Mambae",
+  "Naueti",
+  "S. Mambae",
+  "Saneri Kemak",
+  "Tokodede",
+  "Waimaʔa"
+ ],
+ "initial_m_in_white": [
+  "E. Tetun"
+ ],
+ "li_repeats": {
+  "hot": "banas (Idaté, Lakalei)",
+  "full": "na-beno (Idaté), benu (Lakalei)"
+ },
+ "exclusions_flagged": [
+  {
+   "ID": "idat1237-hot-1",
+   "Form": "panɑs",
+   "Code": "LOAN-INDONESIAN"
+  },
+  {
+   "ID": "idat1237-hot-1",
+   "Form": "panɑs",
+   "Code": "CONTACT-SCREEN"
+  },
+  {
+   "ID": "idat1237-hot-1",
+   "Form": "panɑs",
+   "Code": "TETUN-LOOKALIKE"
+  },
+  {
+   "ID": "idat1237-white-1",
+   "Form": "puˈtin",
+   "Code": "LOAN-INDONESIAN"
+  },
+  {
+   "ID": "idat1237-white-1",
+   "Form": "puˈtin",
+   "Code": "CONTACT-SCREEN"
+  },
+  {
+   "ID": "idat1237-white-1",
+   "Form": "puˈtin",
+   "Code": "TETUN-LOOKALIKE"
+  }
+ ],
+ "verdict": "Idaté /butin/ 'white' is inherited by the regular *ma-p > b shared by Central Timor and the eastern languages alike. Only Tetun has m-. Indonesian putih cannot give b-...-n. The LOAN-INDONESIAN codes on idat1237-white-1 and idat1237-hot-1 are false positives caused by the [p] allophone of /b/ in the Dawson transcription. Being regular on both sides, the item does not bear on C1. The exclusions are left in place so the principal estimates stay as published."
+}

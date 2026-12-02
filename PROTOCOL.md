@@ -756,3 +756,13 @@ The source audit established that Ferreira (2005) describes Laclubar, not the Cr
 - **Data handling.** Ferreira's forms are not merged into the Cribas lect. Laclubar is a candidate separate Idaté lect. A future analysis may add it as a separate taxon only after a sufficiently broad, standardized concept crosswalk and a review of the source's permission terms.
 - **Effect.** No D1 matrix, tree, support value or C1 verdict changes. C1 remains unresolved.
 
+
+### Addendum 17 (2026-12-02, post hoc): the comparative-method check on Lakalei-Idate (E58, E59)
+
+Written after every earlier result had been seen. Nothing here was declared in advance, so it does not change the Addendum 12 decision: C1 stays **unresolved** on the vocabulary, as pre-registered.
+
+- **Why.** Grimes and Edwards's Central Timor tables (their ch. 5, 05-01 to 05-20) contain no Lakalei or Idaté forms, and their Eastern Timor and Lakalei-Idate tables (ch. 4) contain no Central Timor forms. No earlier analysis set Lakalei-Idate's forms against each Central Timor change etymon by etymon.
+- **E58.** For every change in ch. 5, the Lakalei-Idate reflexes of the same etyma, from the Grimes and Edwards tables, D1 and Alcantara (2015), coded by hand. The coding is in `src/45_addendum17.py`. Each change is classed as a Proto-Central-Timor innovation (shared by Welaun or by all of Nuclear Central Timor), a change confined to part of Central Timor, or one also found in Timor-Babar. Token tests are run on both reflex atlases for \*p, \*ŋ, \*j, \*b and \*k, with Lakalei-Idate tokens near-identical to a Tetun form for the same etymon removed (normalised edit distance ≤ 0.34). Fisher's exact tests compare them with Nuclear Central Timor and with the other Timor-Babar lects.
+- **E59.** Every \*ma-p etymon in the Grimes and Edwards tables across Timor, to settle whether Idaté *butin* 'white' is inherited (left open in Addendum 15).
+- **Reading.** This rule was written after the tests were run, so it is not a pre-registration. It follows the standard comparative-method criterion. Under the comparative method a subgroup is defined by innovations its members share exclusively. Lakalei-Idate would count as Central Timor if it shared at least one Proto-Central-Timor innovation absent from Timor-Babar. It would count as Timor-Babar if it shared none and had Timor-Babar's \*p > h/∅ and \*ŋ > n.
+- **Effect.** No matrix, tree, support value or pre-registered verdict changes. The LOAN-INDONESIAN exclusions of `idat1237-white-1` and `idat1237-hot-1` are recorded as false positives but left in place, so `results/principal_estimates.csv` is unchanged.

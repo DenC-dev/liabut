@@ -41,6 +41,12 @@ The method follows Robinson and Holton (2012), who used lexical data to find sub
 - **Five last checks (Addendum 13, exploratory) leave the verdict unchanged.** Cognates coded by morpheme merge the split 'wife' sets and favour Nuclear Central Timor more sharply (UFBoot 65%), while their polarised innovations lean towards Tetun and Habu (E51). The decisive sets have too few regular correspondences to tell loans from inheritance (E52). A fuller phonology of 36 characters ties Grimes and Edwards's split with the lexical tree (E53). A learned retention classifier doesn't beat the current rule (0.788 against 0.791; E54). A split network puts Lakalei-Idate with Central Timor in 47% of bootstrap networks and Idaté with Habu in 45% (E55).
 - **Two sensitivity analyses requested in review (Addendum 14) support the framing.** With the cost of restoring a lost \*p varied from a tenth to a thousand times the cost of losing it, \*p lenition favours Grimes and Edwards's tree from twice the cost upwards, and no set of sound changes ever favours the lexical tree (E56). Leaving out each outgroup in turn, coding missing data as absence, or keeping only concepts all outgroups attest never puts the root on the Central Timor stem (E57).
 
+- **A post hoc comparative-method check (Addendum 17, 2 December 2026) places Lakalei-Idate in Timor-Babar.** It was not pre-registered, so the verdict above stands as declared.
+  - Set against every Central Timor change in Grimes and Edwards's tables, Lakalei-Idate shares none of the four Proto-Central-Timor innovations with data (\*ŋ > g/k, \*R > ∅, \*-uR > o, \*z > s), and it has Timor-Babar's \*p > h/∅ and \*ŋ > n (E58).
+  - Its Central Timor-like \*b > h and \*k > ∅ do not go back to Proto-Central-Timor and also occur in Galoli.
+  - Idaté *butin* 'white' is inherited, by the regular \*ma-p > b, and not an Indonesian loan (E59).
+  - Whether it belongs with Eastern Timor inside Timor-Babar is not decided.
+
 ## New data
 
 The expansion (Addendum 4) built datasets that didn't exist in machine-readable form. They are in [`derived/`](derived), each documented in [`derived/README.md`](derived/README.md).
@@ -106,6 +112,7 @@ See [`results/REPORT.md`](results/REPORT.md) for the full write-up and [`results
 | Lit. 8 | Addendum 12, a second round after a mock referee report: E40 root with seven outgroups; E41 relaxed clock; E42 irreversible sound changes; E43 known-group calibration; E44 Lakalei-Idate together and apart; E45 rooted AU tests with Holm over all; E46 cleaned and polarised innovations, tree-pair calibration; E47 direct marginal likelihoods; E48 without Tetun or Papuan-shared sets; E49 heights; E50 glottometry intervals | `results/literature/`, `derived/innovations/` |
 | Lit. 9 | Addendum 13 (exploratory): E51 partial cognates; E52 regular correspondences in the decisive sets; E53 a fuller phonology; E54 a learned retention classifier (not adopted); E55 NeighborNet split support | `results/literature/` |
 | Lit. 10 | Addendum 14, requested in review: E56 reversibility of sound change; E57 root under other outgroups and missing-data treatments; audit trail, decisive comparisons, \*p reflex table | `results/literature/`, `derived/audit/` |
+| Lit. 11 | Addendum 17 (post hoc): E58 Lakalei-Idate against every Central Timor change in Grimes and Edwards ch. 5, with token tests; E59 \*ma-p and Idaté *butin* | `results/literature/e58_*`, `e59_*` |
 
 ## Rerun
 
@@ -175,6 +182,7 @@ for e in e52 e53; do python3 42_addendum13.py $e; done; MRBAYES=/path/to/mb pyth
 for e in e54 e55; do python3 42_addendum13.py $e; done
 python3 43_addendum14.py e56 && python3 43_addendum14.py e57   # E56, E57 (IQ-TREE)
 for e in audit decisive reflexes; do python3 43_addendum14.py $e; done
+python3 45_addendum17.py all       # E58, E59 (Addendum 17, post hoc; seconds)
 python3 44_principal.py           # results/principal_estimates.csv
 python3 12_decide.py              # step 8
 python3 13_figures.py
