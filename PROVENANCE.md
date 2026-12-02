@@ -26,6 +26,13 @@ LexiRumah compiles lists from many collectors; the `Source` column of `data/d1/f
 ## What is not available
 
 - **Fuller lists for Idaté and Lakalei remain unavailable as machine-readable, standardized comparative datasets.** A digitised copy of Ferreira's (2005) 39-page Laclubar Idaté dictionary has now been located and audited (see `results/literature/ferreira2005_idate_dictionary_audit.md`). It is a valuable additional lexical source, but it is not a standardized 152-item list and its copyright does not permit assuming open redistribution. Grimes and Edwards (2026, Appendix A) cite Klamer (2002), Dawson (2014) and Ferreira (2005) for these languages; their 494-item word list (Appendix D) is a questionnaire, not a collected dataset. Their appendices on DataverseNO (doi:10.18710/3CT9RO, CC BY-NC 4.0) contain the language list and questionnaire only.
+- **A source audit (2 December 2026)** checked every Idaté and Lakalei source indexed by Glottolog 5.3, CLDF datasets on GitHub, the ACD (14 Idaté forms, all numerals or already covered) and the sources listed in Ross (2025, *Diálogos* 10: 239–278). It found no fuller Lakalei list anywhere. For Idaté, the candidates are:
+  - Ferreira (2005);
+  - Purwa et al. (1994), *Struktur bahasa Idate*, held in the Indonesian ministry repository, whose server refuses automated connections;
+  - the UC Berkeley project's word lists and texts in PARADISEC collection VD1 (Dawson et al. 2014), probably fuller versions of the Dawson lists in D1;
+  - Ferreira and Morito's (2005) texts in the TL-NCC periodical.
+
+  None could be retrieved automatically. Routes and access terms are in `results/literature/wordlist_sources_audit.md`.
 - **Hull (1998)**, **Hull (2001b)**, **Carvalho (2001)** and **dos Santos (2006), *Dialetu idaté*** could not be obtained. Alcantara (2015) cites the latter as an undergraduate thesis at Universidade Timor Lorosa’e; a related 2010 blog essay by the author is not a substitute for the thesis.
 
 ## Material written with AI assistance
