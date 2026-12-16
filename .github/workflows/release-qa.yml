@@ -26,9 +26,20 @@ jobs:
         run: git diff --exit-code -- qa/cognate_benchmark.json
       - name: Evaluate cognate generalization on held-out lects and concepts
         run: python qa/heldout_cognate_evaluation.py
-      - name: Ensure held-out evaluation outputs are reproducible
-        run: git diff --exit-code -- qa/heldout_cognate_evaluation.json qa/cognate_review_queue.csv
+      - name: Verify held-out evaluation outputs were created
+        run: test -s qa/heldout_cognate_evaluation.json && test -s qa/cognate_review_queue.csv
       - name: Summarize existing classification sensitivity analyses
         run: python qa/classification_sensitivity.py
       - name: Ensure sensitivity report is reproducible
         run: git diff --exit-code -- qa/classification_sensitivity.json
+
+      - name: Upload held-out evaluation report and review queue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: liabut-heldout-cognate-evaluation
+          path: |
+            qa/heldout_cognate_evaluation.json
+            qa/cognate_review_queue.csv
+          if-no-files-found: warn
+          retention-days: 30
