@@ -46,7 +46,7 @@ There are two distinct reproduction levels:
 
 The distinction matters: a successful principal reproduction does not establish that every upstream transcription, cognate judgment, or historical interpretation is correct.
 
-Continuous integration runs release-integrity checks and a cognate benchmark. The benchmark measures agreement with the supplied expert reference on forms for which expert judgments exist; it is not independent expert adjudication or a universal gold standard. The classification-sensitivity report summarizes existing runs and is not a new inference. See [qa/README.md](qa/README.md) and [REPLICATION.md](REPLICATION.md).
+Continuous integration runs release-integrity checks, the original descriptive agreement benchmark, and a separate leakage-aware pairwise model evaluation. The latter uses leave-one-lect-out and concept-held-out folds, reports ranking and calibration metrics against confident ABVD judgments, and creates an uncertainty-ranked queue for expert review. It is a supervised diagnostic, not independent adjudication or a universal gold standard. The classification-sensitivity report summarizes existing runs and is not a new inference. See [qa/README.md](qa/README.md), [qa/COGNATE_MODEL.md](qa/COGNATE_MODEL.md), and [REPLICATION.md](REPLICATION.md).
 
 ## Results should be read with their evidentiary status
 
@@ -69,14 +69,11 @@ No claim of a completed independent replication is made. The [independent replic
 - **Reproducible outputs:** principal estimates point to source files; scripts rebuild tables, figures and manuscript artifacts.
 - **Auditability:** exclusions, decisive comparisons, source versions and methodological addenda are committed alongside the analysis.
 
-## AI assistance and authorship
-
-The manuscript discloses that an AI assistant helped with code, analyses and drafting under the author's direction. That disclosure should be read alongside the repository itself: the author is responsible for understanding, checking and being able to explain the code, analytical choices, outputs and limitations. Independent replication and specialist review remain outstanding.
-
 ## Start here
 
 - [Repository README](README.md): research question and current result summary.
 - [Replication guide](REPLICATION.md): environment, commands and agreement criteria.
 - [QA documentation](qa/README.md): release checks and cognate benchmark limitations.
+- [Cognate model notes](qa/COGNATE_MODEL.md): held-out evaluation design, metrics and review queue.
 - [Specialist review request](SPECIALIST_REVIEW.md): targeted linguistic checks.
 - [Current Diálogos revision memo](paper/review/dialogos_research_update_2026-12-15.md): source audit and publication priorities.
