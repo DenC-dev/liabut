@@ -77,7 +77,6 @@ You do not need to run the code to read the research.
 - **[Read the paper](paper/liabut.pdf)** for the full research question, methods, evidence, and conclusions.
 - **[Read the supplementary report](paper/liabut_supplement.pdf)** for additional tests and analyses.
 - **[Read the results report](results/REPORT.md)** for a detailed account of the findings.
-- **[See the project website](https://denc-dev.github.io/liabut/)** for a shorter overview.
 - **[Read the technical overview](TECHNICAL_OVERVIEW.md)** for an explanation of how the computer-based analysis is organized.
 - **[Read the worked example](TECHNICAL_WALKTHROUGH.md)** to follow one example from word forms through comparison and language trees.
 - **[Read the cognate model report](qa/COGNATE_MODEL.md)** for the separate test of how well sound similarities predict expert judgments.
