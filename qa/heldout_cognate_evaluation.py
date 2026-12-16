@@ -153,6 +153,7 @@ def fit_predict(x_train: np.ndarray, y_train: np.ndarray, x_test: np.ndarray) ->
 def main() -> None:
     forms = read_csv(ROOT / "data/d2/forms.csv")
     expert = read_csv(ROOT / "data/d2/cognates_expert.csv")
+    lect_meta = {r["ID"]: r["Name"] for r in read_csv(ROOT / "data/d2/lects.csv")}
     form_by_id = {r["ID"]: r for r in forms}
     labels: dict[str, set[str]] = defaultdict(set)
     doubtful_rows = 0
@@ -219,6 +220,7 @@ def main() -> None:
             loo_predictions[pair_keys[idx]].append(float(p))
         loo_fold_rows.append({
             "held_out_lect": lect,
+            "held_out_lect_name": lect_meta.get(lect, lect),
             "train_pairs": len(train_idx),
             "test_pairs": len(test_idx),
             **metrics(y[test_idx], probs),
