@@ -9,6 +9,33 @@ Dennis Crowley, Phaistos Labs.
 - **Documentation:** [`TECHNICAL_OVERVIEW.md`](TECHNICAL_OVERVIEW.md) (pipeline architecture, data lineage, reproducibility and limitations), [`TECHNICAL_WALKTHROUGH.md`](TECHNICAL_WALKTHROUGH.md) (worked example from forms to cognate clustering, trees, networks and uncertainty), [`qa/COGNATE_MODEL.md`](qa/COGNATE_MODEL.md) (held-out cognate evaluation and uncertainty-ranked review queue), [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) (lects, characters, cognate assignments, exclusion codes), [`PROVENANCE.md`](PROVENANCE.md) (sources, versions, permissions), [`derived/audit/`](derived/audit) (exclusion trail, decisive comparisons, \*p reflexes), [`SPECIALIST_REVIEW.md`](SPECIALIST_REVIEW.md) (what a specialist reviewer is asked to check).
 - **Website:** [`docs/index.html`](docs/index.html), for GitHub Pages at <https://denc-dev.github.io/liabut/>.
 
+# Liabut
+
+**Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages.**
+
+Dennis Crowley, Phaistos Labs.
+
+## Liabut, in plain English
+
+Liabut is a research project about the history of the languages spoken on Timor and nearby islands. It asks a deceptively simple question: **which Timorese languages are most closely related to one another?**
+
+Languages change over time. When two languages share words that came from the same older word, those words are called *cognates*. By comparing lots of words across languages, researchers can look for patterns that help reconstruct a language family’s history, much like building a family tree from shared ancestors.
+
+Liabut brings together word lists and historical sound-change evidence to test two competing ideas about how Timor’s Austronesian languages are related. The main focus is Idaté and Lakalei: should they be grouped with the languages of Central Timor, or with the wider Timor-Babar group?
+
+In practice, the project:
+1. **Collects and organizes word lists** from published linguistic sources, keeping track of where each form came from.
+2. **Compares words across languages** to identify likely cognates, while checking for words that may have spread through borrowing rather than shared ancestry.
+3. **Builds and compares language family trees** using several established statistical and computational methods.
+4. **Checks how reliable the patterns are** by changing assumptions, testing alternative groupings, and looking at conflicting signals in the data.
+5. **Publishes the data, code, and analysis** so other researchers can inspect the evidence and rerun the work.
+
+The project is not a machine that automatically discovers the “true” family tree. Computers help organize large datasets, measure similarities, and test competing explanations; historical conclusions still depend on the quality of the source data and linguistic interpretation. Liabut also includes a small supervised model that tests how well phonological similarities predict expert cognate judgments. That model is an evaluation tool, not the basis for the project's main historical conclusion.
+
+**The current answer is cautious:** the vocabulary analysis does not settle whether Idaté and Lakalei belong with Central Timor or elsewhere in Timor-Babar. A later, exploratory comparison of sound changes points in the direction of Timor-Babar, but it is not decisive and does not establish their exact place within that group.
+
+If you are a linguist, the sections below give the detailed hypotheses, results, datasets, methods, and reproduction instructions. If you are new to historical linguistics, the short version is that Liabut uses code and comparative evidence to investigate how Timor's languages are related, while being explicit about what the evidence can and cannot tell us.
+
 ## Release integrity checks
 
 Run `python qa/check_release.py` to verify release integrity, `python qa/benchmark_cognates.py` to reproduce the descriptive in-sample D2 agreement scores, `python qa/heldout_cognate_evaluation.py` to run leave-one-lect-out and concept-held-out pairwise validation and build an uncertainty-ranked expert-review queue, and `python qa/classification_sensitivity.py` to summarize the existing threshold/method robustness runs. All three run in [GitHub Actions](.github/workflows/release-qa.yml). The original B-cubed benchmark is agreement with the supplied expert reference on clusters generated from the full dataset, not held-out validation. The separate pairwise model uses leakage-aware held-out folds, but remains a compact supervised diagnostic rather than independent adjudication; the sensitivity report summarizes existing trees, not a new inference. See [`qa/README.md`](qa/README.md).
