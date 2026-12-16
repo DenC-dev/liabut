@@ -535,7 +535,6 @@ Written before E20–E24 were run.
 
 Written and pushed before any E25–E34 statistic was computed.
 
-- **Name.** The project is renamed from Sanak to Liabut (Tetun *lia* 'word, speech' + *abut* 'root'). Earlier addenda are left as written.
 - **Already seen.** Every result of E1–E24; the lect list, form counts and the source key of every D1 form (to plan E26 and E28); the LexiRumah `sources.bib` entries for those keys; that ABVD codes its Proto-Malayo-Polynesian forms (language 269) into expert cognate sets.
 - **Not yet seen.** None of the statistics below.
 - **Status.** E26 and E28 carry predictions stated here and are the confirmatory part of this addendum. Everything else is post hoc and reported as such.
