@@ -34,7 +34,7 @@ jobs:
         run: python src/45_addendum17.py all
       - name: Verify E58-E59 outputs match the committed audit
         run: git diff --exit-code -- results/literature/e58_ct_innovations.csv results/literature/e58_token_tests.csv results/literature/e58_summary.json results/literature/e59_ma_p.csv results/literature/e59_ma_p.json
-      - name: Reproduce principal analysis, figures, paper, supplement and website
+      - name: Reproduce principal analysis, figures, paper and supplement
         env:
           IQTREE: iqtree2
         run: bash reproduce.sh principal
@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add paper/liabut.pdf paper/liabut_supplement.pdf docs/liabut.pdf docs/liabut_supplement.pdf
+          git add paper/liabut.pdf paper/liabut_supplement.pdf
           if ! git diff --cached --quiet; then
             git commit -m 'Publish reproducible Liabut paper build [skip ci]'
             git fetch origin "$GITHUB_REF_NAME"
@@ -61,7 +61,5 @@ jobs:
             results/principal_estimates.csv
             paper/*.pdf
             paper/*.tex
-            paper/*.html
-            docs/
           if-no-files-found: warn
           retention-days: 30
