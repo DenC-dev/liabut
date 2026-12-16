@@ -2,11 +2,9 @@
 
 **Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages.**
 
-*Liabut* is coined from Tetun *lia* 'word, speech' and *abut* 'root': the roots of words. The project asks how Timor's languages branch from one another, and which of them are closest kin. (It was called Sanak until 11 October 2026.)
-
 Dennis Crowley, Phaistos Labs.
 
-- **Working paper:** [`paper/liabut.pdf`](paper/liabut.pdf), version 4 (November 16, 2026), a Phaistos Labs preprint (not peer reviewed). **It predates Addendum 17 (E58–E59) and the December 15 Diálogos research memo; it does not contain those later findings.** Do not treat the PDF as the current full account of the repository. The supplement of exploratory analyses is included as an appendix and is also on its own as [`paper/liabut_supplement.pdf`](paper/liabut_supplement.pdf). LaTeX source in [`paper/latex/`](paper/latex), with the same text in Markdown in `paper/liabut.md` and `paper/supplement.md`; rebuild with `bash paper/build.sh`.
+- **Working paper:** [`paper/liabut.pdf`](paper/liabut.pdf), version 4 (November 16, 2026). **It predates Addendum 17 (E58–E59) and the December 15 Diálogos research memo; it does not contain those later findings.** Do not treat the PDF as the current full account of the repository. The supplement of exploratory analyses is included as an appendix and is also on its own as [`paper/liabut_supplement.pdf`](paper/liabut_supplement.pdf). LaTeX source in [`paper/latex/`](paper/latex), with the same text in Markdown in `paper/liabut.md` and `paper/supplement.md`; rebuild with `bash paper/build.sh`.
 - **Reproduce:** `bash reproduce.sh principal` rebuilds every estimate in the paper's main text (listed with its source in [`results/principal_estimates.csv`](results/principal_estimates.csv)); `bash reproduce.sh full` reruns everything. See [`REPLICATION.md`](REPLICATION.md).
 - **Documentation:** [`TECHNICAL_OVERVIEW.md`](TECHNICAL_OVERVIEW.md) (pipeline architecture, data lineage, reproducibility and limitations), [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) (lects, characters, cognate assignments, exclusion codes), [`PROVENANCE.md`](PROVENANCE.md) (sources, versions, permissions), [`derived/audit/`](derived/audit) (exclusion trail, decisive comparisons, \*p reflexes), [`SPECIALIST_REVIEW.md`](SPECIALIST_REVIEW.md) (what a specialist reviewer is asked to check).
 - **Website:** [`docs/index.html`](docs/index.html), for GitHub Pages at <https://denc-dev.github.io/liabut/>.
