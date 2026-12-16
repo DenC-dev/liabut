@@ -3,7 +3,7 @@
 #
 #   bash reproduce.sh principal   reruns the deterministic analyses behind the main text from the stored cognate
 #                                 codings and tree samples, rebuilds results/principal_estimates.csv, the figures,
-#                                 the paper (PDF and supplement) and the website. About two minutes when the stored IQ-TREE runs are present.
+#                                 the paper PDF and supplement.
 #   bash reproduce.sh full        runs the whole pipeline from the upstream data (many hours; MrBayes, IQ-TREE and,
 #                                 for E19/E39, BEAST 2.6.7 with contacTrees). The order follows README.md.
 #
@@ -21,7 +21,7 @@ if [[ "$mode" == "full" ]]; then
   export LEGACY_NFD="${LEGACY_NFD:-1}"
   step "upstream data at pinned commits"; ./src/01_fetch.sh
   # every step of README.md "Rerun", in order
-  ( cd src && sed -n '/^```$/,/^```$/p' ../README.md | sed '1d;$d' | grep -v '^pip install' | grep -v '^\./src/01_fetch' \
+  ( cd src && sed -n '/^\`\`\`$/,/^\`\`\`$/p' ../README.md | sed '1d;$d' | grep -v '^pip install' | grep -v '^\./src/01_fetch' \
       | grep -v '^cd src' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
           if [[ "$line" == *"<"* ]]; then echo "-- skipped (needs a local file or clone; run by hand): $line"; continue; fi
           echo "-- $line"; bash -c "${line%%#*}"; done )
@@ -37,7 +37,6 @@ step "audit trail and decisive comparisons"
 ( cd src && python3 43_addendum14.py audit && python3 43_addendum14.py decisive && python3 43_addendum14.py reflexes >/dev/null )
 step "principal estimates"
 python3 src/44_principal.py
-step "figures, paper, supplement, website"
+step "figures, paper and supplement"
 bash paper/build.sh
-python3 paper/make_site.py
 echo; echo "done in $(( $(date +%s) - t0 )) s"
