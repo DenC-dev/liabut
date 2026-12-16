@@ -194,6 +194,7 @@ def main() -> None:
     X = np.asarray([r["x"] for r in records], dtype=float)
     y = np.asarray([r["y"] for r in records], dtype=int)
     pair_keys = [(r["left"], r["right"]) for r in records]
+    pair_index = {key: i for i, key in enumerate(pair_keys)}
     lects = sorted({r["left_lect"] for r in records} | {r["right_lect"] for r in records})
     concepts = sorted({r["concept"] for r in records})
 
@@ -225,7 +226,7 @@ def main() -> None:
 
     loo_y, loo_p = [], []
     for key, ps in loo_predictions.items():
-        idx = pair_keys.index(key)
+        idx = pair_index[key]
         loo_y.append(y[idx])
         loo_p.append(float(np.mean(ps)))
     loo_y, loo_p = np.asarray(loo_y), np.asarray(loo_p)
