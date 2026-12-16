@@ -33,18 +33,18 @@ Each lect (a word list for one language variety) needed at least 100 of the 152 
 
 # Design: what each analysis can establish
 
-The protocol was written on October 10, 2026, before any analysis. Fourteen dated addenda, kept in the repository's `PROTOCOL.md`, extended it. All but Addendum 1 were committed before the analyses they govern; Addendum 1 re-scored the gate after it had failed (Table 3), and one exploratory analysis (E4) was never declared. Each addendum was written after the results of the previous ones had been seen. The analyses therefore fall into four classes that can establish different things (Table 2).
+The protocol was written on October 10, 2026, before any analysis. Seventeen dated addenda, kept in the repository's `PROTOCOL.md`, extended it. All but Addendum 1 were committed before the analyses they govern; Addendum 1 re-scored the gate after it had failed (Table 3), and one exploratory analysis (E4) was never declared. Each addendum was written after the results of the previous ones had been seen. The analyses therefore fall into four classes that can establish different things (Table 2).
 
 | Class | Analyses | What it can establish |
 |-----------------|---------------------|-------------------------|
 | Original pre-registered tests | Steps 1 to 8: distance trees with concept bootstraps; decision rule of 70% support in both UPGMA and neighbor-joining (NJ) trees, on the primary data and two screened variants | Results evaluated under the initial protocol, subject to the deviations in Table 3 |
 | Pre-declared replications | Addendum 9, predictions P1 to P5 (E26, E28) | Tests of predictions stated before those analyses were run |
 | Second-round analyses | Addendum 12: E40 (root), E44 (Lakalei-Idate kept together), E45 (topology tests), E46 (cleaned, polarized innovations), under a decision rule declared in advance | Tests governed by an explicitly declared rule, written after earlier results had been seen |
-| Exploratory analyses | Everything else, including the Bayes factors, the sound-change scoring, the contact models and Addenda 13 and 14 | Hypothesis-generating evidence and robustness checks, not independent confirmation |
+| Exploratory analyses | Everything else, including the Bayes factors, the sound-change scoring, the contact models and Addenda 13, 14 and 17 | Hypothesis-generating evidence and robustness checks, not independent confirmation |
 
 : What each class of analysis can establish.
 
-**Primary analysis.** Of the confirmatory components, the second round's rule bears most directly on C1, and it is treated as the primary analysis, although it was declared after the first round's results were known. It reports Central Timor as lexically supported only if four conditions all hold (Table 4), and Grimes and Edwards's placement only if Timor-Babar is a rooted clade or the root sits on the Central Timor stem. Six robustness checks accompany it: the independent word lists, each member of Lakalei-Idate alone, other cognate codings, removing Tetun or sets shared with Papuan languages, other outgroups and missing-data treatments for the root (E57), and other assumptions about the reversibility of sound change (E56). The remaining analyses, numbered E1 to E57 as in the repository and listed in Table S1, are in the Supplement.
+**Primary analysis.** Of the confirmatory components, the second round's rule bears most directly on C1, and it is treated as the primary analysis, although it was declared after the first round's results were known. It reports Central Timor as lexically supported only if four conditions all hold (Table 4), and Grimes and Edwards's placement only if Timor-Babar is a rooted clade or the root sits on the Central Timor stem. Six robustness checks accompany it: the independent word lists, each member of Lakalei-Idate alone, other cognate codings, removing Tetun or sets shared with Papuan languages, other outgroups and missing-data treatments for the root (E57), and other assumptions about the reversibility of sound change (E56). The exploratory analyses E1–E57 are listed in Table S1 and reported in the Supplement; the later E58–E59 comparative-phonology audit is reported in the main text.
 
 | Protocol | What happened |
 |------------------|-----------------------------|
@@ -243,7 +243,7 @@ Taken together, the comparative-method audit favours Timor-Babar rather than Pro
 | Topology tests after correction | Not rejected | Not rejected | Second round (not met) |
 | Direct Bayes factor, no-borrowing model | Favored, ln BF +11.8 | Disfavored under that model | Exploratory |
 | Shared innovations, cleaned and polarized | Ahead of Tetun and Kawaimina | Habu ahead (12 against 10) | Second round (not met) |
-| Exclusive shared innovations | Two after review | Up to nine, not yet reviewed | Exploratory |
+| Exclusive shared innovations | Two after internal review, not specialist-reviewed | Up to nine, awaiting specialist review | Exploratory |
 | \*p lenition | Six origins if irreversible | Two origins if irreversible; tie if reversible | Exploratory |
 | Fuller phonology, any reversibility | Never the cheapest tree | Cheapest when restorations are cheap | Exploratory |
 | Post-hoc comparative-phonology audit (E58) | No shared four Proto-Central-Timor innovations | Reflexes directionally favor Timor-Babar; limited and non-independent token sample | Post hoc |
