@@ -218,6 +218,18 @@ Restoration is the least plausible of the four, which is why irreversible scorin
 
 Welaun goes with Central Timor in the model-based trees (posterior 0.86), its similarity to Tetun sits in borrowable words (the one contact signal that survives correction, E25), and compared directly Central Timor with Welaun beats Welaun + Tetun by ln BF +7.6 (E47). The pre-registered distance trees favor Welaun + Tetun (51% and 59%) and the consensus coding gives Central Timor with Welaun 0%. Addendum 2.1 stated in advance that C2 cannot be settled lexically. Once borrowable vocabulary is set aside, the lexical evidence is consistent with Edwards (2019).
 
+## Post-hoc comparative-phonological audit (E58–E59)
+
+Addendum 17 (2 December 2026) adds a comparative-method audit after the earlier analyses had been seen. It does not alter the pre-registered or second-round lexical decision, which remains **unresolved**.
+
+**E58: Lakalei-Idaté against the Central Timor changes.** The audit finds data for 15 of the listed Central Timor changes. Of the four changes classified in the source as Proto-Central-Timor innovations, Lakalei-Idaté shares none: *ŋ > g/k (the isolated Lakalei k-form is assessed as a probable Mambae loan), *R > ∅ in the *baqəRu/*duRi class, *-uR# > o, and *z > s. By contrast, the available Lakalei-Idaté reflexes include the Timor-Babar-type *p > h/∅ and *ŋ > n. Its *b > h and *k > ∅ are not Proto-Central-Timor innovations and also occur in Galoli; *j > l is partial and rests on few etyma.
+
+The token-level comparison is consistent with that directional reading but should not be mistaken for independent replication. After Tetun-like forms are excluded, the *p counts are 1:5 for Lakalei-Idaté (four distinct etyma), 91:2 for Nuclear Central Timor, and 4:43 for other Timor-Babar lects. Fisher's exact test gives p = 1.73 × 10⁻⁶ against Nuclear Central Timor, but p = 0.465 against the other Timor-Babar lects. For *ŋ, Lakalei-Idaté has 0:10 (four etyma), against 31:17 in Nuclear Central Timor and 0:48 in other Timor-Babar lects; the corresponding p-values are 0.000162 and 1.0. These are token counts, not independent language-level observations; the *ŋ > n change also occurs in Sika. The p-values therefore distinguish the Lakalei-Idaté pattern from Nuclear Central Timor more clearly than they distinguish it from other Timor-Babar lects.
+
+Taken together, the comparative-method audit favours Timor-Babar rather than Proto-Central-Timor membership. It does not establish the exact position of Lakalei-Idaté within Timor-Babar, and it cannot by itself distinguish shared inheritance from diffusion or parallel change for every reflex.
+
+**E59: correction to the *butin* exclusion.** Idaté /butin/ 'white' continues *ma-putiq; initial b- is widespread in Central and eastern Timor, while Tetun alone has m-. The Indonesian-loan flags on the Idaté 'white' and 'hot' forms are false positives caused by the [p] allophone of /b/ in the Dawson transcription. The forms remain excluded from the primary matrix, so the principal lexical estimates do not change. This corrects the interpretation of the source transcription; it is not an independent subgroup diagnostic.
+
 # Discussion
 
 ## Weighing the evidence
@@ -255,7 +267,7 @@ The pattern fits a history shaped by contact or a linkage as well as by descent.
 
 ## What remains unknown
 
-Whether either classification's subgroup is historically correct. A Timor-Babar subgroup and a Timor-Babar linkage differ in whether \*p lenition spread as one change before the daughters diverged or across varieties already separate, and the present data cannot tell them apart. Settling C1 needs evidence this study could not produce:
+The lexical evidence does not resolve C1. The later E58 comparative-phonology audit directionally favours Timor-Babar over Proto-Central-Timor membership, but it is post hoc and limited; it does not establish the exact internal placement of Lakalei-Idaté or exclude diffusion and parallel change. A Timor-Babar subgroup and a Timor-Babar linkage differ in whether \*p lenition spread as one change before the daughters diverged or across varieties already separate. Settling C1 still needs:
 
 - an independent review, by historical linguists who know these languages, of the 47 decisive cognate comparisons on both sides, with reconstructed forms and the correspondences that support them (the table and instructions are in the repository's `SPECIALIST_REVIEW.md`);
 - regular sound correspondences from fuller word lists, which the 152-concept lists cannot supply (E52); Grimes and Edwards's own sources for Idaté and Lakalei are the same surveys plus Ferreira (2005), so fuller lists would have to be collected, for instance with their 494-item questionnaire (Grimes and Edwards 2026, Appendix D);
@@ -264,7 +276,7 @@ Whether either classification's subgroup is historically correct. A Timor-Babar 
 
 # Limitations
 
-The confirmatory content is small: the pre-registered rule returned "unresolved", the replications failed against Tetun, and the second round's rule returned "unresolved" again. Everything else is exploratory and was planned after earlier results had been seen; follow-up analyses were often prompted by unfavorable results. The cognates are automatic and only partly checked; the checks in this paper reduce that dependence but do not remove it. LexiRumah is a single compilation, although its Idaté, Lakalei and replacement Central Timor lists come from collectors other than Edwards and Grimes. Some sound-change cells for Idaté and Lakalei rest on a handful of tokens. The simulated nulls use trees estimated from the same data, so contact that shaped those trees is built into the null. Hull (1998), Hull (2001b) and Carvalho (2001) could not be obtained; Hull's classification is cited from Hull (2001a, 2003) and secondary sources.
+The confirmatory lexical content is small: the pre-registered rule returned "unresolved", the replications failed against Tetun, and the second round's rule returned "unresolved" again. E58 is a later, post-hoc comparative-phonology audit, not a confirmatory test; it covers a limited set of changes, and its token counts represent only a few etyma rather than independent language-level replications. Some reflexes recur outside the proposed groups, and the underlying forms still need specialist checking. The cognates are automatic and only partly checked; the checks in this paper reduce that dependence but do not remove it. LexiRumah is a single compilation, although its Idaté, Lakalei and replacement Central Timor lists come from collectors other than Edwards and Grimes. Some sound-change cells for Idaté and Lakalei rest on a handful of tokens. The simulated nulls use trees estimated from the same data, so contact that shaped those trees is built into the null. Hull (1998), Hull (2001b) and Carvalho (2001) could not be obtained; Hull's classification is cited from Hull (2001a, 2003) and secondary sources.
 
 # Data, code and AI use {.unnumbered}
 
