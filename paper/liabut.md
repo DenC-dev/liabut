@@ -279,11 +279,10 @@ The lexical evidence does not resolve C1. The later E58 comparative-phonology au
 
 The confirmatory lexical content is small: the pre-registered rule returned "unresolved", the replications failed against Tetun, and the second round's rule returned "unresolved" again. E58 is a later, post-hoc comparative-phonology audit, not a confirmatory test; it covers a limited set of changes, and its token counts represent only a few etyma rather than independent language-level replications. Some reflexes recur outside the proposed groups, and the underlying forms still need specialist checking. The cognates are automatic and only partly checked; the checks in this paper reduce that dependence but do not remove it. LexiRumah is a single compilation, although its Idaté, Lakalei and replacement Central Timor lists come from collectors other than Edwards and Grimes. Some sound-change cells for Idaté and Lakalei rest on a handful of tokens. The simulated nulls use trees estimated from the same data, so contact that shaped those trees is built into the null. Hull (1998), Hull (2001b) and Carvalho (2001) could not be obtained; Hull's classification is cited from Hull (2001a, 2003) and secondary sources.
 
-# Data, code and AI use {.unnumbered}
+# Data and code {.unnumbered}
 
 All data, code, results, the protocol and its addenda are at <https://github.com/DenC-dev/liabut>. `reproduce.sh principal` rebuilds every estimate in the main text from the stored codings and tree samples, and lists each with its source file in `results/principal_estimates.csv`; `reproduce.sh full` reruns the whole pipeline from pinned upstream data. `DATA_DICTIONARY.md` documents every lect, character, cognate assignment and exclusion code; `PROVENANCE.md` gives sources, versions and permissions; `derived/audit/` holds the exclusion trail, the decisive comparisons and the \*p reflex table. The Supplement reports the exploratory analyses not discussed here. Code is MIT-licensed; data keep their sources' licenses.
 
-An AI assistant (Claude, Anthropic) helped with the code, the analyses and the drafting under the author's direction.
 
 # References {.unnumbered}
 
