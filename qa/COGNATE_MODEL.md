@@ -49,6 +49,23 @@ Concepts are split into five deterministic folds. Every pair and every expert ju
 
 The folds use a fixed random seed (1234). No threshold is tuned on the test folds. Pair observations are not statistically independent because forms and cognate sets recur in multiple pairs; metrics are descriptive and should not be treated as independent-sample significance tests.
 
+## First CI evaluation
+
+The first successful CI run (16 December 2026, release-QA run 100) evaluated 37,797 cross-lect pairs from 3,556 confidently coded forms. It excluded 295 doubtful expert rows. The positive and negative pair counts were nearly balanced (18,866 and 18,931).
+
+| Held-out design | Model | Precision | Recall | F1 | Average precision | ROC AUC | Brier |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Leave-one-lect-out | Ten-feature model | 0.818 | 0.679 | 0.742 | 0.854 | 0.835 | 0.161 |
+| Leave-one-lect-out | Edit-similarity baseline | 0.825 | 0.667 | 0.738 | 0.845 | 0.822 | 0.164 |
+| Concept-held-out | Ten-feature model | 0.815 | 0.681 | 0.742 | 0.852 | 0.829 | 0.163 |
+| Concept-held-out | Edit-similarity baseline | 0.790 | 0.698 | 0.741 | 0.843 | 0.822 | 0.165 |
+
+The ten-feature model improves average precision and ROC AUC modestly over the one-feature baseline in both designs. Its F1 improvement is very small, and its precision/recall trade-off differs by split. This is evidence that the extra phonological features add some ranking information, not evidence of a major model breakthrough.
+
+Performance varies meaningfully by held-out lect. Leave-one-lect-out F1 ranges from 0.601 to 0.815; the weakest average-precision folds include several Babar-area varieties (including Tela-Masbuar, Imroing, Emplawas and Serili). This is a useful warning against reporting only the pooled score: performance is not uniform across the language sample.
+
+The probabilities are reasonably but not perfectly calibrated (pooled Brier scores around 0.16). The calibration bins and all 30 lect-level folds are in the CI artifact. Because pairs share forms and cognate sets, the figures are descriptive rather than inferential. The benchmark remains limited by the ABVD reference labels and cannot substitute for independent expert adjudication.
+
 ## Uncertainty-ranked review queue
 
 After validation, a diagnostic model is fit to all confident expert pairs. It scores cross-lect pairs that are not already fully adjudicated by the available confident reference labels. The 200 pairs whose predicted probabilities are closest to 0.5 are written to `qa/cognate_review_queue.csv`.
