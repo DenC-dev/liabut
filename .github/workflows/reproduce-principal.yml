@@ -11,7 +11,7 @@ on:
       - '.github/workflows/reproduce-principal.yml'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   reproduce:
@@ -40,6 +40,16 @@ jobs:
         run: bash reproduce.sh principal
       - name: Verify principal estimates match the committed release
         run: git diff --exit-code -- results/principal_estimates.csv
+      - name: Publish rebuilt paper PDFs to the repository
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add paper/liabut.pdf paper/liabut_supplement.pdf docs/liabut.pdf docs/liabut_supplement.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish reproducible Liabut paper build [skip ci]'
+            git push
+          fi
       - name: Upload reproduction outputs
         if: always()
         uses: actions/upload-artifact@v4
