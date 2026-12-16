@@ -114,6 +114,10 @@ See [`results/REPORT.md`](results/REPORT.md) for the full write-up and [`results
 | Lit. 10 | Addendum 14, requested in review: E56 reversibility of sound change; E57 root under other outgroups and missing-data treatments; audit trail, decisive comparisons, \*p reflex table | `results/literature/`, `derived/audit/` |
 | Lit. 11 | Addendum 17 (post hoc): E58 Lakalei-Idate against every Central Timor change in Grimes and Edwards ch. 5, with token tests; E59 \*ma-p and Idaté *butin* | `results/literature/e58_*`, `e59_*` |
 
+## Diálogos revision
+
+A dated research memo assessing the current evidence, the post-hoc E58–E59 comparative-phonology audit, source-expansion priorities for Idaté and Lakalei, and a cautious submission framing is available at [paper/review/dialogos_research_update_2026-12-15.md](paper/review/dialogos_research_update_2026-12-15.md). The memo does not claim that inaccessible sources have been transcribed or added to the analysis.
+
 ## Rerun
 
 ```
