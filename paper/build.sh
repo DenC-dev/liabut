@@ -5,7 +5,7 @@ set -euo pipefail
 export LC_ALL=C.UTF-8   # the scripts read and write UTF-8 (Idaté, Waima’a)
 # Reproducible builds: the date of this version stands in for "now" in the PDF and SVG metadata, so rebuilding
 # unchanged sources gives identical files. Change it with each new version of the paper.
-export SOURCE_DATE_EPOCH="${SOURCE_DATE_EPOCH:-1794787200}"   # 16 November 2026
+export SOURCE_DATE_EPOCH="${SOURCE_DATE_EPOCH:-1797379200}"   # 16 December 2026
 export FORCE_SOURCE_DATE=1
 cd "$(dirname "$0")"
 python3 make_figures.py
