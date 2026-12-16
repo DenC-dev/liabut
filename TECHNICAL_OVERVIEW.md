@@ -72,6 +72,7 @@ No claim of a completed independent replication is made. The [independent replic
 ## Start here
 
 - [Repository README](README.md): research question and current result summary.
+- [Technical walkthrough](TECHNICAL_WALKTHROUGH.md): worked example from source forms through cognate clustering, phylogenetic characters, trees, networks and uncertainty.
 - [Replication guide](REPLICATION.md): environment, commands and agreement criteria.
 - [QA documentation](qa/README.md): release checks and cognate benchmark limitations.
 - [Cognate model notes](qa/COGNATE_MODEL.md): held-out evaluation design, metrics and review queue.
