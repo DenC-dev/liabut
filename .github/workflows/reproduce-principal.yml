@@ -48,7 +48,9 @@ jobs:
           git add paper/liabut.pdf paper/liabut_supplement.pdf docs/liabut.pdf docs/liabut_supplement.pdf
           if ! git diff --cached --quiet; then
             git commit -m 'Publish reproducible Liabut paper build [skip ci]'
-            git push
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
       - name: Upload reproduction outputs
         if: always()
