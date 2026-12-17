@@ -74,7 +74,7 @@ for e in e54 e55; do python3 42_addendum13.py "$e"; done
 
 - **E14:** provide a local clone of `lexibank/asjp`.
 - **E16:** provide the Alcantara (2015) thesis PDF. The source is not redistributed by this repository.
-- **E19 and E39:** the scripts generate BEAST XML, but the BEAST 2.6.7 / contacTrees runs require a separately installed BEAST environment and substantial runtime. Complete those runs before treating the full reproduction as complete.
+- **E19 and E39:** the scripts generate BEAST XML, but the BEAST 2.6.7 / contacTrees runs require a separately installed BEAST environment and substantial runtime. Run BEAST on the generated XML files using the classpath described in `src/29_contactrees.py`. For E39, after the `ct_C_cap5` BEAST run finishes, return to `src/` and run `python3 40_addendum11.py e39` to summarize it. Complete these steps before treating the full reproduction as complete.
 - **Phylogenetic executables:** install IQ-TREE 2 and MrBayes 3.2.7a and set `IQTREE` / `MRBAYES` as described in `REPLICATION.md`.
 
 The full run is intentionally expensive. The principal reproduction is the faster check of the committed codings and stored tree samples; it is not a substitute for this upstream rerun.
