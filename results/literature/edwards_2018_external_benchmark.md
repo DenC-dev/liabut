@@ -8,9 +8,9 @@ Owen Edwards. 2018. “Top-Down Historical Phonology of Rote-Meto.” *Journal o
 
 ## What it says about the focal lects
 
-Edwards's Table 29 (printed p. 86) compares reflexes of selected Proto-Malayo-Polynesian segments across Greater Timor. The table includes separate columns for Lakalei, Idaté, Welaun, Kemak, Tokodede, Mambae and several other lects.
+Edwards's Table 29 (printed p. 87) compares reflexes of selected Proto-Malayo-Polynesian segments across Greater Timor. The table includes separate columns for Lakalei, Idaté, Welaun, Kemak, Tokodede, Mambae and several other lects.
 
-The accompanying discussion (pp. 86–87) makes four claims that matter directly to Liabut:
+The accompanying discussion (pp. 87–88) makes four claims that matter directly to Liabut:
 
 1. **A broad Timor-Wetar-Babar grouping:** the merger of PMP *n, *ñ and *ŋ to /n/, supported by PMP *p > h (often with later loss of /h/), is presented as evidence for a group including Rote-Meto, Tetun, Waimaha, Midiki, Habun, Galoli, Lakalei, Idaté, Makuva and languages of Wetar, Atauro, Leti and Babar.
 2. **Central Timor is a distinct subgroup in this analysis:** Kemak, Welaun, Tokodede and Mambae are excluded from the Timor-Wetar-Babar group and grouped together on the basis of *ŋ > g, with subsequent *g > k in Welaun and some Mambae. Edwards identifies *j > l, *b > f and *d > r as possible additional support, while explicitly treating them as less secure.
@@ -21,7 +21,7 @@ This means that the published phonological proposal is **not** a single joint pl
 
 ## Data provenance: a newly important lead
 
-Footnote 21 (p. 86) states that the Lakalei and Idaté forms used in Table 29, together with Midiki and Habun, came from **Virginia Dawson, personal communication, 2014**. Edwards separately attributes Kemak and Welaun to his own fieldnotes, Tokodede to Klamer's fieldnotes, Mambae to Grimes et al. (2014), and other lects to named published or personal sources.
+Footnote 21 (p. 87) states that the Lakalei and Idaté forms used in Table 29, together with Midiki and Habun, came from **Virginia Dawson, personal communication, 2014**. Edwards separately attributes Kemak and Welaun to his own fieldnotes, Tokodede to Klamer's fieldnotes, Mambae to Grimes et al. (2014), and other lects to named published or personal sources.
 
 This is a useful provenance discovery. It is plausible that Dawson's 2014 material overlaps with the PARADISEC VD1 Idaté collection and the Dawson data cited in other comparative work, but that identity has **not** been established. Nor does the footnote prove that the Lakalei material is contained in the VD1 collection. Do not treat the paper, the personal communication, and the PARADISEC records as independent datasets until the underlying forms and collection history have been reconciled.
 
@@ -80,7 +80,7 @@ Edwards explicitly notes that some proposed Central Timor correspondences are te
 ## Sources inspected
 
 - [University of Hawaiʻi eVols repository record](https://hdl.handle.net/10524/52421) (metadata and file listing).
-- [Full text hosted on Academia.edu](https://www.academia.edu/124926640/Top_Down_Historical_Phonology_of_Rote_Meto_1), especially Table 29 and discussion on pp. 86–87.
+- [Full text hosted on Academia.edu](https://www.academia.edu/124926640/Top_Down_Historical_Phonology_of_Rote_Meto_1), especially Table 29 and discussion on pp. 87–88.
 - [Glottolog reference record for Hull (1998)](https://glottolog.org/resource/reference/id/159417), which independently indexes Lakalei and Idaté in Hull's comparative/wordlist chapter.
 
 
