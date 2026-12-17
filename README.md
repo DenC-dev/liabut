@@ -68,7 +68,7 @@ The project combines word lists and sound-change information from several publis
 
 The project has also converted some published information into computer-readable tables so it can be analyzed consistently. The data files include records of their sources and the changes made to them.
 
-See [the data guide](derived/README.md), [the data dictionary](DATA_DICTIONARY.md), [the source and licence list](PROVENANCE.md), and the [source expansion priorities](SOURCE_EXPANSION.md) for details on current material and additional sources to acquire.
+See [the data guide](derived/README.md), [the data dictionary](DATA_DICTIONARY.md), [the source and licence list](PROVENANCE.md), the [source expansion priorities](SOURCE_EXPANSION.md), and the [primary-source acquisition protocol](ACQUISITION_PROTOCOL.md) for details on current material and additional sources to acquire.
 
 ## How can I explore the project?
 
