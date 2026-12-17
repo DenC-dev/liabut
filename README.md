@@ -84,6 +84,7 @@ You do not need to run the code to read the research.
 - **[Read the cognate model report](qa/COGNATE_MODEL.md)** for the separate test of how well sound similarities predict expert judgments.
 - **[Inspect the E58 sound-change audit](results/literature/e58_etyma_audit.csv)** to see the reflex evidence grouped by source atlas, lect, and etymon.
 - **[Inspect the initial/medial *R reflex audit](results/literature/e58_r_reflex_audit.csv)** and its [reproducible extractor](src/46_addendum18_r_audit.py). This separates Lakalei and Idaté and records the position of every existing *R token.
+- **[Inspect the source-table *R audit](results/literature/e58_r_source_audit.csv)** for the original forms and cognacy decisions behind the Lakalei and Idaté comparison.
 
 ## Can I repeat the analysis?
 
