@@ -21,7 +21,7 @@ For each row, in `Specialist_verdict`:
 
 In `Reconstruction`, where you can, the form of the innovation in the proto-language of the group that shares it, with the correspondences that support it. Liabut leaves this column blank rather than guess.
 
-The sound-change side needs the same eye: `derived/audit/p_reflexes.csv` lists every \*p token for the focal lects in both atlases, with its environment.
+The sound-change side needs the same eye: `results/literature/e58_etyma_audit.csv` lists the E58 reflexes by atlas, lect and etymon for five diagnostic consonants. `derived/audit/p_reflexes.csv` lists every \*p token for the focal lects in both atlases, with its environment.
 
 ## Contact
 
