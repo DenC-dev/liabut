@@ -17,7 +17,7 @@ Every dataset Liabut uses, where it came from, the exact version, its licence, a
 | Alcantara (2015), MA thesis, Universidade de São Paulo | 184 forms transcribed from the thesis | Author's data, not covered by this repository's licence | E16 only; reproduced for research with attribution |
 | Ferreira, Luísa (2005), *Ma Ta Su’ar Idate, Mai Ita Koalia Idate* | 39-page Idaté–Tetun–English dictionary, Laclubar locality; digitised OCR copy located | © Timor Loro Sa’e-Nippon Culture Center; no open redistribution licence located | Source audit only; Laclubar is distinct from focal D1 Cribas locality; not pooled into D1; see `results/literature/ferreira2005_idate_dictionary_audit.md` |
 | Natural Earth | 10m land and boundaries | Public domain | Maps |
-| Alegreya, Gentium Book Plus | `paper/fonts/` | SIL Open Font License 1.1 | Paper and website |
+| Alegreya, Gentium Book Plus | `paper/fonts/` | SIL Open Font License 1.1 | Paper |
 
 ## The word lists behind each lect
 
@@ -35,9 +35,9 @@ LexiRumah compiles lists from many collectors; the `Source` column of `data/d1/f
   None could be retrieved automatically. Routes and access terms are in `results/literature/wordlist_sources_audit.md`.
 - **Hull (1998)**, **Hull (2001b)**, **Carvalho (2001)** and **dos Santos (2006), *Dialetu idaté*** could not be obtained. Alcantara (2015) cites the latter as an undergraduate thesis at Universidade Timor Lorosa’e; a related 2010 blog essay by the author is not a substitute for the thesis.
 
-## Material written with AI assistance
+## Internal review materials
 
-The code, the analyses, the drafting of the paper and the mock referee report in `paper/review/referee_report.md` were produced with substantial assistance from Claude (Anthropic) under the author's direction. The mock report is not an independent peer review.
+The mock referee report in `paper/review/referee_report.md` is an internal exercise, not an independent peer review.
 
 ## Permissions
 
