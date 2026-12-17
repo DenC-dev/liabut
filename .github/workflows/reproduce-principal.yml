@@ -48,6 +48,9 @@ jobs:
           git add paper/liabut.pdf paper/liabut_supplement.pdf
           if ! git diff --cached --quiet; then
             git commit -m 'Publish reproducible Liabut paper build [skip ci]'
+            # The build also regenerates tracked figures and intermediate files. The runner is disposable,
+            # so discard those uncommitted by-products before rebasing the PDF commit onto the latest main.
+            git reset --hard HEAD
             git fetch origin "$GITHUB_REF_NAME"
             git rebase "origin/$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
