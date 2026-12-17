@@ -4,7 +4,7 @@
 
 ## Source
 
-Owen Edwards. 2018. “Top-Down Historical Phonology of Rote-Meto.” *Journal of the Southeast Asian Linguistics Society* 11(1): 63–90. DOI: [10.5281/zenodo.1402559](https://doi.org/10.5281/zenodo.1402559). The University of Hawaiʻi repository record is [hdl:10524/52421](https://hdl.handle.net/10524/52421), with the file [05Edwards2018topdown.pdf](https://evols.library.manoa.hawaii.edu/bitstreams/09525319-6034-4e97-b77a-d11ad49d1751/download). The Academia.edu full-text copy was also inspected. The institutional record identifies the journal, volume, issue, pages and 1.44 MB PDF.
+Owen Edwards. 2018. “Top-Down Historical Phonology of Rote-Meto.” *Journal of the Southeast Asian Linguistics Society* 11(1): 63–90. Persistent identifier: [hdl:10524/52421](https://hdl.handle.net/10524/52421), with the file [05Edwards2018topdown.pdf](https://evols.library.manoa.hawaii.edu/bitstreams/09525319-6034-4e97-b77a-d11ad49d1751/download). The Academia.edu full-text copy was also inspected. The institutional record identifies the journal, volume, issue, pages and 1.44 MB PDF.
 
 ## What it says about the focal lects
 
