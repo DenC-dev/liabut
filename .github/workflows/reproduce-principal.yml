@@ -10,6 +10,10 @@ on:
       - 'paper/**'
       - '.github/workflows/reproduce-principal.yml'
 
+concurrency:
+  group: liabut-principal-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
