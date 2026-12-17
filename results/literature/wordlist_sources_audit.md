@@ -60,3 +60,66 @@ Ferreira and Purwa are the two that would add the most Idaté forms alignable to
 1. OCR and transcribe them into a separate Laclubar lect, keeping printed spelling and page numbers. Following Addendum 16, they are not merged into the Cribas lect.
 2. Match entries to ACD etyma.
 3. Rerun E58 to raise the counts on \*ŋ, \*j, \*z and \*R, the characters now resting on 4–6 words.
+
+
+## Expanded archive and Lakalei audit (16 December 2026)
+
+This update adds item-level catalogue findings. It does not add any forms to the analysis or alter the classification verdict.
+
+### PARADISEC OE8: Welaun inventory
+
+The [OE8 collection](https://catalog.paradisec.org.au/repository/OE8) is a survey of Kemak and Welaun in Belu, Indonesia. The catalogue identifies the following Welaun records:
+
+| PARADISEC item | Content | Locality / date | Notes |
+|---|---|---|---|
+| [Welaun20171204_OeleuWordlist](https://catalog.paradisec.org.au/repository/OE8/Welaun20171204_OeleuWordlist) | 265 items | Oele'u, Bauhoo; 4 Dec 2017 | Original transcription, typed phonemic version, audio and incomplete TextGrid. |
+| [Welaun20171204_OeleuStory](https://catalog.paradisec.org.au/repository/OE8/Welaun20171204_OeleuStory) | Short text about life in Oele'u | 5 Dec 2017 | Most unclear sections reportedly checked with narrator about a month later. |
+| [Welaun20180110_MaheinWordlist](https://catalog.paradisec.org.au/repository/OE8/Welaun20180110_MaheinWordlist) | 265 items | Mahein, Bauda'ok; 10 Jan 2018 | Original and typed versions, audio and incomplete TextGrid. |
+| [Welaun20180110_MaheinStory1](https://catalog.paradisec.org.au/repository/OE8/Welaun20180110_MaheinStory1) | Farming story | Mahein; 10 Jan 2018 | First-pass transcription has many unclear sections requiring checking with a native speaker. |
+| [Welaun20180110_MaheinStory2](https://catalog.paradisec.org.au/repository/OE8/Welaun20180110_MaheinStory2) | Text about life in Mahein | Mahein; 10 Jan 2018 | Some sections are less clear because narrator moved away from recording area. |
+| [Welaun20180111_OeleuLongWdlst](https://catalog.paradisec.org.au/repository/OE8/Welaun20180111_OeleuLongWdlst) | 630 items | Oele'u, Bauhoo; 11 Jan 2018 | Five named informants, one elicitation session; typed phonemic TSV, PDF and audio/TextGrid. |
+| [BeluWordlists](https://catalog.paradisec.org.au/repository/OE8/BeluWordlists) | Combined TSV of 265-item Kemak and Welaun survey lists | 6 Sep 2018 | Derivative merge; excludes the 630-item Oele'u long lists. Do not count as an independent dataset. |
+
+For the 630-item list, the catalogue names Yermias Bare, Maria Isabella Mau, Fernika Leu, Aplonia Bili and Antonius Yoset Mali. The list was elicited in one session; Maria Isabella Mau recorded it, with Fernika Leu believed to have assisted. The archive notes a possible swap in the recorded ages of two informants. Keep the group-elicitation structure explicit; the five informants do not constitute five independent lists.
+
+The 265-item Oele'u list description says the typed phonemic transcription was checked against the recording where it differs from the original transcription, including segment presence/absence such as glottal stops. Use the audio as final authority. Preserve original and typed readings rather than silently overwriting one with the other. The 265-item Mahein list has the same file types and transcription warning. These two 265-item lists offer a useful locality comparison. The 630-item Oele'u list is a separate, longer elicitation event and should not be treated as merely another copy of the 265-item list.
+
+All these OE8 records are listed as open subject to agreeing to PARADISEC access conditions. The catalogue metadata assigns the Kemak ISO code to Welaun items; this is an archive classification artefact, not a reason to store the data as Kemak. Retain Welaun/Bekais as the language label and record the archive's code separately.
+
+### PARADISEC VD1: Idaté inventory
+
+The [VD1 collection](https://catalog.paradisec.org.au/repository/VD1) is the Manatuto survey. Its Idaté inventory contains one 226-item wordlist and six story records:
+
+| PARADISEC item | Content | Date |
+|---|---|---|
+| [idt20140203_01](https://catalog.paradisec.org.au/repository/VD1/idt20140203_01) | Idaté story | 3 Feb 2014 |
+| [idt20140203_02](https://catalog.paradisec.org.au/repository/VD1/idt20140203_02) | Idaté story | 3 Feb 2014 |
+| [idt20140206_01](https://catalog.paradisec.org.au/repository/VD1/idt20140206_01) | “The monkey and the mouse” | 6 Feb 2014 |
+| [idt20140206_02](https://catalog.paradisec.org.au/repository/VD1/idt20140206_02) | “The monkey and wild chicken” | 6 Feb 2014 |
+| [idt20140206_03](https://catalog.paradisec.org.au/repository/VD1/idt20140206_03) | Idaté story | 6 Feb 2014 |
+| [idt20140206_04](https://catalog.paradisec.org.au/repository/VD1/idt20140206_04) | Idaté story | 6 Feb 2014 |
+| [idt20140210_wordlist](https://catalog.paradisec.org.au/repository/VD1/idt20140210_wordlist) | 226-item Idaté wordlist, recorded and transcribed by Virginia Dawson | 10 Feb 2014 |
+
+The story records are useful for lexical attestations and grammatical context, but the 226-item wordlist is the primary lexical comparison target. It is not safe to call it 226 new observations: compare each entry against the existing 149-form Cribas Idaté LexiRumah list, preserving exact forms, glosses and locality. The catalogue's original filename identifies a Swadesh-200 elicitation. Ross's cited Dadu'a story is a different item and should not be counted as Idaté material. VD1 access is open subject to PARADISEC access conditions.
+
+### Lakalei source hunt: revised findings
+
+The claim that there is no Lakalei material beyond LexiRumah is too strong. The following sources are now identified:
+
+- **Hull (1998), “The basic lexical affinities of Timor's Austronesian languages,” pp. 97–174.** The key comparative list source; Glottolog explicitly cites it for Lakalei subclassification. It should be obtained and its full Lakalei column compared with LexiRumah.
+- **Edwards (2021), *Rote-Meto Comparative Dictionary*, pp. 77–86.** The eastern Timor comparison table includes Lakalei and Idaté side by side for a small number of glosses. This is a comparative table, not a standalone Lakalei wordlist or new field collection. The dictionary is already in the source ledger.
+- **Collins et al. (2006), “Quantitative Ethnobotany of Two East Timorese Cultures,” *Economic Botany* 60(4): 347–361. DOI 10.1663/0013-0001(2006)60[347:QEOTET]2.0.CO;2.** The study compares Laklei and Idaté medicinal plant knowledge and reports 86 medicinal plant species. It may contain Laklei/Idaté vernacular plant names, but this must be verified in the full article and tables. It is not automatically a lexical dataset. Record actual forms only when the language attribution and elicitation provenance are clear.
+- **Hull (2002), *The Languages of East Timor*.** Listed for Lakalei in Andrew Kline's current Timor-Leste Languages Bibliography; obtain and check whether it adds a source description or lexical data beyond Hull (1998).
+- **Owen Edwards (2021), pp. 77–86.** Glottolog points to this discussion alongside Hull (1998) for Lakalei subclassification; inspect for exact Lakalei forms and the evidential basis of the proposed subgrouping.
+
+Andrew Kline's bibliography lists Collins et al. (2006) under both Idaté and Lakalei, but currently lists no separate Lakalei grammar or dictionary. Glottolog's Lakalei page cites Hull (1998) and Edwards (2021) for subclassification. These are current bibliography/catalogue findings, not proof that unpublished community documentation does not exist.
+
+### Updated priority order
+
+1. Obtain and compare the OE8 630-item Welaun list and both 265-item locality lists. The 630-item list is the largest immediate source opportunity.
+2. Audit the VD1 226-item Idaté list against LexiRumah form by form, then inspect the six Idaté stories for additional lexical attestations.
+3. Obtain Hull (1998) and extract the complete Lakalei comparative list.
+4. Obtain Collins et al. (2006) and verify whether its article contains usable Lakalei and Idaté vernacular plant names.
+5. Obtain Hull (2002) and Edwards (2021) pp. 77–86 to document the history and evidential basis of Lakalei classification.
+
+No files have been downloaded from PARADISEC in this update. The catalogue describes the available text, audio and transcription assets, but actual access, extraction, deduplication and phonological verification remain outstanding.
