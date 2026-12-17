@@ -2,6 +2,7 @@
 
 This is a descriptive audit, not a sound-change verdict. The expert and automatic
 atlases may overlap in source material; their rows are not independent samples.
+A second output preserves source-table cognacy and initial/medial position.
 """
 from pathlib import Path
 import pandas as pd
@@ -9,6 +10,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 DER = ROOT / "derived" / "reflex_atlas"
 OUT = ROOT / "results" / "literature" / "e58_r_reflex_audit.csv"
+SOURCE_FORMS = ROOT / "derived" / "ge2026_tables" / "forms.csv"
+SOURCE_OUT = ROOT / "results" / "literature" / "e58_r_source_audit.csv"
 FOCAL = {"idat1237", "laka1255"}
 
 def interpretation(value):
@@ -58,6 +61,25 @@ def main():
     result = result.sort_values(["lect", "source_type", "etymon"], kind="stable")
     result.to_csv(OUT, index=False)
     print(f"Wrote {len(result)} rows to {OUT}")
+
+    source = pd.read_csv(SOURCE_FORMS, dtype=str).fillna("")
+    source = source[(source["Targets"] == "R") & source["Glottocode"].isin(FOCAL)].copy()
+    source["target_position"] = source["Etymon_Marked"].map(
+        lambda value: "initial" if str(value).startswith("*⟦R⟧") else "medial"
+    )
+    source_columns = ["Table", "Caption", "File", "Column", "Gloss", "Etymon",
+                      "Etymon_Marked", "Targets", "target_position", "Language",
+                      "Glottocode", "Form", "Form_Marked", "Cognate", "Highlighted"]
+    source = source[source_columns].rename(columns={
+        "Table": "table", "Caption": "caption", "File": "file", "Column": "column",
+        "Gloss": "gloss", "Etymon": "etymon", "Etymon_Marked": "etymon_marked",
+        "Targets": "target", "Language": "language", "Glottocode": "glottocode",
+        "Form": "form", "Form_Marked": "form_marked", "Cognate": "cognate",
+        "Highlighted": "highlighted"
+    })
+    source.to_csv(SOURCE_OUT, index=False)
+    print(f"Wrote {len(source)} source-table rows to {SOURCE_OUT}")
+    print(source.groupby(["target_position", "language", "cognate"]).size().to_string())
 
 if __name__ == "__main__":
     main()
