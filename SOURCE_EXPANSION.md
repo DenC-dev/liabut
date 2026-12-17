@@ -17,6 +17,7 @@ This is an acquisition checklist, not a claim that every item is openly download
 
 | Source | Why it matters | Link / access |
 |---|---|---|
+| Edwards (2018), “Top-Down Historical Phonology of Rote-Meto,” *JSEALS* 11(1): 63–90 | A crucial external benchmark: separates Lakalei's proposed Eastern Timor subgroup placement from Idaté's broader Timor-Wetar-Babar placement and Welaun's Central Timor placement. Footnote 21 identifies Virginia Dawson p.c. 2014 as the source of Lakalei and Idaté forms; request those underlying lists and reconcile with VD1 before counting any new data. | [University of Hawaiʻi repository](https://hdl.handle.net/10524/52421); [full text](https://www.academia.edu/124926640/Top_Down_Historical_Phonology_of_Rote_Meto_1) |
 | Edwards (2019), “Reintroducing Welaun,” *Oceanic Linguistics* 58(1) | Welaun wordlists, a glossed text, phonological description and classification argument. | [DOI: 10.1353/ol.2019.0002](https://doi.org/10.1353/ol.2019.0002) |
 | Hull (1998), “The basic lexical affinities of Timor's Austronesian languages,” *Studies in Languages and Cultures of East Timor* 1 | Important comparative benchmark; includes the published Lakalei comparison beyond LexiRumah. | Seek through interlibrary loan; publication was issued by the Instituto Nacional de Linguística, Dili. |
 | Hull (2001), “A morphological overview of the Timoric Sprachbund,” *Studies in Languages and Cultures of East Timor* 4 | Independent morphological evidence that could complement lexical classification. | Seek through interlibrary loan. |
@@ -175,3 +176,7 @@ The following direct files and access routes have now been verified. "Available 
 ### Transfer note
 
 A download attempt was made from the working environment, but outbound network/DNS access was unavailable. No source PDF was successfully transferred into this repository during that attempt. This file therefore records verified source URLs and rights status, not a claim that the binaries have been downloaded. The 1994 and 2005 Idaté sources should be prioritized for transcription once the files are obtained with appropriate permissions.
+
+## New external benchmark: Edwards (2018)
+
+Edwards's *Top-Down Historical Phonology of Rote-Meto* is now documented in [the dedicated external benchmark audit](results/literature/edwards_2018_external_benchmark.md). Its classification distinguishes Lakalei and Idaté: both are placed in the broader Timor-Wetar-Babar grouping, but Lakalei is further assigned to an Eastern Timor subgroup while Idaté is excluded from that narrower subgroup. Welaun is placed in Central Timor. The paper's footnote 21 attributes the Lakalei and Idaté forms to Virginia Dawson (personal communication, 2014). The identity of those forms with the VD1 archive data remains unverified. The paper is a published prediction source, not a new raw wordlist; do not import its summary table as lexical observations.
