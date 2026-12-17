@@ -40,8 +40,11 @@ for number, raw in enumerate(blocks[0].splitlines(), start=1):
             missing.append((number, script.relative_to(ROOT).as_posix()))
     commands += 1
 
-if "FULL_REPRODUCTION.md" not in runner.read_text(encoding="utf-8"):
-    raise SystemExit("reproduce.sh does not use FULL_REPRODUCTION.md")
+runner_text = runner.read_text(encoding="utf-8")
+if "FULL_REPRODUCTION.md" not in runner_text or "sed -n" not in runner_text:
+    raise SystemExit("reproduce.sh does not parse FULL_REPRODUCTION.md")
+if "^```bash$" not in runner_text or "^```$" not in runner_text:
+    raise SystemExit("reproduce.sh fence patterns do not match the manifest")
 
 if syntax_errors or missing or commands < 40:
     for number, error in syntax_errors:
