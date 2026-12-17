@@ -40,6 +40,12 @@ jobs:
         run: bash reproduce.sh principal
       - name: Verify principal estimates match the committed release
         run: git diff --exit-code -- results/principal_estimates.csv
+      - name: Verify rebuilt paper PDFs are present
+        run: |
+          test -s paper/liabut.pdf
+          test -s paper/liabut_supplement.pdf
+          qpdf --check paper/liabut.pdf
+          qpdf --check paper/liabut_supplement.pdf
       - name: Publish rebuilt paper PDFs to the repository
         if: success()
         run: |
