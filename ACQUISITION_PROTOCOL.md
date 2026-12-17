@@ -124,3 +124,10 @@ After that, create a new versioned data release, rerun the full reproducibility 
 No OE8, VD1 or Hull source files were successfully transferred in this session. Direct catalogue/API pages were inaccessible to the current browser tool, and the local runtime could not resolve the external hosts. A search result appeared to associate a University of Melbourne bitstream URL with Hull (1998), but opening that exact URL returned an unrelated Lisa Palmer paper. That URL is therefore **not a verified Hull download** and must not be used as one.
 
 The next concrete action is account-based retrieval through PARADISEC, followed by a local file upload or shared folder. Until the actual files are available, Liabut has source leads and an import protocol, not additional lexical data.
+
+
+### Dawson (2014) underlying lists: priority request
+
+Edwards (2018: 86, fn. 21) explicitly cites Virginia Dawson, personal communication (2014), as the source for the Lakalei and Idaté forms in Table 29. This is now the highest-priority Lakalei data lead because it points to an actual underlying comparative list rather than another secondary classification. Request from Owen Edwards (and, if appropriate, Virginia Dawson) the exact list(s) used, their locality and informant metadata, original prompt sheet, transcription conventions, and permission terms. Ask specifically whether the Idaté forms are identical to the PARADISEC VD1 226-item wordlist and whether the Lakalei forms come from a separate list or a subset of another collection. Until that is answered, do not treat Dawson p.c. 2014, VD1, and Edwards's published table as independent sources.
+
+The published benchmark is documented in [edwards_2018_external_benchmark.md](results/literature/edwards_2018_external_benchmark.md). The University of Hawaiʻi repository provides the [official Edwards (2018) record](https://hdl.handle.net/10524/52421) and a direct [PDF file link](https://evols.library.manoa.hawaii.edu/bitstreams/09525319-6034-4e97-b77a-d11ad49d1751/download). The PDF link is verified from the repository's file listing, although it was not successfully transferred into this working environment.
