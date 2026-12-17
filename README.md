@@ -80,6 +80,7 @@ You do not need to run the code to read the research.
 - **[Read the technical overview](TECHNICAL_OVERVIEW.md)** for an explanation of how the computer-based analysis is organized.
 - **[Read the worked example](TECHNICAL_WALKTHROUGH.md)** to follow one example from word forms through comparison and language trees.
 - **[Read the cognate model report](qa/COGNATE_MODEL.md)** for the separate test of how well sound similarities predict expert judgments.
+- **[Inspect the E58 sound-change audit](results/literature/e58_etyma_audit.csv)** to see the reflex evidence grouped by source atlas, lect, and etymon.
 
 ## Can I repeat the analysis?
 
