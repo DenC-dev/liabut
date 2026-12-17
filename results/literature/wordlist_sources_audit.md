@@ -136,3 +136,9 @@ A further attempt was made to retrieve the actual source files rather than rely 
 - The local runtime again failed DNS resolution for the PARADISEC and Minerva Access hosts. No archive files, Hull scan, or new lexical forms were downloaded or imported.
 
 A detailed, reproducible acquisition and import procedure is now in [ACQUISITION_PROTOCOL.md](../../ACQUISITION_PROTOCOL.md). It specifies the archive item manifest, staging layout, canonical transcription fields, duplicate checks, audio-review rules, and the gate before data can enter the analysis.
+
+### Collins et al. (2006): what the accessible record actually establishes
+
+The FAO AGRIS record and the article abstract confirm that Collins et al. compare Laklei and Idaté medicinal-plant traditions across 86 species; 11 species were reportedly used by both cultures, and only six had similar mentions. This is useful because the study treats Laklei and Idaté as distinguishable cultural groups and may preserve language-specific plant terminology. However, the abstract does not expose the lexical tables or establish that all plant names are recorded in Lakalei/Idaté rather than another lingua franca. It is therefore a **conditional lexical source**, not an 86-item wordlist. The full article and tables must be inspected before extracting any forms. See the [FAO AGRIS record](https://agris.fao.org/search/en/providers/122535/records/65df794fb766d82b1801ef3d) and [Andrew Kline bibliography entry](https://andrewlkline.github.io/bibliography/).
+
+Andrew Kline's current [bibliography](https://andrewlkline.github.io/bibliography/) lists Collins et al. (2006) under Lakalei; his separate [language-resources page](https://andrewlkline.github.io/resources/) lists Hull (2002) under Lakalei. Keep those pages distinct when recording discovery provenance.
