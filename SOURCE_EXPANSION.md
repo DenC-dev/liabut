@@ -43,3 +43,21 @@ These are already part of Liabut's source base or provenance record:
 6. Re-run the existing source and duplicate checks, then document exactly which new observations enter each analysis.
 
 For the more detailed prior audit of Idaté and Lakalei wordlist availability, see [wordlist_sources_audit.md](results/literature/wordlist_sources_audit.md) and [PROVENANCE.md](PROVENANCE.md).
+
+
+## Download and access status (16 December 2026)
+
+The following direct files and access routes have now been verified. "Available online" does not mean the file has been copied into this repository or that redistribution is permitted.
+
+| Source | Verified access | Repository handling |
+|---|---|---|
+| Purwa et al. (1994), *Struktur Bahasa Idate* | [Full PDF, government repository](https://repositori.kemendikdasmen.go.id/3861/1/Struktur%20Bahasa%20Idate%20%20%20%20%20123h.pdf) | Copyright notice in the book prohibits reproduction without written permission. Do not commit the PDF or bulk-extracted text. Obtain permission or use short scholarly quotations. |
+| Ferreira (2005), *Ma Ta Su'ar Idate* | [Full digitised PDF](https://vici.marianklamer.org/uploads/1/2/4/7/124768088/ferreira_2005_idate_dictionary-ocr.pdf); [327 searchable entries in Out of Papua](https://database.outofpapua.com/sources/756/entries?asc=1&origin=all&page=1&pagesize=1000) | Copyright held by Timor Loro Sa'e-Nippon Culture Center; no open redistribution licence located. Keep the scan out of the public repository unless permission is obtained. |
+| Grimes & Edwards (2026) | [67.4 MB PDF on Zenodo](https://zenodo.org/records/18323007/files/526-GrimesEdwards-2026.pdf?download=1) | CC BY 4.0. Already represented in the repository's extracted comparative tables; avoid adding a 67 MB duplicate unless a specific analysis requires the full book. |
+| Edwards (2021), *Rote-Meto Comparative Dictionary* | [Full PDF at ANU Press](https://press-files.anu.edu.au/downloads/press/n2275/pdf/book.pdf); [searchable electronic versions](https://hdl.handle.net/1885/251618) | ANU Press lists CC BY-NC-ND 4.0. The unchanged original may be shareable for noncommercial purposes subject to the licence, but no modified or derivative copy should be published. Prefer the official link. |
+| Edwards (2019), “Reintroducing Welaun” | [Leiden repository handle](https://hdl.handle.net/1887/79038); [Glottolog record](https://glottolog.org/resource/reference/id/570909) | Repository access route identified; redistribution terms need checking before mirroring. |
+| Dawson et al. (2014), PARADISEC VD1 Idaté materials | [226-item Idaté wordlist record](https://catalog.paradisec.org.au/repository/VD1/idt20140210_wordlist); [Idaté story record](https://catalog.paradisec.org.au/repository/VD1/idt20140206_04) | Open subject to agreeing to PARADISEC access conditions. Retrieve through the archive and retain its metadata and access terms. |
+
+### Transfer note
+
+A download attempt was made from the working environment, but outbound network/DNS access was unavailable. No source PDF was successfully transferred into this repository during that attempt. This file therefore records verified source URLs and rights status, not a claim that the binaries have been downloaded. The 1994 and 2005 Idaté sources should be prioritized for transcription once the files are obtained with appropriate permissions.
