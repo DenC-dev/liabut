@@ -12,7 +12,7 @@ Liabut's analyses have so far been run only by the author. Before the results ar
 ## Two levels
 
 1. **From the stored codings** (`bash reproduce.sh principal`, about two minutes, longer if the stored E57 IQ-TREE runs are deleted first). Reruns the deterministic analyses behind the main text and rebuilds `results/principal_estimates.csv`. Agreement here checks the code that turns codings and tree samples into the reported numbers.
-2. **From the upstream data** (`bash reproduce.sh full`, many hours). Recodes cognates, reruns every tree. Agreement here checks the whole pipeline. It sets `LEGACY_NFD=1`, so the Portuguese loan screen behaves as it did when the stored results were made; with `LEGACY_NFD=0` it flags one more D2 form (Waima'a *kasa* 'to hunt', like Portuguese *caçar*), a cognate set of one that carries no grouping information.
+2. **From the upstream data** (`bash reproduce.sh full`, many hours). Fetches the pinned sources and runs the command sequence in [FULL_REPRODUCTION.md](FULL_REPRODUCTION.md), including cognate recoding and the tree analyses. Some steps need local source files or a separate BEAST 2.6.7 / contacTrees installation; the script reports steps it cannot run automatically. Complete the BEAST runs and the E39 summary manually before calling this a full reproduction. The run sets `LEGACY_NFD=1` to reproduce the stored Portuguese-loan screen; `LEGACY_NFD=0` flags one additional D2 form (Waima'a *kasa* 'to hunt'), a singleton that carries no grouping information.
 
 ## What to compare
 
