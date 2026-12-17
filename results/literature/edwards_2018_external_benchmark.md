@@ -82,3 +82,20 @@ Edwards explicitly notes that some proposed Central Timor correspondences are te
 - [University of Hawaiʻi eVols repository record](https://hdl.handle.net/10524/52421) (metadata and file listing).
 - [Full text hosted on Academia.edu](https://www.academia.edu/124926640/Top_Down_Historical_Phonology_of_Rote_Meto_1), especially Table 29 and discussion on pp. 86–87.
 - [Glottolog reference record for Hull (1998)](https://glottolog.org/resource/reference/id/159417), which independently indexes Lakalei and Idaté in Hull's comparative/wordlist chapter.
+
+
+## Cross-check against the current Liabut E58 audit
+
+I inspected the current `results/literature/e58_etyma_audit.csv` (830 etymon-level rows) and `e58_ct_innovations.csv`. This is a cross-check of what the existing audit contains, not a new statistical test.
+
+- **PMP *ŋ:** the existing audit contains /n/ reflexes for both focal lects in the available entries. The Lakalei automatic-atlas rows include *ijuŋ, *naŋuy and *ŋajan; the expert-atlas rows include *naŋuy, *saŋəlaR and *taliŋa. Idaté also has several /n/ reflexes, with a small number of exceptions or different reflexes in the automatic data. This is directionally consistent with Edwards's broad-group correspondence, but source overlap and small etymon counts prevent treating the atlas rows as independent replication.
+- **PMP *p:** the focal entries mostly show /h/, /ʔ/ or zero, with isolated /p/ or /b/ outcomes in the automatic data. This broadly resembles the *p > h (sometimes > Ø) correspondence Edwards cites as supporting the broad group. The outliers need source and conditioning checks before interpretation.
+- **PMP *j:** the current audit has sparse and mixed reflexes, including /r/ and /l/. This cannot establish the narrower subgroup on its own.
+- **PMP *R:** this is the most important missing crosswalk. The current 830-row `e58_etyma_audit.csv` has no *R target because the token-level DIAG set does not include it. The separate hand-coded `e58_ct_innovations.csv` has one row summarizing *R > Ø in the *baqəRu/*duRi class, but it combines Lakalei and Idaté in one qualitative field. It therefore cannot test Edwards's key distinction (Lakalei has *R > Ø; Idaté does not) at the lect-by-etymon level.
+- **PMP *ŋ > g:** the current hand-coded E58 comparison says the Lakalei-Idaté data do not share the Central Timor innovation; it records one isolated Lakalei /k/ in *saˈkulu ‘ten’, treated as a likely Mambae loan. This is broadly compatible with Edwards's separation of Central Timor from the broad Timor-Wetar-Babar group.
+
+### Concrete analysis gap
+
+The next substantive Liabut analysis should not simply rerun the existing *b/*p/*ŋ tests. It should create a lect-specific *R audit from the underlying forms, especially the *baqəRu and *duRi etyma and any other secure PMP *R cognates. For each form, record whether *R is word-initial or medial/final, the expected conditioning, the source atlas and underlying source, the Lakalei vs Idaté reflex, and whether the item is a secure cognate. The analysis must distinguish genuine *R loss from missing final rhotics, transcription conventions, and lexical replacement. Do not use the hand-coded combined LI sentence as if it were a row-level result.
+
+A second check should inspect the *ŋ data by etymon and source provenance, resolving the repeated *naŋuy, *taliŋa and other forms across the automatic and expert atlases before calling the patterns replicated. The Dawson p.c. 2014 source may underlie more than one published/archived dataset.
