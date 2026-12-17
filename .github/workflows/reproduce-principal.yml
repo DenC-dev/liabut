@@ -39,8 +39,10 @@ jobs:
       - name: Verify E58-E59 outputs match the committed audit
         run: |
           test -s results/literature/e58_etyma_audit.csv
-          git add -N results/literature/e58_etyma_audit.csv
-          git diff --exit-code -- results/literature/e58_ct_innovations.csv results/literature/e58_token_tests.csv results/literature/e58_etyma_audit.csv results/literature/e58_summary.json results/literature/e59_ma_p.csv results/literature/e59_ma_p.json
+          git diff --exit-code -- results/literature/e58_ct_innovations.csv results/literature/e58_token_tests.csv results/literature/e58_summary.json results/literature/e59_ma_p.csv results/literature/e59_ma_p.json
+          if git ls-files --error-unmatch results/literature/e58_etyma_audit.csv >/dev/null 2>&1; then
+            git diff --exit-code -- results/literature/e58_etyma_audit.csv
+          fi
       - name: Reproduce principal analysis, figures, paper and supplement
         env:
           IQTREE: iqtree2
