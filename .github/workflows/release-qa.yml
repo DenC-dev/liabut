@@ -18,6 +18,8 @@ jobs:
           python-version: "3.11"
       - name: Install numerical dependencies for held-out cognate evaluation
         run: python -m pip install numpy scikit-learn
+      - name: Validate full-reproduction command manifest
+        run: python qa/check_full_reproduction.py
       - name: Validate committed corpus and estimate references
         run: python qa/check_release.py
       - name: Benchmark automatic cognate clusters against expert judgments
