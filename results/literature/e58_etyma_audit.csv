@@ -1,0 +1,831 @@
+target,atlas,group,lect,etymon,reflexes,reflex_class,token_count,Tetun_like_token_count
+b,automatic,ET,naue1237,*batu,w,Timor-Babar-type,1,0
+b,automatic,ET,naue1237,*buaq,w,Timor-Babar-type,1,0
+b,automatic,ET,naue1237,*bulan,w,Timor-Babar-type,1,0
+b,automatic,ET,waim1252,*batu,w,Timor-Babar-type,1,0
+b,automatic,ET,waim1252,*mahuab,∅,other,1,0
+b,automatic,Galoli,galo1243,*batu,h,Central-Timor-type,1,0
+b,automatic,Galoli,galo1243,*buaq,h,Central-Timor-type,1,0
+b,automatic,Galoli,galo1243,*bulan,h,Central-Timor-type,1,0
+b,automatic,Galoli,galo1243,*kabut,b,other,1,0
+b,automatic,Galoli,galo1243,*mababaq,b; d,other,2,0
+b,automatic,Habu,habu1241,*baqbaq,b; w,Timor-Babar-type,2,0
+b,automatic,Habu,habu1241,*batu,w,Timor-Babar-type,1,0
+b,automatic,Habu,habu1241,*bayu,w,Timor-Babar-type,1,0
+b,automatic,Habu,habu1241,*bituqən,w,Timor-Babar-type,1,0
+b,automatic,Habu,habu1241,*buaq,∅,other,1,0
+b,automatic,Habu,habu1241,*bulan,w,Timor-Babar-type,1,0
+b,automatic,Habu,habu1241,*labaw,b,other,1,0
+b,automatic,LI,idat1237,*batu,h,Central-Timor-type,1,0
+b,automatic,LI,idat1237,*buaq,h,Central-Timor-type,1,1
+b,automatic,LI,idat1237,*bulan,h,Central-Timor-type,1,0
+b,automatic,LI,idat1237,*bulu,h,Central-Timor-type,1,0
+b,automatic,LI,idat1237,*buŋa,h,Central-Timor-type,1,0
+b,automatic,LI,idat1237,*mababaq,d; p,other,2,2
+b,automatic,LI,idat1237-cribas,*batu,h,Central-Timor-type,1,0
+b,automatic,LI,idat1237-cribas,*bulan,h,Central-Timor-type,1,0
+b,automatic,LI,idat1237-cribas,*buŋa,h,Central-Timor-type,1,0
+b,automatic,LI,idat1237-cribas,*mababaq,b; d,other,2,2
+b,automatic,LI,idat1237-cribas,*qabaRa,b,other,1,1
+b,automatic,LI,laka1255,*batu,h,Central-Timor-type,1,0
+b,automatic,LI,laka1255,*buaq,h,Central-Timor-type,1,0
+b,automatic,LI,laka1255,*bulan,h,Central-Timor-type,1,0
+b,automatic,LI,laka1255,*bulu,h,Central-Timor-type,1,0
+b,automatic,LI,laka1255,*mababaq,b; d,other,2,2
+b,automatic,NCT,kema1243,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243,*mabusuk,b,other,1,0
+b,automatic,NCT,kema1243-diir,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-diir,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-kaila,*batu,∅,other,1,0
+b,automatic,NCT,kema1243-kaila,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-kaila,*mahuab,p,other,1,0
+b,automatic,NCT,kema1243-kutu,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-kutu,*bayu,p,other,1,0
+b,automatic,NCT,kema1243-kutu,*buaq,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-kutu,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-kutu,*mababaq,b; r,other,2,0
+b,automatic,NCT,kema1243-lemi,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-lemi,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-leol,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-leol,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-leol,*mababaq,b; d,other,2,0
+b,automatic,NCT,kema1243-leos,*batu,∅,other,1,0
+b,automatic,NCT,kema1243-leos,*buaq,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-leos,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,kema1243-leos,*mababaq,b; d,other,2,0
+b,automatic,NCT,kema1243-sane,*batu,∅,other,1,0
+b,automatic,NCT,kema1243-sane,*buaq,∅,other,1,0
+b,automatic,NCT,kema1243-sane,*bulan,∅,other,1,0
+b,automatic,NCT,kema1243-sane,*mabusuk,b,other,1,0
+b,automatic,NCT,mamb1306,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306,*buaq,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306,*qabu,p,other,1,0
+b,automatic,NCT,mamb1306-Caile,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Caile,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Caile,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-Chatu,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Chatu,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Chatu,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-Claul,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Claul,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Claul,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-Cliqu,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Cliqu,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Cliqu,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-NWbar,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWbar,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWbar,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWbar,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-NWhat,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWhat,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWhat,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWhat,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-NWrai,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWrai,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWrai,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-NWrai,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-Sbeta,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Sbeta,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Slete,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Slete,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Slete,*qabaRa,b,other,1,0
+b,automatic,NCT,mamb1306-Sudo,*bana,m,other,1,0
+b,automatic,NCT,mamb1306-Sudo,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Sudo,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Sudo,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,mamb1306-Sudo,*qabaRa,b,other,1,0
+b,automatic,NCT,tuku1254,*Rəbək,b,other,1,0
+b,automatic,NCT,tuku1254,*batu,h,Central-Timor-type,1,0
+b,automatic,NCT,tuku1254,*bulan,h,Central-Timor-type,1,0
+b,automatic,NCT,tuku1254,*bulu,h,Central-Timor-type,1,0
+b,automatic,NCT,tuku1254,*bunuq,p,other,1,0
+b,automatic,NCT,tuku1254,*qabu,h,Central-Timor-type,1,0
+b,automatic,Tetun,tetu1245-suai,*mababaq,b; d,other,2,0
+b,automatic,Tetun,tetu1245-suai,*qabaRa,b,other,1,0
+b,automatic,Welaun,west2547-mahein,*batu,f,Timor-Babar-type,1,0
+b,automatic,Welaun,west2547-mahein,*bayu,b,other,1,0
+b,automatic,Welaun,west2547-mahein,*bituqən,f,Timor-Babar-type,1,0
+b,automatic,Welaun,west2547-mahein,*bulan,f,Timor-Babar-type,1,0
+b,automatic,Welaun,west2547-mahein,*qabaRa,b,other,1,0
+b,automatic,Welaun,west2547-welaun,*batu,f,Timor-Babar-type,1,0
+b,automatic,Welaun,west2547-welaun,*bayu,b,other,1,0
+b,automatic,Welaun,west2547-welaun,*bituqən,f,Timor-Babar-type,1,0
+b,automatic,Welaun,west2547-welaun,*bulan,f,Timor-Babar-type,1,0
+b,automatic,Welaun,west2547-welaun,*buni,f,Timor-Babar-type,1,0
+b,automatic,Welaun,west2547-welaun,*kabut,b,other,1,0
+b,automatic,Welaun,west2547-welaun,*mababaq,b; d,other,2,0
+b,automatic,Welaun,west2547-welaun,*mahuab,s,other,1,0
+b,automatic,Welaun,west2547-welaun,*qabaRa,b,other,1,0
+b,expert,ET,Midiki,*batu,w,Timor-Babar-type,1,0
+b,expert,ET,Midiki,*buaq,∅,other,1,0
+b,expert,ET,Midiki,*bulan,w,Timor-Babar-type,1,0
+b,expert,ET,Naueti,*batu,w,Timor-Babar-type,1,0
+b,expert,ET,Naueti,*buaq,w,Timor-Babar-type,1,0
+b,expert,ET,Naueti,*bulan,w,Timor-Babar-type,1,0
+b,expert,ET,Waimaʔa,*batu,w,Timor-Babar-type,1,0
+b,expert,ET,Waimaʔa,*buaq,w,Timor-Babar-type,1,0
+b,expert,ET,Waimaʔa,*bulan,w,Timor-Babar-type,1,0
+b,expert,Galoli,Galolen,*batu,h,Central-Timor-type,1,0
+b,expert,Galoli,Galolen,*bulan,h,Central-Timor-type,1,0
+b,expert,Habu,Habun,*babuy,b; w,Timor-Babar-type,2,0
+b,expert,Habu,Habun,*baqbaq,b; w,Timor-Babar-type,2,0
+b,expert,Habu,Habun,*batu,w,Timor-Babar-type,1,0
+b,expert,Habu,Habun,*buaq,w,Timor-Babar-type,1,0
+b,expert,Habu,Habun,*bulan,w,Timor-Babar-type,1,0
+b,expert,LI,Idate,*batu,h,Central-Timor-type,1,0
+b,expert,LI,Idate,*buaq,h,Central-Timor-type,1,1
+b,expert,LI,Idate,*bulan,h,Central-Timor-type,1,0
+b,expert,LI,Lakalei,*batu,h,Central-Timor-type,1,0
+b,expert,LI,Lakalei,*buaq,h,Central-Timor-type,1,1
+b,expert,LI,Lakalei,*bulan,h,Central-Timor-type,1,0
+b,expert,NCT,C. Mambae,*babuy,h,Central-Timor-type,2,0
+b,expert,NCT,C. Mambae,*batu,h,Central-Timor-type,1,0
+b,expert,NCT,C. Mambae,*bituqən,h,Central-Timor-type,1,0
+b,expert,NCT,C. Mambae,*buaq,h,Central-Timor-type,1,0
+b,expert,NCT,C. Mambae,*bulan,h,Central-Timor-type,1,0
+b,expert,NCT,C. Mambae,*bulu,h,Central-Timor-type,1,0
+b,expert,NCT,Kailaku Kemak,*batu,∅,other,1,0
+b,expert,NCT,Kailaku Kemak,*bituqən,∅,other,1,0
+b,expert,NCT,Kailaku Kemak,*buaq,h,Central-Timor-type,1,0
+b,expert,NCT,Kailaku Kemak,*bulan,h,Central-Timor-type,1,0
+b,expert,NCT,Kailaku Kemak,*bulu,h,Central-Timor-type,1,0
+b,expert,NCT,Kutubaba Kemak,*batu,h,Central-Timor-type,1,0
+b,expert,NCT,Kutubaba Kemak,*bituqən,h,Central-Timor-type,1,0
+b,expert,NCT,Kutubaba Kemak,*buaq,h,Central-Timor-type,1,0
+b,expert,NCT,Kutubaba Kemak,*bulan,h,Central-Timor-type,1,0
+b,expert,NCT,Kutubaba Kemak,*bulu,h,Central-Timor-type,1,0
+b,expert,NCT,Liquiçá Tokodede,*babuy,h,Central-Timor-type,2,0
+b,expert,NCT,Liquiçá Tokodede,*batu,h,Central-Timor-type,1,0
+b,expert,NCT,Liquiçá Tokodede,*bituqən,h,Central-Timor-type,1,0
+b,expert,NCT,Liquiçá Tokodede,*buaq,h,Central-Timor-type,1,0
+b,expert,NCT,Liquiçá Tokodede,*bulan,h,Central-Timor-type,1,0
+b,expert,NCT,Liquiçá Tokodede,*bulu,h,Central-Timor-type,1,0
+b,expert,NCT,Maubara Tokodede,*babuy,v,other,2,0
+b,expert,NCT,Maubara Tokodede,*batu,v,other,1,0
+b,expert,NCT,Maubara Tokodede,*bituqən,v,other,1,0
+b,expert,NCT,Maubara Tokodede,*buaq,v,other,1,0
+b,expert,NCT,Maubara Tokodede,*bulan,v,other,1,0
+b,expert,NCT,Maubara Tokodede,*bulu,v,other,1,0
+b,expert,NCT,NW. Mambae,*babuy,h,Central-Timor-type,2,0
+b,expert,NCT,NW. Mambae,*batu,h,Central-Timor-type,1,0
+b,expert,NCT,NW. Mambae,*bituqən,h,Central-Timor-type,1,0
+b,expert,NCT,NW. Mambae,*buaq,h,Central-Timor-type,1,0
+b,expert,NCT,NW. Mambae,*bulan,h,Central-Timor-type,1,0
+b,expert,NCT,NW. Mambae,*bulu,h,Central-Timor-type,1,0
+b,expert,NCT,S. Mambae,*babuy,h,Central-Timor-type,2,0
+b,expert,NCT,S. Mambae,*batu,h,Central-Timor-type,1,0
+b,expert,NCT,S. Mambae,*bituqən,h,Central-Timor-type,1,0
+b,expert,NCT,S. Mambae,*buaq,h,Central-Timor-type,1,0
+b,expert,NCT,S. Mambae,*bulan,h,Central-Timor-type,1,0
+b,expert,NCT,S. Mambae,*bulu,h,Central-Timor-type,1,0
+b,expert,Tetun,E. Tetun,*babuy,f; h,mixed,2,0
+b,expert,Tetun,E. Tetun,*buaq,f,Timor-Babar-type,1,0
+b,expert,Tetun,E. Tetun,*bulan,f,Timor-Babar-type,1,0
+b,expert,Welaun,Welaun,*babuy,f; h,mixed,2,0
+b,expert,Welaun,Welaun,*batu,f,Timor-Babar-type,1,0
+b,expert,Welaun,Welaun,*bituqən,f,Timor-Babar-type,1,0
+b,expert,Welaun,Welaun,*buaq,f,Timor-Babar-type,1,0
+b,expert,Welaun,Welaun,*bulan,f,Timor-Babar-type,1,0
+b,expert,Welaun,Welaun,*bulu,f,Timor-Babar-type,1,0
+j,automatic,ET,naue1237,*ijuŋ,r,Timor-Babar-type,1,0
+j,automatic,Habu,habu1241,*ijuŋ,r,Timor-Babar-type,1,0
+j,automatic,Habu,habu1241,*ujuŋ,r,Timor-Babar-type,1,0
+j,automatic,Habu,habu1241,*ŋajan,r,Timor-Babar-type,1,0
+j,automatic,LI,idat1237,*ijuŋ,n,other,1,0
+j,automatic,LI,idat1237,*kuja,s,other,1,0
+j,automatic,LI,idat1237,*ŋajan,r,Timor-Babar-type,1,1
+j,automatic,LI,idat1237-cribas,*ijuŋ,n,other,1,1
+j,automatic,LI,idat1237-cribas,*ŋajan,r,Timor-Babar-type,1,1
+j,automatic,LI,laka1255,*ijuŋ,n,other,1,0
+j,automatic,LI,laka1255,*ŋajan,r,Timor-Babar-type,1,1
+j,automatic,NCT,kema1243-diir,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,kema1243-kaila,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,kema1243-kutu,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,kema1243-kutu,*ŋajan,l,Central-Timor-type,1,0
+j,automatic,NCT,kema1243-lemi,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,kema1243-sane,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-Caile,*ijuŋ,n,other,1,0
+j,automatic,NCT,mamb1306-Caile,*ujuŋ,n,other,1,0
+j,automatic,NCT,mamb1306-Chatu,*ijuŋ,n,other,1,0
+j,automatic,NCT,mamb1306-Chatu,*ujuŋ,n,other,1,0
+j,automatic,NCT,mamb1306-Claul,*ijuŋ,n,other,1,0
+j,automatic,NCT,mamb1306-Claul,*ujuŋ,n,other,1,0
+j,automatic,NCT,mamb1306-Cliqu,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-Cliqu,*ujuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-NWbar,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-NWhat,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-NWhat,*ujuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-NWrai,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-NWrai,*ujuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-Sbeta,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-Slete,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,NCT,mamb1306-Sudo,*ijuŋ,l,Central-Timor-type,1,0
+j,automatic,Tetun,tetu1245-suai,*ŋajan,r,Timor-Babar-type,1,0
+j,automatic,Welaun,west2547-mahein,*ijuŋ,l,Central-Timor-type,1,0
+j,expert,ET,Midiki,*maja,r,Timor-Babar-type,1,0
+j,expert,ET,Midiki,*pija,r,Timor-Babar-type,1,0
+j,expert,ET,Midiki,*qaləjaw,r,Timor-Babar-type,1,0
+j,expert,ET,Naueti,*bujəq,r,Timor-Babar-type,1,0
+j,expert,ET,Naueti,*ijuŋ,r,Timor-Babar-type,2,0
+j,expert,ET,Naueti,*maja,r,Timor-Babar-type,1,0
+j,expert,ET,Naueti,*pija,r,Timor-Babar-type,1,0
+j,expert,ET,Naueti,*qaləjaw,r,Timor-Babar-type,1,0
+j,expert,ET,Naueti,*qapəju,r,Timor-Babar-type,1,0
+j,expert,ET,Waimaʔa,*bujəq,r,Timor-Babar-type,1,0
+j,expert,ET,Waimaʔa,*maja,r,Timor-Babar-type,1,0
+j,expert,ET,Waimaʔa,*pija,r,Timor-Babar-type,1,0
+j,expert,ET,Waimaʔa,*qaləjaw,r,Timor-Babar-type,1,0
+j,expert,ET,Waimaʔa,*qapəju,r,Timor-Babar-type,1,0
+j,expert,Galoli,Galolen,*(ŋ)ijuŋ,r,Timor-Babar-type,1,0
+j,expert,Galoli,Galolen,*huaji,l,Central-Timor-type,1,0
+j,expert,Galoli,Galolen,*maja,r,Timor-Babar-type,1,0
+j,expert,Galoli,Galolen,*pija,l,Central-Timor-type,1,0
+j,expert,Galoli,Galolen,*qaləjaw,l,Central-Timor-type,1,0
+j,expert,Galoli,Galolen,*qapəju,l,Central-Timor-type,1,0
+j,expert,Galoli,Galolen,*ŋajan,r,Timor-Babar-type,1,0
+j,expert,Habu,Habun,*ijuŋ,r,Timor-Babar-type,1,0
+j,expert,Habu,Habun,*maja,r,Timor-Babar-type,1,0
+j,expert,Habu,Habun,*pija,r,Timor-Babar-type,1,0
+j,expert,Habu,Habun,*qaləjaw,r,Timor-Babar-type,1,0
+j,expert,Habu,Habun,*ŋajan,r,Timor-Babar-type,1,0
+j,expert,LI,Idate,*bujəq,r,Timor-Babar-type,1,0
+j,expert,LI,Idate,*ijuŋ,n,other,1,0
+j,expert,LI,Idate,*maja,r,Timor-Babar-type,1,1
+j,expert,LI,Idate,*pija,l,Central-Timor-type,1,0
+j,expert,LI,Idate,*qaləjaw,∅,other,1,0
+j,expert,LI,Idate,*qapəju,k,other,1,0
+j,expert,LI,Idate,*ŋajan,r,Timor-Babar-type,1,1
+j,expert,LI,Lakalei,*ijuŋ,n,other,1,1
+j,expert,LI,Lakalei,*pija,l,Central-Timor-type,1,0
+j,expert,LI,Lakalei,*qaləjaw,∅,other,1,0
+j,expert,LI,Lakalei,*ŋajan,r,Timor-Babar-type,1,1
+j,expert,NCT,C. Mambae,*huaji,l,Central-Timor-type,1,0
+j,expert,NCT,C. Mambae,*ijuŋ,l,Central-Timor-type,1,0
+j,expert,NCT,C. Mambae,*pija,l,Central-Timor-type,1,0
+j,expert,NCT,Kemak,**ma-pəju,l,Central-Timor-type,1,0
+j,expert,NCT,Kemak,*huaji,l,Central-Timor-type,1,0
+j,expert,NCT,Kemak,*ijuŋ,l,Central-Timor-type,1,0
+j,expert,NCT,Kemak,*pija,l,Central-Timor-type,1,0
+j,expert,NCT,Kemak,*ŋajan,l,Central-Timor-type,1,0
+j,expert,NCT,NW. Mambae,*huaji,l,Central-Timor-type,1,0
+j,expert,NCT,NW. Mambae,*ijuŋ,l,Central-Timor-type,1,0
+j,expert,NCT,NW. Mambae,*pija,l,Central-Timor-type,1,0
+j,expert,NCT,S. Mambae,*ijuŋ,l,Central-Timor-type,1,0
+j,expert,NCT,S. Mambae,*pija,l,Central-Timor-type,1,0
+j,expert,NCT,S. Mambae,*ŋajan,l,Central-Timor-type,1,0
+j,expert,NCT,Tokodede,**ma-pəju,l,Central-Timor-type,1,0
+j,expert,NCT,Tokodede,*huaji,l,Central-Timor-type,1,0
+j,expert,NCT,Tokodede,*ijuŋ,l,Central-Timor-type,1,0
+j,expert,NCT,Tokodede,*pija,l,Central-Timor-type,1,0
+j,expert,NCT,Tokodede,*ŋajan,l,Central-Timor-type,1,0
+j,expert,Tetun,E. Tetun,*bujəq,r,Timor-Babar-type,1,0
+j,expert,Tetun,E. Tetun,*ijuŋ,r,Timor-Babar-type,1,0
+j,expert,Tetun,E. Tetun,*maja,r,Timor-Babar-type,1,0
+j,expert,Tetun,E. Tetun,*pija,r,Timor-Babar-type,1,0
+j,expert,Tetun,E. Tetun,*qaləjaw,r,Timor-Babar-type,1,0
+j,expert,Tetun,E. Tetun,*qapəju,r,Timor-Babar-type,1,0
+j,expert,Tetun,E. Tetun,*ŋajan,r,Timor-Babar-type,1,0
+j,expert,Welaun,Welaun,**ma-pəju,r,Timor-Babar-type,1,0
+j,expert,Welaun,Welaun,*huaji,l,Central-Timor-type,1,0
+j,expert,Welaun,Welaun,*ijuŋ,l,Central-Timor-type,1,0
+j,expert,Welaun,Welaun,*pija,r,Timor-Babar-type,1,0
+j,expert,Welaun,Welaun,*ŋajan,l,Central-Timor-type,1,0
+k,automatic,ET,naue1237,*iaku,k,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*ikamu,k,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*ikuR,k,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*kali,kʰ,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*kamiu,k,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*kaən,kʰ,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*kulit,k,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*lakaw,k,Timor-Babar-type,1,0
+k,automatic,ET,naue1237,*manuk,∅,Central-Timor-type,1,0
+k,automatic,ET,naue1237,*minak,∅,Central-Timor-type,1,0
+k,automatic,ET,naue1237,*tasik,∅,Central-Timor-type,1,0
+k,automatic,ET,waim1252,*dakih,k,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*iaku,k,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*ikamu,k,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*ikuR,k,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*kaRaw,kʼ,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*kahiwkahiwan,k,Timor-Babar-type,2,0
+k,automatic,ET,waim1252,*kamiu,k,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*kawanan,w,other,1,0
+k,automatic,ET,waim1252,*kaən,kʰ,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*kədi,kʰ,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*lakaw,k,Timor-Babar-type,1,0
+k,automatic,ET,waim1252,*manuk,∅,Central-Timor-type,1,0
+k,automatic,ET,waim1252,*tasik,∅,Central-Timor-type,1,0
+k,automatic,ET,waim1252,*wakaR,k,Timor-Babar-type,1,0
+k,automatic,Galoli,galo1243,*anak,∅,Central-Timor-type,1,0
+k,automatic,Galoli,galo1243,*hikan,ʔ,Central-Timor-type,1,0
+k,automatic,Galoli,galo1243,*iaku,g,other,1,0
+k,automatic,Galoli,galo1243,*ikuR,ʔ,Central-Timor-type,1,0
+k,automatic,Galoli,galo1243,*kabut,h,other,1,0
+k,automatic,Galoli,galo1243,*kawanan,m,other,1,0
+k,automatic,Galoli,galo1243,*kawiRi,m,other,1,0
+k,automatic,Galoli,galo1243,*manuk,∅,Central-Timor-type,1,0
+k,automatic,Galoli,galo1243,*namuk,∅,Central-Timor-type,1,0
+k,automatic,Galoli,galo1243,*tasik,∅,Central-Timor-type,1,0
+k,automatic,Habu,habu1241,*hikan,k,Timor-Babar-type,1,0
+k,automatic,Habu,habu1241,*iaku,k,Timor-Babar-type,1,0
+k,automatic,Habu,habu1241,*ikuR,k,Timor-Babar-type,1,0
+k,automatic,Habu,habu1241,*kamiu,k,Timor-Babar-type,1,0
+k,automatic,Habu,habu1241,*kaən,k,Timor-Babar-type,1,0
+k,automatic,Habu,habu1241,*lakaw,k,Timor-Babar-type,1,0
+k,automatic,Habu,habu1241,*manuk,∅,Central-Timor-type,1,0
+k,automatic,Habu,habu1241,*tasik,∅,Central-Timor-type,1,0
+k,automatic,LI,idat1237,*anak,n,other,1,0
+k,automatic,LI,idat1237,*hikan,k,Timor-Babar-type,1,0
+k,automatic,LI,idat1237,*iaku,∅,Central-Timor-type,1,0
+k,automatic,LI,idat1237,*kua,n,other,1,0
+k,automatic,LI,idat1237,*kuja,n,other,1,0
+k,automatic,LI,idat1237,*suksuk,k; ∅,mixed,2,0
+k,automatic,LI,idat1237,*tasik,∅,Central-Timor-type,1,0
+k,automatic,LI,idat1237-cribas,*anak,k,Timor-Babar-type,1,0
+k,automatic,LI,idat1237-cribas,*hikan,k,Timor-Babar-type,1,0
+k,automatic,LI,idat1237-cribas,*iaku,∅,Central-Timor-type,1,0
+k,automatic,LI,idat1237-cribas,*manuk,∅,Central-Timor-type,1,0
+k,automatic,LI,idat1237-cribas,*tasik,∅,Central-Timor-type,1,0
+k,automatic,LI,laka1255,*anak,k,Timor-Babar-type,1,0
+k,automatic,LI,laka1255,*hikan,k,Timor-Babar-type,1,0
+k,automatic,LI,laka1255,*iaku,∅,Central-Timor-type,1,0
+k,automatic,LI,laka1255,*manuk,∅,Central-Timor-type,1,0
+k,automatic,LI,laka1255,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243,*anak,r,other,1,0
+k,automatic,NCT,kema1243,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243,*kulit,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243,*mabusuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243,*minak,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243,*mənak,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-diir,*anak,r,other,1,0
+k,automatic,NCT,kema1243-diir,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-diir,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-diir,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-diir,*namuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-diir,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-kaila,*anak,r,other,1,0
+k,automatic,NCT,kema1243-kaila,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-kaila,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-kaila,*kali,h,other,1,0
+k,automatic,NCT,kema1243-kaila,*kulit,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-kaila,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-kaila,*minak,n,other,1,0
+k,automatic,NCT,kema1243-kaila,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-kutu,*anak,ŋ,other,1,0
+k,automatic,NCT,kema1243-kutu,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-kutu,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-kutu,*kədi,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-kutu,*namuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-kutu,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-lemi,*anak,r,other,1,0
+k,automatic,NCT,kema1243-lemi,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-lemi,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-lemi,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-lemi,*minak,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-lemi,*mənak,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-lemi,*namuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-lemi,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-leol,*anak,r,other,1,0
+k,automatic,NCT,kema1243-leol,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-leol,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-leol,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-leol,*minak,ŋ,other,1,0
+k,automatic,NCT,kema1243-leol,*mənak,ŋ,other,1,0
+k,automatic,NCT,kema1243-leol,*namuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-leol,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-leos,*anak,r,other,1,0
+k,automatic,NCT,kema1243-leos,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-leos,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-leos,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-leos,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-sane,*anak,r,other,1,0
+k,automatic,NCT,kema1243-sane,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,kema1243-sane,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-sane,*mabusuk,n,other,1,0
+k,automatic,NCT,kema1243-sane,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-sane,*minak,n,other,1,0
+k,automatic,NCT,kema1243-sane,*namuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,kema1243-sane,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306,*anak,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306,*tasik,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Caile,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-Caile,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Chatu,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-Chatu,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Claul,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-Claul,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Cliqu,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-Cliqu,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-NWbar,*anak,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-NWbar,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-NWbar,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-NWbar,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-NWhat,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-NWhat,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-NWhat,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-NWrai,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-NWrai,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-NWrai,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Sbeta,*anak,t,other,1,0
+k,automatic,NCT,mamb1306-Sbeta,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-Sbeta,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Sbeta,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Slete,*anak,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Slete,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-Slete,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Slete,*lakaw,l,other,1,0
+k,automatic,NCT,mamb1306-Slete,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Slete,*tuktuk,∅,Central-Timor-type,2,0
+k,automatic,NCT,mamb1306-Sudo,*anak,t,other,1,0
+k,automatic,NCT,mamb1306-Sudo,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,mamb1306-Sudo,*iaku,∅,Central-Timor-type,1,0
+k,automatic,NCT,mamb1306-Sudo,*manuk,n,other,1,0
+k,automatic,NCT,tuku1254,*Rəbək,∅,Central-Timor-type,1,0
+k,automatic,NCT,tuku1254,*anak,∅,Central-Timor-type,1,0
+k,automatic,NCT,tuku1254,*hikan,k,Timor-Babar-type,1,0
+k,automatic,NCT,tuku1254,*kamiu,k,Timor-Babar-type,1,0
+k,automatic,NCT,tuku1254,*kulit,k,Timor-Babar-type,1,0
+k,automatic,NCT,tuku1254,*kəpit,k,Timor-Babar-type,1,0
+k,automatic,NCT,tuku1254,*manuk,∅,Central-Timor-type,1,0
+k,automatic,NCT,tuku1254,*tasik,∅,Central-Timor-type,1,0
+k,automatic,Tetun,tetu1245-suai,*dikiq,ʔ,Central-Timor-type,1,0
+k,automatic,Tetun,tetu1245-suai,*iaku,ʔ,Central-Timor-type,1,0
+k,automatic,Tetun,tetu1245-suai,*ikuR,k,Timor-Babar-type,1,0
+k,automatic,Tetun,tetu1245-suai,*kawanan,kʷ,other,1,0
+k,automatic,Tetun,tetu1245-suai,*kulit,k,Timor-Babar-type,1,0
+k,automatic,Tetun,tetu1245-suai,*lakaw,r,other,1,0
+k,automatic,Tetun,tetu1245-suai,*manuk,s,other,1,0
+k,automatic,Welaun,west2547-mahein,*iaku,ʔ,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-mahein,*kaən,k,Timor-Babar-type,1,0
+k,automatic,Welaun,west2547-mahein,*kulit,∅,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-mahein,*manuk,∅,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-mahein,*tasik,∅,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-welaun,*dikiq,s,other,1,0
+k,automatic,Welaun,west2547-welaun,*iaku,ʔ,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-welaun,*ka,k,Timor-Babar-type,1,0
+k,automatic,Welaun,west2547-welaun,*kabut,b,other,1,0
+k,automatic,Welaun,west2547-welaun,*kali,∅,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-welaun,*kaən,∅,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-welaun,*kudug,k,Timor-Babar-type,1,0
+k,automatic,Welaun,west2547-welaun,*kulit,∅,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-welaun,*likud,ʔ,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-welaun,*manuk,∅,Central-Timor-type,1,0
+k,automatic,Welaun,west2547-welaun,*tasik,∅,Central-Timor-type,1,0
+k,expert,NCT,C. Mambae,*ikuR,∅,Central-Timor-type,1,0
+k,expert,NCT,C. Mambae,*kahiw,∅,Central-Timor-type,1,0
+k,expert,NCT,C. Mambae,*kahu,∅,Central-Timor-type,1,0
+k,expert,NCT,C. Mambae,*kutu,∅,Central-Timor-type,1,0
+k,expert,NCT,C. Mambae,*nakaw,∅,Central-Timor-type,1,0
+k,expert,NCT,C. Mambae,*sakay,s,other,1,0
+k,expert,NCT,C. Mambae,*siku,∅,Central-Timor-type,1,0
+k,expert,NCT,Kemak,*ikuR,ʔ,Central-Timor-type,1,0
+k,expert,NCT,Kemak,*kahiw,∅,Central-Timor-type,1,0
+k,expert,NCT,Kemak,*kahu,∅,Central-Timor-type,1,0
+k,expert,NCT,Kemak,*kutu,∅,Central-Timor-type,1,0
+k,expert,NCT,Kemak,*nakaw,∅,Central-Timor-type,1,0
+k,expert,NCT,Kemak,*sakay,∅,Central-Timor-type,1,0
+k,expert,NCT,Kemak,*siku,ʔ,Central-Timor-type,1,0
+k,expert,NCT,NW. Mambae,*ikuR,∅,Central-Timor-type,1,0
+k,expert,NCT,NW. Mambae,*kahiw,∅,Central-Timor-type,1,0
+k,expert,NCT,NW. Mambae,*kutu,∅,Central-Timor-type,1,0
+k,expert,NCT,NW. Mambae,*nakaw,∅,Central-Timor-type,1,0
+k,expert,NCT,NW. Mambae,*sakay,s,other,1,0
+k,expert,NCT,NW. Mambae,*siku,∅,Central-Timor-type,1,0
+k,expert,NCT,S. Mambae,*ikuR,∅,Central-Timor-type,1,0
+k,expert,NCT,S. Mambae,*kahiw,∅,Central-Timor-type,1,0
+k,expert,NCT,S. Mambae,*kahu,∅,Central-Timor-type,1,0
+k,expert,NCT,S. Mambae,*kutu,∅,Central-Timor-type,1,0
+k,expert,NCT,S. Mambae,*nakaw,t,other,1,0
+k,expert,NCT,S. Mambae,*sakay,s,other,1,0
+k,expert,NCT,S. Mambae,*siku,k,Timor-Babar-type,1,0
+k,expert,NCT,Tokodede,*ikuR,k,Timor-Babar-type,1,0
+k,expert,NCT,Tokodede,*kahiw,k,Timor-Babar-type,1,0
+k,expert,NCT,Tokodede,*kahu,k,Timor-Babar-type,1,0
+k,expert,NCT,Tokodede,*kutu,k,Timor-Babar-type,1,0
+k,expert,NCT,Tokodede,*nakaw,ʔ,Central-Timor-type,1,0
+k,expert,NCT,Tokodede,*sakay,ʔ,Central-Timor-type,1,0
+k,expert,Welaun,Welaun,*ikuR,ʔ,Central-Timor-type,1,0
+k,expert,Welaun,Welaun,*kahiw,∅,Central-Timor-type,1,0
+k,expert,Welaun,Welaun,*kahu,∅,Central-Timor-type,1,0
+k,expert,Welaun,Welaun,*kutu,∅,Central-Timor-type,1,0
+k,expert,Welaun,Welaun,*nakaw,ʔ,Central-Timor-type,1,0
+k,expert,Welaun,Welaun,*sakay,ʔ,Central-Timor-type,1,0
+k,expert,Welaun,Welaun,*siku,ʔ,Central-Timor-type,1,0
+p,automatic,ET,naue1237,*ihap,∅,Timor-Babar-type,1,0
+p,automatic,ET,naue1237,*palu,b,Central-Timor-type,1,0
+p,automatic,ET,waim1252,*dumpul,b,Central-Timor-type,1,0
+p,automatic,ET,waim1252,*palu,b,Central-Timor-type,1,0
+p,automatic,ET,waim1252,*panaq,h,Timor-Babar-type,1,0
+p,automatic,Galoli,galo1243,*panaq,r,other,1,0
+p,automatic,Galoli,galo1243,*əpat,h,Timor-Babar-type,1,0
+p,automatic,Habu,habu1241,*hipi,h,Timor-Babar-type,1,0
+p,automatic,Habu,habu1241,*nipən,ʔ,Timor-Babar-type,1,0
+p,automatic,LI,idat1237,*manipis,h,Timor-Babar-type,1,1
+p,automatic,LI,idat1237,*palu,p,Central-Timor-type,1,0
+p,automatic,LI,idat1237,*əpat,ʔ,Timor-Babar-type,1,1
+p,automatic,LI,idat1237-cribas,*əpat,∅,Timor-Babar-type,1,1
+p,automatic,LI,laka1255,*manipis,h,Timor-Babar-type,1,1
+p,automatic,LI,laka1255,*nipən,∅,Timor-Babar-type,1,0
+p,automatic,LI,laka1255,*palu,b,Central-Timor-type,1,1
+p,automatic,LI,laka1255,*əpat,ʔ,Timor-Babar-type,1,1
+p,automatic,NCT,kema1243,*apa,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243,*hapuy,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243,*palu,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-diir,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-diir,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-diir,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-kaila,*dumpul,k,other,1,0
+p,automatic,NCT,kema1243-kaila,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-kaila,*palu,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-kaila,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-kutu,*ipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-kutu,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-kutu,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-kutu,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-lemi,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-lemi,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-lemi,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-leol,*hipi,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-leol,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-leol,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-leol,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-leos,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-leos,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-leos,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-sane,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-sane,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,kema1243-sane,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Caile,*apa,b,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Caile,*nipən,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Caile,*əpat,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Chatu,*nipən,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Chatu,*əpat,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Claul,*manipis,h,Timor-Babar-type,1,0
+p,automatic,NCT,mamb1306-Claul,*nipən,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Claul,*əpat,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Cliqu,*nipən,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Cliqu,*əpat,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWbar,*apa,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWbar,*ipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWbar,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWbar,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWhat,*ipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWhat,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWhat,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWrai,*ipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWrai,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-NWrai,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Sbeta,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Slete,*əpat,f,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Sudo,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,mamb1306-Sudo,*əpat,p,Central-Timor-type,1,0
+p,automatic,NCT,tuku1254,*kəpit,ʔ,Timor-Babar-type,1,0
+p,automatic,NCT,tuku1254,*nipay,p,Central-Timor-type,1,0
+p,automatic,NCT,tuku1254,*nipən,p,Central-Timor-type,1,0
+p,automatic,NCT,tuku1254,*palu,b,Central-Timor-type,1,0
+p,automatic,NCT,tuku1254,*əpat,p,Central-Timor-type,1,0
+p,automatic,Tetun,tetu1245-suai,*manipis,ʔ,Timor-Babar-type,1,0
+p,automatic,Tetun,tetu1245-suai,*nipən,h,Timor-Babar-type,1,0
+p,automatic,Tetun,tetu1245-suai,*palu,b,Central-Timor-type,1,0
+p,automatic,Tetun,tetu1245-suai,*piliq,h,Timor-Babar-type,1,0
+p,automatic,Tetun,tetu1245-suai,*əpat,h,Timor-Babar-type,1,0
+p,automatic,Welaun,west2547-mahein,*əpat,∅,Timor-Babar-type,1,0
+p,automatic,Welaun,west2547-welaun,*apa,s,other,1,0
+p,automatic,Welaun,west2547-welaun,*manipis,ʔ,Timor-Babar-type,1,0
+p,automatic,Welaun,west2547-welaun,*piliq,h,Timor-Babar-type,1,0
+p,automatic,Welaun,west2547-welaun,*əpat,∅,Timor-Babar-type,1,0
+p,expert,ET,Midiki,*pija,h,Timor-Babar-type,1,0
+p,expert,ET,Midiki,*pitu,h,Timor-Babar-type,1,0
+p,expert,ET,Midiki,*punti,h,Timor-Babar-type,1,0
+p,expert,ET,Midiki,*əpat,h,Timor-Babar-type,1,0
+p,expert,ET,Naueti,*pija,h,Timor-Babar-type,1,0
+p,expert,ET,Naueti,*punti,h,Timor-Babar-type,1,0
+p,expert,ET,Naueti,*əpat,h,Timor-Babar-type,1,0
+p,expert,ET,Waimaha,*ma-nipis,h,Timor-Babar-type,1,0
+p,expert,ET,Waimaha,*pija,h,Timor-Babar-type,1,0
+p,expert,ET,Waimaha,*pitu,h,Timor-Babar-type,1,0
+p,expert,ET,Waimaha,*punti,h,Timor-Babar-type,1,0
+p,expert,ET,Waimaha,*əpat,h,Timor-Babar-type,1,0
+p,expert,Galoli,Galolen,*hapuy,m,other,1,0
+p,expert,Galoli,Galolen,*ma-nipis,∅,Timor-Babar-type,1,0
+p,expert,Galoli,Galolen,*pija,h,Timor-Babar-type,1,0
+p,expert,Galoli,Galolen,*pitu,h,Timor-Babar-type,1,0
+p,expert,Galoli,Galolen,*əpat,h,Timor-Babar-type,1,0
+p,expert,Habu,Habun,*hapuy,h,Timor-Babar-type,1,0
+p,expert,Habu,Habun,*pija,h,Timor-Babar-type,1,0
+p,expert,Habu,Habun,*pitu,h,Timor-Babar-type,1,0
+p,expert,Habu,Habun,*əpat,h,Timor-Babar-type,1,0
+p,expert,LI,Idate,*hapuy,w,Timor-Babar-type,1,0
+p,expert,LI,Idate,*ma-nipis,h,Timor-Babar-type,1,1
+p,expert,LI,Idate,*pija,∅,Timor-Babar-type,1,0
+p,expert,LI,Idate,*pitu,h,Timor-Babar-type,1,1
+p,expert,LI,Idate,*əpat,∅,Timor-Babar-type,1,1
+p,expert,LI,Lakalei,*hapuy,w,Timor-Babar-type,1,0
+p,expert,LI,Lakalei,*pija,∅,Timor-Babar-type,1,0
+p,expert,LI,Lakalei,*pitu,h,Timor-Babar-type,1,1
+p,expert,LI,Lakalei,*əpat,∅,Timor-Babar-type,1,1
+p,expert,NCT,C. Mambae,*hapuy,f,Central-Timor-type,1,0
+p,expert,NCT,C. Mambae,*nipən,f,Central-Timor-type,1,0
+p,expert,NCT,C. Mambae,*pija,f,Central-Timor-type,1,0
+p,expert,NCT,C. Mambae,*puqun,f,Central-Timor-type,1,0
+p,expert,NCT,C. Mambae,*əpat,f,Central-Timor-type,1,0
+p,expert,NCT,Kemak,*hapuy,p,Central-Timor-type,1,0
+p,expert,NCT,Kemak,*nipən,p,Central-Timor-type,1,0
+p,expert,NCT,Kemak,*pija,p,Central-Timor-type,1,0
+p,expert,NCT,Kemak,*puqun,p,Central-Timor-type,1,0
+p,expert,NCT,Kemak,*pusəj,p,Central-Timor-type,1,0
+p,expert,NCT,Kemak,*əpat,p,Central-Timor-type,1,0
+p,expert,NCT,NW. Mambae,*hapuy,p,Central-Timor-type,1,0
+p,expert,NCT,NW. Mambae,*nipən,p,Central-Timor-type,1,0
+p,expert,NCT,NW. Mambae,*pija,p,Central-Timor-type,1,0
+p,expert,NCT,NW. Mambae,*puqun,p,Central-Timor-type,1,0
+p,expert,NCT,NW. Mambae,*əpat,p,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (B.),*hapuy,f,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (B.),*nipən,f,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (B.),*pija,f,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (B.),*puqun,f,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (B.),*pusəj,f,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (B.),*əpat,f,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (H.),*hapuy,p,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (H.),*nipən,p,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (H.),*pija,p,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (H.),*pusəj,p,Central-Timor-type,1,0
+p,expert,NCT,S. Mambae (H.),*əpat,p,Central-Timor-type,1,0
+p,expert,NCT,Tokodede,*hapuy,p,Central-Timor-type,1,0
+p,expert,NCT,Tokodede,*nipən,p,Central-Timor-type,1,0
+p,expert,NCT,Tokodede,*pija,p,Central-Timor-type,1,0
+p,expert,NCT,Tokodede,*puqun,p,Central-Timor-type,1,0
+p,expert,NCT,Tokodede,*pusəj,p,Central-Timor-type,1,0
+p,expert,NCT,Tokodede,*əpat,p,Central-Timor-type,1,0
+p,expert,Tetun,East Tetun,*hapuy,h,Timor-Babar-type,1,0
+p,expert,Tetun,East Tetun,*ma-nipis,h,Timor-Babar-type,1,0
+p,expert,Tetun,East Tetun,*nipay,h,Timor-Babar-type,1,0
+p,expert,Tetun,East Tetun,*pija,h,Timor-Babar-type,1,0
+p,expert,Tetun,East Tetun,*pitu,h,Timor-Babar-type,1,0
+p,expert,Tetun,East Tetun,*punti,h,Timor-Babar-type,1,0
+p,expert,Tetun,East Tetun,*əpat,h,Timor-Babar-type,1,0
+p,expert,Tetun,Fehan Tetun,*hapuy,ʔ,Timor-Babar-type,1,0
+p,expert,Tetun,Fehan Tetun,*ma-nipis,ʔ,Timor-Babar-type,1,0
+p,expert,Tetun,Fehan Tetun,*nipay,ʔ,Timor-Babar-type,1,0
+p,expert,Tetun,Fehan Tetun,*pija,h,Timor-Babar-type,1,0
+p,expert,Tetun,Fehan Tetun,*pitu,h,Timor-Babar-type,1,0
+p,expert,Tetun,Fehan Tetun,*punti,h,Timor-Babar-type,1,0
+p,expert,Tetun,Fehan Tetun,*əpat,h,Timor-Babar-type,1,0
+p,expert,Welaun,Welaun,*hapuy,ʔ,Timor-Babar-type,1,0
+p,expert,Welaun,Welaun,*pija,h,Timor-Babar-type,1,0
+p,expert,Welaun,Welaun,*puqun,h,Timor-Babar-type,1,0
+p,expert,Welaun,Welaun,*pusəj,h,Timor-Babar-type,1,0
+p,expert,Welaun,Welaun,*əpat,h,Timor-Babar-type,1,0
+ŋ,automatic,ET,naue1237,*dəŋəR,n,Timor-Babar-type,1,0
+ŋ,automatic,ET,naue1237,*ijuŋ,∅,other,1,0
+ŋ,automatic,ET,waim1252,*dəŋəR,n,Timor-Babar-type,1,0
+ŋ,automatic,ET,waim1252,*taŋis,n,Timor-Babar-type,1,0
+ŋ,automatic,Galoli,galo1243,*haŋin,n,Timor-Babar-type,1,0
+ŋ,automatic,Galoli,galo1243,*laŋit,n,Timor-Babar-type,1,0
+ŋ,automatic,Galoli,galo1243,*madiŋdiŋ,n; ∅,Timor-Babar-type,2,0
+ŋ,automatic,Galoli,galo1243,*taŋis,n,Timor-Babar-type,1,0
+ŋ,automatic,Habu,habu1241,*dəŋəR,n,Timor-Babar-type,1,0
+ŋ,automatic,Habu,habu1241,*haŋin,n,Timor-Babar-type,1,0
+ŋ,automatic,Habu,habu1241,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,Habu,habu1241,*maRaŋaw,n,Timor-Babar-type,1,0
+ŋ,automatic,Habu,habu1241,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,automatic,Habu,habu1241,*ujuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,Habu,habu1241,*ŋajan,n,Timor-Babar-type,1,0
+ŋ,automatic,LI,idat1237,*buŋa,n,Timor-Babar-type,1,0
+ŋ,automatic,LI,idat1237,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,LI,idat1237,*maRaŋaw,n,Timor-Babar-type,1,1
+ŋ,automatic,LI,idat1237,*naŋuy,m,other,1,0
+ŋ,automatic,LI,idat1237,*taliŋa,n,Timor-Babar-type,1,0
+ŋ,automatic,LI,idat1237,*ŋajan,n,Timor-Babar-type,1,1
+ŋ,automatic,LI,idat1237-cribas,*buŋa,n,Timor-Babar-type,1,0
+ŋ,automatic,LI,idat1237-cribas,*ijuŋ,r,other,1,1
+ŋ,automatic,LI,idat1237-cribas,*naŋuy,n,Timor-Babar-type,1,1
+ŋ,automatic,LI,idat1237-cribas,*taliŋa,n,Timor-Babar-type,1,0
+ŋ,automatic,LI,idat1237-cribas,*ŋajan,n,Timor-Babar-type,1,1
+ŋ,automatic,LI,laka1255,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,LI,laka1255,*naŋuy,n,Timor-Babar-type,1,1
+ŋ,automatic,LI,laka1255,*ŋajan,n,Timor-Babar-type,1,1
+ŋ,automatic,NCT,kema1243,*dəŋəR,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,kema1243,*haŋin,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,kema1243-diir,*ijuŋ,r,other,1,0
+ŋ,automatic,NCT,kema1243-kaila,*ijuŋ,r,other,1,0
+ŋ,automatic,NCT,kema1243-kaila,*maRaŋaw,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,kema1243-kutu,*ijuŋ,ŋ,other,1,0
+ŋ,automatic,NCT,kema1243-kutu,*maRaŋaw,ŋ,other,1,0
+ŋ,automatic,NCT,kema1243-kutu,*ŋajan,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,kema1243-lemi,*ijuŋ,r,other,1,0
+ŋ,automatic,NCT,kema1243-lemi,*taliŋa,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,kema1243-leol,*maRaŋaw,ŋ,other,1,0
+ŋ,automatic,NCT,kema1243-leos,*haŋin,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,kema1243-sane,*ijuŋ,r,other,1,0
+ŋ,automatic,NCT,kema1243-sane,*maRaŋaw,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Caile,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Caile,*ujuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Chatu,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Chatu,*ujuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Claul,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Claul,*ujuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Cliqu,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Cliqu,*ujuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-NWbar,*ijuŋ,∅,other,1,0
+ŋ,automatic,NCT,mamb1306-NWbar,*taliŋa,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,mamb1306-NWhat,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-NWhat,*taliŋa,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-NWhat,*ujuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-NWrai,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-NWrai,*taliŋa,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,mamb1306-NWrai,*ujuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,NCT,mamb1306-Sbeta,*ijuŋ,∅,other,1,0
+ŋ,automatic,NCT,mamb1306-Sbeta,*taliŋa,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,mamb1306-Slete,*ijuŋ,∅,other,1,0
+ŋ,automatic,NCT,mamb1306-Slete,*taliŋa,g,Central-Timor-type,1,0
+ŋ,automatic,NCT,mamb1306-Sudo,*ijuŋ,∅,other,1,0
+ŋ,automatic,NCT,mamb1306-Sudo,*taliŋa,g,Central-Timor-type,1,0
+ŋ,automatic,Tetun,tetu1245-suai,*maRaŋaw,n,Timor-Babar-type,1,0
+ŋ,automatic,Tetun,tetu1245-suai,*madiŋdiŋ,n; ∅,Timor-Babar-type,2,0
+ŋ,automatic,Tetun,tetu1245-suai,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,automatic,Tetun,tetu1245-suai,*taliŋa,n,Timor-Babar-type,1,0
+ŋ,automatic,Tetun,tetu1245-suai,*taŋis,n,Timor-Babar-type,1,0
+ŋ,automatic,Tetun,tetu1245-suai,*ŋajan,n,Timor-Babar-type,1,0
+ŋ,automatic,Welaun,west2547-mahein,*ijuŋ,n,Timor-Babar-type,1,0
+ŋ,automatic,Welaun,west2547-mahein,*maRaŋaw,n,Timor-Babar-type,1,0
+ŋ,automatic,Welaun,west2547-mahein,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,automatic,Welaun,west2547-welaun,*maRaŋaw,ʔ,other,1,0
+ŋ,automatic,Welaun,west2547-welaun,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Midiki,*laŋit,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Midiki,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Midiki,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Midiki,*ŋuda,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Naueti,*laŋit,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Naueti,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Naueti,*ŋadas,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Naueti,*ŋuda,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Waimaʔa,*laŋit,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Waimaʔa,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Waimaʔa,*ŋadas,n,Timor-Babar-type,1,0
+ŋ,expert,ET,Waimaʔa,*ŋuda,n,Timor-Babar-type,1,0
+ŋ,expert,Galoli,Galolen,*haŋin,n,Timor-Babar-type,1,0
+ŋ,expert,Galoli,Galolen,*saŋapuluq,n,Timor-Babar-type,1,0
+ŋ,expert,Galoli,Galolen,*ŋajan,n,Timor-Babar-type,1,0
+ŋ,expert,Habu,Habun,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,expert,Habu,Habun,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,Habu,Habun,*taliŋa,n,Timor-Babar-type,1,0
+ŋ,expert,LI,Idate,*naŋuy,n,Timor-Babar-type,1,1
+ŋ,expert,LI,Idate,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,LI,Idate,*taliŋa,n,Timor-Babar-type,1,0
+ŋ,expert,LI,Lakalei,*naŋuy,n,Timor-Babar-type,1,1
+ŋ,expert,LI,Lakalei,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,LI,Lakalei,*taliŋa,n,Timor-Babar-type,1,0
+ŋ,expert,NCT,C. Mambae,**ŋəlu,k,Central-Timor-type,1,0
+ŋ,expert,NCT,C. Mambae,*sa-ŋa-puluq,k,Central-Timor-type,1,0
+ŋ,expert,NCT,C. Mambae,*sumaŋəd,k,Central-Timor-type,1,0
+ŋ,expert,NCT,C. Mambae,*təliŋa,k,Central-Timor-type,1,0
+ŋ,expert,NCT,Kemak,*dəŋəR,g,Central-Timor-type,1,0
+ŋ,expert,NCT,Kemak,*sa-ŋa-puluq,∅,other,1,0
+ŋ,expert,NCT,Kemak,*sumaŋəd,g,Central-Timor-type,1,0
+ŋ,expert,NCT,Kemak,*təliŋa,g,Central-Timor-type,1,0
+ŋ,expert,NCT,Kemak,*ŋajan,g,Central-Timor-type,1,0
+ŋ,expert,NCT,NW. Mambae,**ŋəlu,g,Central-Timor-type,1,0
+ŋ,expert,NCT,NW. Mambae,*sa-ŋa-puluq,g,Central-Timor-type,1,0
+ŋ,expert,NCT,NW. Mambae,*sumaŋəd,g,Central-Timor-type,1,0
+ŋ,expert,NCT,NW. Mambae,*təliŋa,g,Central-Timor-type,1,0
+ŋ,expert,NCT,S. Mambae,**ŋəlu,k,Central-Timor-type,1,0
+ŋ,expert,NCT,S. Mambae,*sa-ŋa-puluq,g,Central-Timor-type,1,0
+ŋ,expert,NCT,S. Mambae,*sumaŋəd,k,Central-Timor-type,1,0
+ŋ,expert,NCT,S. Mambae,*təliŋa,g,Central-Timor-type,1,0
+ŋ,expert,NCT,S. Mambae,*ŋajan,k,Central-Timor-type,1,0
+ŋ,expert,NCT,Tokodede,**ŋəlu,g,Central-Timor-type,1,0
+ŋ,expert,NCT,Tokodede,*sa-ŋa-puluq,g,Central-Timor-type,1,0
+ŋ,expert,NCT,Tokodede,*sumaŋəd,g,Central-Timor-type,1,0
+ŋ,expert,NCT,Tokodede,*təliŋa,g,Central-Timor-type,1,0
+ŋ,expert,NCT,Tokodede,*ŋajan,g,Central-Timor-type,1,0
+ŋ,expert,Tetun,E. Tetun,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,expert,Tetun,E. Tetun,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,Tetun,E. Tetun,*ŋadas,n,Timor-Babar-type,2,0
+ŋ,expert,Tetun,E. Tetun,*ŋuda,n,Timor-Babar-type,1,0
+ŋ,expert,Tetun,Fehan Tetun,*laŋit,n,Timor-Babar-type,1,0
+ŋ,expert,Tetun,Fehan Tetun,*naŋuy,n,Timor-Babar-type,1,0
+ŋ,expert,Tetun,Fehan Tetun,*saŋəlaR,n,Timor-Babar-type,1,0
+ŋ,expert,Tetun,Fehan Tetun,*ŋadas,n,Timor-Babar-type,1,0
+ŋ,expert,Tetun,Fehan Tetun,*ŋuda,n,Timor-Babar-type,1,0
+ŋ,expert,Welaun,Welaun,**ŋəlu,k,Central-Timor-type,1,0
+ŋ,expert,Welaun,Welaun,*dəŋəR,k,Central-Timor-type,1,0
+ŋ,expert,Welaun,Welaun,*sa-ŋa-puluq,k,Central-Timor-type,1,0
+ŋ,expert,Welaun,Welaun,*sumaŋəd,k,Central-Timor-type,1,0
+ŋ,expert,Welaun,Welaun,*təliŋa,k,Central-Timor-type,1,0
+ŋ,expert,Welaun,Welaun,*ŋajan,k,Central-Timor-type,1,0
