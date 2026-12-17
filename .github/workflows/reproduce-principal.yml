@@ -37,7 +37,10 @@ jobs:
       - name: Recompute post-hoc comparative-phonology audit (E58-E59)
         run: python src/45_addendum17.py all
       - name: Verify E58-E59 outputs match the committed audit
-        run: git diff --exit-code -- results/literature/e58_ct_innovations.csv results/literature/e58_token_tests.csv results/literature/e58_etyma_audit.csv results/literature/e58_summary.json results/literature/e59_ma_p.csv results/literature/e59_ma_p.json
+        run: |
+          test -s results/literature/e58_etyma_audit.csv
+          git add -N results/literature/e58_etyma_audit.csv
+          git diff --exit-code -- results/literature/e58_ct_innovations.csv results/literature/e58_token_tests.csv results/literature/e58_etyma_audit.csv results/literature/e58_summary.json results/literature/e59_ma_p.csv results/literature/e59_ma_p.json
       - name: Reproduce principal analysis, figures, paper and supplement
         env:
           IQTREE: iqtree2
@@ -55,7 +58,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add paper/liabut.pdf paper/liabut_supplement.pdf
+          git add results/literature/e58_etyma_audit.csv paper/liabut.pdf paper/liabut_supplement.pdf
           if ! git diff --cached --quiet; then
             git commit -m 'Publish reproducible Liabut paper build [skip ci]'
             # The build also regenerates tracked figures and intermediate files. The runner is disposable,
@@ -72,6 +75,7 @@ jobs:
           name: liabut-principal-reproduction
           path: |
             results/principal_estimates.csv
+            results/literature/e58_etyma_audit.csv
             paper/*.pdf
             paper/*.tex
           if-no-files-found: warn
