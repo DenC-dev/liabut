@@ -97,7 +97,7 @@ To rerun the full set of analyses, run:
 bash reproduce.sh full
 ```
 
-The full instructions, including software requirements and details about the results, are in [REPLICATION.md](REPLICATION.md). To rebuild the paper PDFs, run `bash paper/build.sh`.
+The software requirements and comparison criteria are in [REPLICATION.md](REPLICATION.md); the full command sequence and steps requiring manual input are in [FULL_REPRODUCTION.md](FULL_REPRODUCTION.md). To rebuild the paper PDFs, run `bash paper/build.sh`.
 
 The project also has automated checks that test whether the published results match the data and code. These checks help catch mistakes in the analysis, but they do not independently verify every transcription or linguistic judgment in the source material.
 
