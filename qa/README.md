@@ -2,6 +2,8 @@
 
 Run from the repository root (or any directory):
 
+- `python qa/check_full_reproduction.py` checks that the full-reproduction command list is present, shell-parseable, and points to scripts that exist.
+
 - `python qa/check_release.py` checks release integrity.
 - `python qa/benchmark_cognates.py` reproduces descriptive agreement scores for D2 automatic LexStat/SCA clusters generated on the full dataset and writes `qa/cognate_benchmark.json`.
 - `python qa/heldout_cognate_evaluation.py` trains a pairwise phonological-similarity classifier and evaluates it with leave-one-lect-out and concept-held-out splits. It writes `qa/heldout_cognate_evaluation.json` and an uncertainty-ranked `qa/cognate_review_queue.csv`.
