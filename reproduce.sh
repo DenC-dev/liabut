@@ -21,7 +21,7 @@ if [[ "$mode" == "full" ]]; then
   export LEGACY_NFD="${LEGACY_NFD:-1}"
   step "upstream data at pinned commits"; ./src/01_fetch.sh
   # every step of README.md "Rerun", in order
-  ( cd src && sed -n '/^\`\`\`$/,/^\`\`\`$/p' ../README.md | sed '1d;$d' | grep -v '^pip install' | grep -v '^\./src/01_fetch' \
+  ( cd src && sed -n '/^```bash$/,/^```$/p' ../FULL_REPRODUCTION.md | sed '1d;$d' | grep -v '^pip install' | grep -v '^\\./src/01_fetch' \\
       | grep -v '^cd src' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
           if [[ "$line" == *"<"* ]]; then echo "-- skipped (needs a local file or clone; run by hand): $line"; continue; fi
           echo "-- $line"; bash -c "${line%%#*}"; done )
@@ -37,6 +37,10 @@ step "audit trail and decisive comparisons"
 ( cd src && python3 43_addendum14.py audit && python3 43_addendum14.py decisive && python3 43_addendum14.py reflexes >/dev/null )
 step "principal estimates"
 python3 src/44_principal.py
+if [[ "$mode" == "full" ]]; then
+  step "final decision and legacy figures"
+  ( cd src && python3 12_decide.py && python3 13_figures.py )
+fi
 step "figures, paper and supplement"
 bash paper/build.sh
 echo; echo "done in $(( $(date +%s) - t0 )) s"
