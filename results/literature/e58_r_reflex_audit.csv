@@ -1,0 +1,22 @@
+source_type,source_file,lect,glottocode,table,caption,form_id,etymon,concept,form,target,position,reflex_raw,reflex_interpretation,source_note,ned
+automatic,derived/reflex_atlas/automatic_tokens.csv,idat1237,idat1237,,,idat1237-dry-1,*maRaŋaw,dry,marɑn,R,medial,r,r-retained,,0.429
+automatic,derived/reflex_atlas/automatic_tokens.csv,idat1237,idat1237,,,idat1237-to_come-1,*maRi,to_come,maː,R,medial,-,zero,,0.5
+automatic,derived/reflex_atlas/automatic_tokens.csv,idat1237,idat1237,,,idat1237-salt-1,*qasiRa,salt,masi,R,medial,-,zero,,0.5
+automatic,derived/reflex_atlas/automatic_tokens.csv,idat1237,idat1237,,,idat1237-to_sleep-1,*tuduR,to_sleep,duʔur,R,final,r,r-retained,,0.4
+automatic,derived/reflex_atlas/automatic_tokens.csv,idat1237-cribas,idat1237,,,idat1237-cribas-to_come-1,*maRi,to_come,maː,R,medial,-,zero,,0.5
+automatic,derived/reflex_atlas/automatic_tokens.csv,idat1237-cribas,idat1237,,,idat1237-cribas-shoulder-1,*qabaRa,shoulder,labas,R,medial,s,other-reflex,,0.5
+automatic,derived/reflex_atlas/automatic_tokens.csv,idat1237-cribas,idat1237,,,idat1237-cribas-salt-1,*qasiRa,salt,masi,R,medial,-,zero,,0.5
+expert,derived/reflex_atlas/expert_tokens.csv,Idate,idat1237,04-10,Eastern Timor and Lakalei-Idate *R,04-10-1-1448,*daRaq,,raa-n,R,medial,-,zero,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Idate,idat1237,04-10,Eastern Timor and Lakalei-Idate *R,04-10-4-1451,*daRəq,,larek,R,medial,r,r-retained,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Idate,idat1237,04-10,Eastern Timor and Lakalei-Idate *R,04-10-3-1450,*diRi,,ba-rii,R,medial,i,other-reflex,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Idate,idat1237,04-10,Eastern Timor and Lakalei-Idate *R,04-10-2-1449,*diRus,,a-rius,R,medial,i,other-reflex,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Idate,idat1237,04-10,Eastern Timor and Lakalei-Idate *R,04-10-5-1452,*duRi,,lurik,R,medial,r,r-retained,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Idate,idat1237,04-10,Eastern Timor and Lakalei-Idate *R,04-10-6-1453,*ma-iRaq,,meran,R,medial,r,r-retained,aligned,
+automatic,derived/reflex_atlas/automatic_tokens.csv,laka1255,laka1255,,,laka1255-to_come-1,*maRi,to_come,maːn,R,medial,n,other-reflex,,0.5
+automatic,derived/reflex_atlas/automatic_tokens.csv,laka1255,laka1255,,,laka1255-salt-1,*qasiRa,salt,masiː,R,medial,-,zero,,0.5
+expert,derived/reflex_atlas/expert_tokens.csv,Lakalei,laka1255,04-10,Eastern Timor and Lakalei-Idate *R,04-10-1-1440,*daRaq,,raa-n,R,medial,-,zero,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Lakalei,laka1255,04-10,Eastern Timor and Lakalei-Idate *R,04-10-4-1443,*daRəq,,lare,R,medial,r,r-retained,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Lakalei,laka1255,04-10,Eastern Timor and Lakalei-Idate *R,04-10-3-1442,*diRi,,amiri,R,medial,r,r-retained,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Lakalei,laka1255,04-10,Eastern Timor and Lakalei-Idate *R,04-10-2-1441,*diRus,,rius,R,medial,-,zero,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Lakalei,laka1255,04-10,Eastern Timor and Lakalei-Idate *R,04-10-5-1444,*duRi,,rui-n,R,medial,-,zero,aligned,
+expert,derived/reflex_atlas/expert_tokens.csv,Lakalei,laka1255,04-10,Eastern Timor and Lakalei-Idate *R,04-10-6-1445,*ma-iRaq,,meren,R,medial,r,r-retained,aligned,
