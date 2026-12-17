@@ -20,6 +20,8 @@ One classification places Idaté and Lakalei with languages such as Mambae, Kema
 
 Liabut tests these competing ideas. It also looks at a second question: whether **Welaun** is more closely related to Tetun or to the languages of Central Timor.
 
+A useful published benchmark is Edwards (2018), which makes a more fine-grained distinction: it places Lakalei in an Eastern Timor subgroup within the broader Timor-Wetar-Babar group, while placing Idaté in the broader group but outside that narrower subgroup. It places Welaun with Kemak, Tokodede and Mambae in Central Timor. The paper attributes its Lakalei and Idaté comparison forms to Virginia Dawson (personal communication, 2014). Liabut treats these as external proposals to test, not as labels to assume. See the [Edwards (2018) benchmark audit](results/literature/edwards_2018_external_benchmark.md).
+
 ## How does the research work?
 
 The project brings together word lists and information about sound changes from published linguistic research.
