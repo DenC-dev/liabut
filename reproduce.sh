@@ -20,11 +20,10 @@ if [[ "$mode" == "full" ]]; then
   # round). LEGACY_NFD=1 reproduces them exactly; set LEGACY_NFD=0 for the corrected screen (one more D2 flag).
   export LEGACY_NFD="${LEGACY_NFD:-1}"
   step "upstream data at pinned commits"; ./src/01_fetch.sh
-  # every step of README.md "Rerun", in order
-  ( cd src && sed -n '/^```bash$/,/^```$/p' ../FULL_REPRODUCTION.md | sed '1d;$d' | grep -v '^pip install' | grep -v '^\\./src/01_fetch' \\
-      | grep -v '^cd src' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
-          if [[ "$line" == *"<"* ]]; then echo "-- skipped (needs a local file or clone; run by hand): $line"; continue; fi
-          echo "-- $line"; bash -c "${line%%#*}"; done )
+  # every step in FULL_REPRODUCTION.md, in order
+  ( cd src && sed -n '/^```bash$/,/^```$/p' ../FULL_REPRODUCTION.md | sed '1d;$d' | grep -v '^pip install' | grep -v '^\\./src/01_fetch' | grep -v '^cd src' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
+      if [[ "$line" == *"<"* ]]; then echo "-- skipped (needs a local file or clone; run by hand): $line"; continue; fi
+      echo "-- $line"; bash -c "${line%%#*}"; done )
 fi
 
 step "sound changes: E42 and the reversibility sweep (E56)"
