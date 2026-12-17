@@ -1,6 +1,6 @@
 # For an independent replicator
 
-Liabut's analyses have so far been run only by the author (with AI assistance). Before the results are relied on, someone not involved should rerun the main analyses. This file says what to rerun, what to compare, and what counts as agreement.
+Liabut's analyses have so far been run only by the author. Before the results are relied on, someone not involved should rerun the main analyses. This file says what to rerun, what to compare, and what counts as agreement.
 
 ## Set-up
 
