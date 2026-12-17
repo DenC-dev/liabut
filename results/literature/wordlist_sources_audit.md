@@ -123,3 +123,16 @@ Andrew Kline's bibliography lists Collins et al. (2006) under both Idaté and La
 5. Obtain Hull (2002) and Edwards (2021) pp. 77–86 to document the history and evidential basis of Lakalei classification.
 
 No files have been downloaded from PARADISEC in this update. The catalogue describes the available text, audio and transcription assets, but actual access, extraction, deduplication and phonological verification remain outstanding.
+
+
+## Retrieval verification update (16 December 2026)
+
+A further attempt was made to retrieve the actual source files rather than rely on catalogue descriptions.
+
+- The OE8 and VD1 item pages could not be opened by the current browser retrieval route. PARADISEC's official instructions confirm that users must register, sign in, and accept the archive's access agreement; open access is still conditional on those steps. See the [getting-started guide](https://paradisec-archive.github.io/PARADISEC_workflows/02_getting-started.html) and [deposit/access page](https://www.paradisec.org.au/deposit/).
+- The PARADISEC catalogue documents an OAI-PMH item metadata endpoint, but the specific GetRecord requests for the OE8 and VD1 items were not accessible from this environment. Metadata access is not equivalent to access to the underlying files.
+- A search result associated a University of Melbourne Minerva Access bitstream URL with Hull (1998), but opening that exact URL returned an unrelated Lisa Palmer paper. Treat that result as a bad/misassociated link, not as a Hull scan. Do not cite or download it as Hull (1998).
+- Bibliographic pagination for Hull (1998) is inconsistent: Glottolog and ASJP give pp. 97–174; Andrew Kline's bibliography and several other citations give pp. 97–202. Confirm against the actual volume before finalizing the citation.
+- The local runtime again failed DNS resolution for the PARADISEC and Minerva Access hosts. No archive files, Hull scan, or new lexical forms were downloaded or imported.
+
+A detailed, reproducible acquisition and import procedure is now in [ACQUISITION_PROTOCOL.md](../../ACQUISITION_PROTOCOL.md). It specifies the archive item manifest, staging layout, canonical transcription fields, duplicate checks, audio-review rules, and the gate before data can enter the analysis.
