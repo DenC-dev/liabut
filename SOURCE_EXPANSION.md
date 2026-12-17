@@ -87,6 +87,66 @@ Ross also points to several sources that can strengthen regional comparison but 
 
 Source: Ross (2025), especially the organization and data-source discussion and the Idalaka and Welauan entries (pp. 241–242, 269–270 and 255–256).
 
+
+
+## PARADISEC item-level audit and Lakalei source hunt (16 December 2026)
+
+This section records catalogue-level findings from the PARADISEC collections, checked against their item descriptions and the TLCMap catalogue mirrors. These are catalogue metadata findings; the underlying audio and text files have not yet been downloaded or checked against Liabut's existing forms.
+
+### OE8: Kemak and Welaun Survey
+
+The OE8 collection is described as a survey of Kemak and Welaun in Belu, Indonesia, carried out with support from the Language and Culture Unit in Kupang. Access is listed as open subject to agreeing to PARADISEC access conditions. The following Welaun materials are explicitly described in the catalogue:
+
+| Item | Material | Locality / informants | Integration priority |
+|---|---|---|---|
+| [Welaun20171204_OeleuWordlist](https://catalog.paradisec.org.au/repository/OE8/Welaun20171204_OeleuWordlist) | 265-item list; original elicitation transcription, typed phonemic version, recording and incomplete TextGrid. Typed version resolves some segment differences against the recording. | Oele'u hamlet, Bauhoo village; recorded 4 Dec 2017. | High. Transcribe from typed file, then verify disputed segments against audio. |
+| [Welaun20171204_OeleuStory](https://catalog.paradisec.org.au/repository/OE8/Welaun20171204_OeleuStory) | Short text about life in Oele'u. Most unclear sections were checked with the narrator about a month later. | Oele'u; 5 Dec 2017. | Medium. Useful for grammatical and lexical attestations, not a wordlist substitute. |
+| [Welaun20180110_MaheinWordlist](https://catalog.paradisec.org.au/repository/OE8/Welaun20180110_MaheinWordlist) | 265-item list; original and typed phonemic versions, recording and incomplete TextGrid. | Mahein hamlet, Bauda'ok village; 10 Jan 2018. | High. Compare with Oele'u to test intra-language variation. |
+| [Welaun20180110_MaheinStory1](https://catalog.paradisec.org.au/repository/OE8/Welaun20180110_MaheinStory1) | Farming story; first-pass transcription has many unclear sections requiring native-speaker checking. | Mahein; 10 Jan 2018. | Medium-low until checked. |
+| [Welaun20180110_MaheinStory2](https://catalog.paradisec.org.au/repository/OE8/Welaun20180110_MaheinStory2) | Text about life in Mahein; narrator moved away from the recording area, making some sections less clear. | Mahein; 10 Jan 2018. | Medium-low; inspect audio and transcription quality. |
+| [Welaun20180111_OeleuLongWdlst](https://catalog.paradisec.org.au/repository/OE8/Welaun20180111_OeleuLongWdlst) | 630-item long list, with typed phonemic TSV and recording/TextGrid materials. | Oele'u, Bauhoo; elicited in one session from five named informants. | **Highest.** This is the largest explicitly catalogued Welaun lexical source. Preserve its five-informant/single-session structure; do not treat each informant as an independent list. |
+
+The OE8 collection also has [BeluWordlists](https://catalog.paradisec.org.au/repository/OE8/BeluWordlists), a combined TSV of the 265-item Kemak and Welaun lists. The catalogue explicitly says this combined file excludes the longer 630-item Oele'u lists. A corrected merge is also described. Do not count the combined TSV as another independent source: it is a derivative compilation of the individual lists. Compare it against the individual files and use the corrected merge only as a cross-check.
+
+**Transcription cautions:** retain the original and typed forms; the archive says the typed phonemic version has been checked against the recording where it differs (notably glottal stops). Use audio as the final authority. Preserve locality and speaker/session metadata. Do not merge Oele'u and Mahein forms before testing variation. The catalogue uses the Kemak ISO code for these items, but identifies the language as Welaun/Bekais; store Welaun as the lect and preserve the archive's metadata discrepancy.
+
+Collection landing page: [PARADISEC OE8](https://catalog.paradisec.org.au/repository/OE8). Catalogue overview: [TLCMap OE8 item inventory](https://tlcmap.org/layers/1077).
+
+### VD1: Manatuto survey, Idaté items
+
+The VD1 collection catalogue describes a Manatuto survey. The item-level inventory identifies the following Idaté material:
+
+| Item | Material | Date / note | Integration priority |
+|---|---|---|---|
+| [idt20140203_01](https://catalog.paradisec.org.au/repository/VD1/idt20140203_01) | Idaté story | 3 Feb 2014 | Medium; check transcription and lexical novelty. |
+| [idt20140203_02](https://catalog.paradisec.org.au/repository/VD1/idt20140203_02) | Idaté story | 3 Feb 2014 | Medium. |
+| [idt20140206_01](https://catalog.paradisec.org.au/repository/VD1/idt20140206_01) | “The monkey and the mouse” | 6 Feb 2014 | Medium. |
+| [idt20140206_02](https://catalog.paradisec.org.au/repository/VD1/idt20140206_02) | “The monkey and wild chicken” | 6 Feb 2014 | Medium. |
+| [idt20140206_03](https://catalog.paradisec.org.au/repository/VD1/idt20140206_03) | Idaté story | 6 Feb 2014 | Medium; catalogue title is generic. |
+| [idt20140206_04](https://catalog.paradisec.org.au/repository/VD1/idt20140206_04) | Idaté story | 6 Feb 2014 | Medium; catalogue title is generic. |
+| [idt20140210_wordlist](https://catalog.paradisec.org.au/repository/VD1/idt20140210_wordlist) | 226-item Idaté wordlist, recorded and transcribed by Virginia Dawson | 10 Feb 2014; original file name identifies a Swadesh-200 elicitation. | High for duplicate comparison; do not assume all 226 entries are additional to LexiRumah. |
+
+Ross (2025) also cites a Dadu'a story in VD1; that is not an Idaté item. The catalogue's item inventory makes clear that the Idaté story set and the 226-item wordlist are separate records. Check overlap with the 149-form Cribas Idaté LexiRumah list at the form level, not by comparing list sizes alone. Determine the VD1 speaker/locality metadata from the original catalogue records and recording headers before assigning a lect label. Access is listed as open subject to PARADISEC access conditions.
+
+Collection landing page: [PARADISEC VD1](https://catalog.paradisec.org.au/repository/VD1). Catalogue overview: [TLCMap VD1 item inventory](https://tlcmap.org/layers/1137).
+
+### Lakalei: what the source hunt actually found
+
+The current source hunt has not uncovered a standalone Lakalei dictionary or grammar beyond the comparative material already known. It did, however, identify three useful evidence streams:
+
+1. **Hull (1998), “The basic lexical affinities of Timor's Austronesian languages.”** This is the key full comparative list source cited for Lakalei. Glottolog's current Lakalei record explicitly points to Hull (1998) and Edwards (2021), pp. 77–86, for subclassification. Obtain the complete Hull chapter and audit its Lakalei column against the LexiRumah list.
+2. **Edwards (2021), *Rote-Meto Comparative Dictionary*.** Its eastern Timor comparison table explicitly includes Lakalei and Idaté side by side for a small set of forms (including ‘four’, ‘seven’, ‘how much’, ‘banana’, ‘fire’ and ‘thin’). This is valuable comparative evidence, but not a full Lakalei wordlist and not a new independent field collection. The dictionary is already listed above.
+3. **Collins et al. (2006), “Quantitative Ethnobotany of Two East Timorese Cultures.”** The study compares Laklei and Idaté plant-use knowledge and reports 86 medicinal plant species across the two cultures. It is not a linguistic wordlist. It is a targeted lead for elicited plant names and potentially culturally specific vocabulary: obtain the full article and its appendices/methods, then determine whether vernacular names are recorded, which language each name belongs to, and whether the Laklei data can be tied to individual informants/localities. Do not ingest plant taxa as Lakalei lexical forms unless the article provides the actual vernacular form and clear language attribution. [DOI](https://doi.org/10.1663/0013-0001(2006)60%5B347%3AQEOTET%5D2.0.CO%3B2); [AGRIS record](https://agris.fao.org/search/en/providers/122535/records/65df794fb766d82b1801ef3d).
+
+Andrew Kline's [Timor-Leste Languages Bibliography](https://andrewlkline.github.io/bibliography/) currently lists Collins et al. (2006) under both Idaté and Lakalei, but does not list a separate Lakalei grammar or dictionary. The bibliography is maintained from a public Zotero group and rebuilt daily. Glottolog's Lakalei record likewise points to Hull (1998) and Edwards (2021) for classification. This supports a focused acquisition plan, not the stronger claim that no other unpublished or local documentation exists.
+
+**Next Lakalei actions, in order:**
+- Obtain Hull (1998) and extract the complete Lakalei comparative column with page-level provenance.
+- Obtain Collins et al. (2006), inspect its methods, tables and any appendices for actual Laklei vernacular plant names.
+- Contact the authors/relevant institutions for underlying Lakalei/Idaté elicitation notes or wordlists if the published article does not contain the forms.
+- Search local Timorese university and National Institute of Linguistics holdings for unpublished Lakalei school materials, theses and community dictionaries.
+- Keep the search for Lakalei-specific recordings open; the current public bibliography and archive checks have not yet surfaced a clearly identified Lakalei PARADISEC collection.
+
 ## Acquisition and integration rules
 
 1. Check whether each item is already represented in `data/d1/forms.csv`, `data/upstream/`, `derived/`, or the source audits before importing it.
