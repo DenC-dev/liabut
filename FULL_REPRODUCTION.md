@@ -42,7 +42,8 @@ python3 27_alcantara.py parse <Alcantara 2015 thesis PDF>
 python3 27_alcantara.py reflexes
 python3 27_alcantara.py rerun
 python3 28_innovations_contact.py
-python3 29_contactrees.py xml
+CT_CHAIN=1500000 CT_CAP=200 CT_TAG=ct_A_nogamma python3 29_contactrees.py xml
+CT_CHAIN=1500000 CT_CAP=200 CT_GAMMA=1 CT_TAG=ct_B_gamma python3 29_contactrees.py xml
 python3 30_more_tests.py all
 python3 31_borrowing_abc.py
 python3 33_dating.py run && python3 33_dating.py summarize
