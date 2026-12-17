@@ -108,3 +108,14 @@ The official PDF is now directly readable from the University of Hawaiʻi reposi
 The newly extracted `e58_r_reflex_audit.csv` contains 21 existing focal-lect *R records from Liabut's two reflex atlases. It has 20 medial records and one final record, with **no initial *R- examples**. The 12 expert-atlas records are all medial; the nine automatic-atlas records comprise eight medial and one final. These records are useful for auditing medial/final *R, but they cannot test the initial *R- distinction in Edwards (2018). The earlier hand-coded *baqəRu/*duRi comparison is also medial and should not be described as a test of the Eastern Timor subgroup criterion.
 
 This is a concrete data gap, not evidence against the subgroup. The next acquisition should target words with secure initial PMP *R- reconstructions in both lects, then separately verify the medial *-R- > w control. See the [official PDF](https://evols.library.manoa.hawaii.edu/bitstreams/09525319-6034-4e97-b77a-d11ad49d1751/download), Table 29 and discussion at pp. 87–88.
+
+
+### Source-table audit: the only initial-*R entry is non-cognate
+
+I also inspected the underlying `derived/ge2026_tables/forms.csv` entries for target `R` in Table 04-10. The new [e58_r_source_audit.csv](e58_r_source_audit.csv) preserves all 16 Lakalei/Idaté rows and their original `Cognate` flag:
+
+- Each lect has six entries marked cognate, all with **medial** *-R-.
+- Each lect also has two entries marked non-cognate: *baqəRu ‘new’ (medial *-R-) and *Rumaq ‘house’ (initial *R-).
+- The only initial-*R- candidate in this source table is therefore *Rumaq. The table records Lakalei **lehu** and Idaté **ada**, and marks both as `Cognate=False`. They cannot be used as evidence for reflexes of PMP *R-.
+
+This explains why the reflex-token audit contains no initial *R- rows: the only initial candidate in the source table is explicitly excluded by the source's cognacy coding. The existing valid Liabut forms therefore do not test Edwards's initial-*R- subgroup diagnostic. Do not silently reverse the source's cognacy decisions to create evidence. The next step is to find additional, independently supported initial-*R- cognate sets or request Dawson's underlying 2014 list and inspect the forms and cognacy judgments.
