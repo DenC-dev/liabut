@@ -148,7 +148,7 @@ Andrew Kline's current [bibliography](https://andrewlkline.github.io/bibliograph
 
 A major additional source has now been checked: Owen Edwards (2018), “Top-Down Historical Phonology of Rote-Meto,” *Journal of the Southeast Asian Linguistics Society* 11(1): 63–90, DOI 10.5281/zenodo.1402559. The [University of Hawaiʻi repository record](https://hdl.handle.net/10524/52421) identifies the article and its 1.44 MB PDF; the [full text](https://www.academia.edu/124926640/Top_Down_Historical_Phonology_of_Rote_Meto_1) was inspected.
 
-This changes how the literature review should frame the competing classifications. Edwards (2018: 86–87) does **not** place Idaté and Lakalei together in a single narrow subgroup:
+This changes how the literature review should frame the competing classifications. Edwards (2018: 87–88) does **not** place Idaté and Lakalei together in a single narrow subgroup:
 
 - Both are included in a broader Timor-Wetar-Babar grouping on the basis of PMP *n, *ñ and *ŋ merging to /n/, with *p > h (often followed by loss of /h/) as supporting evidence.
 - Lakalei is placed in a narrower Eastern Timor subgroup with Tetun, Waimaha, Midiki, Habun and Galoli, based on PMP *R > Ø.
