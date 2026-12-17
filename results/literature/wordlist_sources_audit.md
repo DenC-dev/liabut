@@ -142,3 +142,19 @@ A detailed, reproducible acquisition and import procedure is now in [ACQUISITION
 The FAO AGRIS record and the article abstract confirm that Collins et al. compare Laklei and Idaté medicinal-plant traditions across 86 species; 11 species were reportedly used by both cultures, and only six had similar mentions. This is useful because the study treats Laklei and Idaté as distinguishable cultural groups and may preserve language-specific plant terminology. However, the abstract does not expose the lexical tables or establish that all plant names are recorded in Lakalei/Idaté rather than another lingua franca. It is therefore a **conditional lexical source**, not an 86-item wordlist. The full article and tables must be inspected before extracting any forms. See the [FAO AGRIS record](https://agris.fao.org/search/en/providers/122535/records/65df794fb766d82b1801ef3d) and [Andrew Kline bibliography entry](https://andrewlkline.github.io/bibliography/).
 
 Andrew Kline's current [bibliography](https://andrewlkline.github.io/bibliography/) lists Collins et al. (2006) under Lakalei; his separate [language-resources page](https://andrewlkline.github.io/resources/) lists Hull (2002) under Lakalei. Keep those pages distinct when recording discovery provenance.
+
+
+## Edwards (2018): external classification and underlying Dawson data
+
+A major additional source has now been checked: Owen Edwards (2018), “Top-Down Historical Phonology of Rote-Meto,” *Journal of the Southeast Asian Linguistics Society* 11(1): 63–90, DOI 10.5281/zenodo.1402559. The [University of Hawaiʻi repository record](https://hdl.handle.net/10524/52421) identifies the article and its 1.44 MB PDF; the [full text](https://www.academia.edu/124926640/Top_Down_Historical_Phonology_of_Rote_Meto_1) was inspected.
+
+This changes how the literature review should frame the competing classifications. Edwards (2018: 86–87) does **not** place Idaté and Lakalei together in a single narrow subgroup:
+
+- Both are included in a broader Timor-Wetar-Babar grouping on the basis of PMP *n, *ñ and *ŋ merging to /n/, with *p > h (often followed by loss of /h/) as supporting evidence.
+- Lakalei is placed in a narrower Eastern Timor subgroup with Tetun, Waimaha, Midiki, Habun and Galoli, based on PMP *R > Ø.
+- Idaté is explicitly excluded from that narrower Eastern Timor subgroup, though it remains in the broader Timor-Wetar-Babar grouping.
+- Welaun is grouped with Kemak, Tokodede and Mambae in Central Timor, based on *ŋ > g, with later *g > k in Welaun and some Mambae. Edwards suggests *j > l, *b > f and *d > r as possible additional support, but qualifies these as less secure.
+
+Most importantly for source acquisition, Edwards's footnote 21 says the Lakalei and Idaté forms in Table 29 (along with Midiki and Habun) came from **Virginia Dawson, personal communication, 2014**. This is a direct new lead for the underlying Lakalei list. It may overlap with the Dawson/PARADISEC VD1 Idaté material, but that identity is not established. Do not count the article's summary table, Dawson's underlying forms, and VD1 as independent datasets until the source history is reconciled.
+
+See [edwards_2018_external_benchmark.md](edwards_2018_external_benchmark.md) for the full claim-by-claim summary and a sound-change audit checklist. No lexical forms were imported and no analysis was rerun.
