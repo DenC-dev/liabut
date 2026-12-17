@@ -33,6 +33,60 @@ These are already part of Liabut's source base or provenance record:
 - [Timor-Leste language resources](https://andrewlkline.github.io/resources/) and [bibliography](https://andrewlkline.github.io/bibliography/) — discovery tools, not new lexical datasets.
 - Alcantara (2015), Idaté phonetic and phonological description — the 184-example appendix is already represented in the repository. [Thesis record](https://teses.usp.br/teses/disponiveis/8/8139/tde-11052015-171431/pt-br.html).
 
+## Additions identified in Ross (2025)
+
+Ross, Melody Ann. (2025). “Documentation of Timor-Leste’s National Languages: A Literary Review 1998–2024.” *Diálogos* 10: 239–278. [DOI: 10.53930/27892182.dialogos.10.185](https://doi.org/10.53930/27892182.dialogos.10.185). The review is organized by macro-region and language. Its Idalaka and Welauan sections identify the following items that should be represented explicitly in the acquisition ledger.
+
+### Idalaka: Idaté, Lakalei, Isni and Lolein
+
+Ross groups Idaté, Isni, Lakalei and Lolein under “Idalaka,” describing the name as a portmanteau based on Idaté and Lakalei. The article gives 2015 census figures of 14,178 Idaté speakers and 3,669 Lakalei speakers. It reports a grammar and phonetic analysis for Idaté, but does not identify a comparable Lakalei grammar or wordlist in its Idalaka bibliography. Treat that as a gap in this review, not proof that no Lakalei documentation exists.
+
+| Source identified by Ross | What it may add | Status in Liabut / next step |
+|---|---|---|
+| dos Santos, H. P. (2006), *Dialetu idaté*, BA thesis, Universidade Nacional Timor Lorosa’e | Idaté dialect description; potentially useful for lect differentiation and locality metadata. | **Add to acquisition queue.** Locate the thesis and inspect its data before deciding whether it contributes independent lexical observations. |
+| Ferreira, L., & Morito, A. (2005a), *Hakerek kona ba Timor Loro Sa’e* 14 | Short Idaté text/material. | **Add to acquisition queue.** Locate issue 14; extract only forms supported by context and preserve text-level provenance. |
+| Ferreira, L., & Morito, A. (2005b), *Hakerek kona ba Timor Loro Sa’e* 15, Part II | Further Idaté text/material. | **Add to acquisition queue.** Locate issue 15, Part II; check overlap with issue 14 and Ferreira’s dictionary. |
+| Dawson, V. (collector), Edwards, O., Cristo Rei, J., & da Cunha, A. (2014), PARADISEC VD1 | Ross states that Idaté texts and wordlists from the documentation project are archived in PARADISEC. | **Partly represented.** The VD1 Idaté wordlist record is already listed above. Preserve the archive's own identifiers and check for additional recordings/texts. Ross's bibliography entry in this section names a Dadu'a story, so do not treat that particular citation as the Idaté wordlist itself. |
+| Purwa, I. M. (1994), *Struktur bahasa Idate* | Grammar and examples. | **Already listed above.** |
+| Ferreira, L. (2005), *Ma ta su’ar idate* | Idaté–English dictionary. | **Already listed above.** |
+| Alcantara, M. X. (2015), *Descrição fonética e fonológica da língua Idaté do Timor Leste* | Phonetic and phonological analysis. | **Already represented** in the repository; do not import a duplicate appendix. |
+
+Ross explicitly says Isni and Lolein remain undocumented in the sources reviewed, while reporting Hull's suggestion that Lolein may be a “colonial” variety of Isni. This is a hypothesis attributed to Hull, not an established classification. Do not collapse Isni and Lolein or use their absence from the review as evidence for a subgrouping.
+
+**Lakalei gap:** Ross supplies no dedicated Lakalei item in the Idalaka bibliography. Keep Lakalei source discovery as a high-priority task. Search for locally held dictionaries, school materials, theses, unpublished wordlists and archival recordings, and record locality/variety rather than treating all “Idalaka” material as interchangeable.
+
+### Welaun / Welauan / Wekais
+
+Ross lists the language under the Western and Cross-Border Groups, with the names Bekais, Becais, Wekais and Walauan, ISO 639-3 code wlh, Glottolog code wela1235, and a 2015 speaker estimate of 4,000. The article says that before Edwards's work, the two resources it identified were Hull's general description and da Silva's Wekais–Tetun dictionary. It describes Edwards's field recordings and grammatical description as the only digitally accessible documentation known to the author at the time.
+
+| Source identified by Ross | What it may add | Status in Liabut / next step |
+|---|---|---|
+| da Silva, G. P-B. (2012), *Disionáriu Wekais-Tetun* | Wekais–Tetun lexical material. | **Already listed above.** Obtain a copy and check permission; retain the Wekais label and source locality. |
+| Hull, G. (2003), “Lia-Bekais nia Fatin iha Dalen-Lubun Timór,” *Studies in Languages and Cultures of East Timor* 5: 55–78 | Earlier description and classification discussion. | **Add to acquisition queue.** Obtain the article and compare its analysis with Edwards (2019), especially the argument against treating Welaun as a Tetun dialect. |
+| Owen, E. (2019), “Reintroducing Welaun,” *Oceanic Linguistics* 58(1): 31–58. DOI: [10.1353/ol.2019.0002](https://doi.org/10.1353/ol.2019.0002) | Fieldwork-based grammatical description, phonology, wordlists and glossed text. | **Already listed above.** Ensure the full article and its underlying examples are represented in the source audit, not just the citation. |
+| Edwards, O. (collector). (2017), *Kemak and Welaun Survey*, PARADISEC collection OE8. [Collection DOI](https://dx.doi.org/10.26278/5ba5158ca65e0) | Archived Welaun and Kemak recordings/materials. | **Add archive collection to acquisition queue.** Inspect item-level metadata and access conditions; identify Welaun items, localities, speakers, dates and transcription availability. |
+
+Do not treat “Welauan,” “Welaun,” “Wekais” and “Bekais” as automatically interchangeable data labels. Preserve each source's own label and record any normalization separately. Ross reports vigorous contact with Baikeno and Tokodede and widespread bilingualism; this is relevant contact context, not by itself evidence of genetic affiliation.
+
+### Comparative controls and context (not target-language additions)
+
+Ross also points to several sources that can strengthen regional comparison but should not be mistaken for new Idaté or Lakalei observations:
+
+- Owen (2016), “Parallel sound correspondences in Uab Meto,” *Oceanic Linguistics* 55(1): 52–86, DOI: [10.1353/ol.2016.0008](https://doi.org/10.1353/ol.2016.0008). Useful methodological and regional comparative context for evaluating regular correspondences.
+- Culhane (2018), *Consonant insertions: A synchronic and diachronic account of Amfo’an*, ANU honours thesis, DOI: [10.25911/5cc975ee25843](https://doi.org/10.25911/5cc975ee25843). A possible western Timor comparative control.
+- Tarno et al. (1992), *Tata Bahasa Dawan*. A grammatical reference for Dawan/Uab Meto, not direct target-language lexical evidence.
+- Ross notes that reliable documentation of Tetun Terik is difficult to isolate because archives and language codes often conflate it with other Tetun varieties. Historical works she lists include Mendes & Laranjeira (1935), *Dicionário Tétum-Português*, and Tilman (1996), *Matadalan nosi tetun - Timór lian*. Use only entries demonstrably attributable to Tetun Terik, and keep this material as comparative context rather than merging it into target datasets.
+
+### Interpretation and data-quality cautions
+
+1. Ross's article is a bibliographic review, not a new comparative dataset. Its classifications, speaker counts and statements about documentation should be cited as claims made by Ross, not treated as primary linguistic evidence.
+2. Its statement that Lakalei is at one extreme of an Idalaka continuum is a framing reported by the article. Liabut should test the relationship with independently sourced forms and regular sound correspondences rather than assume it.
+3. The article's claim that Isni and Lolein remain undocumented is bounded by the literature reviewed through 2024; it is not an exhaustive proof of non-documentation.
+4. The Welaun discussion distinguishes a language with its own ISO code from earlier claims that it was a Tetun dialect. Keep this as a classification issue to assess against the primary data.
+5. Before importing any source, check data/d1/forms.csv, data/upstream/, derived/ and existing audits. A second catalogue record or re-publication of the same field material is not an independent sample.
+
+Source: Ross (2025), especially the organization and data-source discussion and the Idalaka and Welauan entries (pp. 241–242, 269–270 and 255–256).
+
 ## Acquisition and integration rules
 
 1. Check whether each item is already represented in `data/d1/forms.csv`, `data/upstream/`, `derived/`, or the source audits before importing it.
