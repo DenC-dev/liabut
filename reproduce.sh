@@ -24,8 +24,8 @@ if [[ "$mode" == "full" ]]; then
   (
     cd src
     test -s ../FULL_REPRODUCTION.md
-    grep -q '^\x60\x60\x60bash$' ../FULL_REPRODUCTION.md || { echo "Missing bash command block in FULL_REPRODUCTION.md" >&2; exit 1; }
-    sed -n '/^\x60\x60\x60bash$/,/^\x60\x60\x60$/p' ../FULL_REPRODUCTION.md | sed '1d;$d' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
+    grep -q '^```bash$' ../FULL_REPRODUCTION.md || { echo "Missing bash command block in FULL_REPRODUCTION.md" >&2; exit 1; }
+    sed -n '/^```bash$/,/^```$/p' ../FULL_REPRODUCTION.md | sed '1d;$d' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
       if [[ "$line" == *"<"* ]]; then echo "-- skipped (needs a local file or clone; run by hand): $line"; continue; fi
       [[ -z "$line" ]] && continue
       echo "-- $line"; bash -c "${line%%#*}"
