@@ -9,7 +9,7 @@ E58 has two parts. (a) A hand-coded table, one row per Central Timor change, giv
 The coding is in CODING below, so a reviewer can change it. (b) Token tests on both reflex atlases for five diagnostic
 consonants, with Lakalei-Idate tokens near-identical to a Tetun form for the same etymon (normalised edit distance
 <= 0.34) removed. Writes results/literature/e58_ct_innovations.csv, e58_token_tests.csv, e58_summary.json,
-e59_ma_p.csv and e59_ma_p.json.
+e59_ma_p.csv, e59_ma_p.json, and the etymon-level e58_etyma_audit.csv.
 """
 import json
 import os
@@ -132,8 +132,24 @@ def e58():
     coding.to_csv(os.path.join(LIT, "e58_ct_innovations.csv"), index=False)
     t = tokens()
     rows = []
+    etyma_audit = []
     for tgt, (cs, ts, lab) in DIAG.items():
         d = t[t.Target == tgt]
+        # Preserve the underlying observations at the etymon level. Token counts can
+        # overstate replication when several forms come from the same etymon.
+        for (atlas, group, lect, etymon), part in d.groupby(
+                ["atlas", "G", "Lect", "Etymon"], dropna=False, sort=True):
+            reflexes = sorted(set(part.Rf.astype(str)))
+            has_ct = any(reflex in cs for reflex in reflexes)
+            has_tb = any(reflex in ts for reflex in reflexes)
+            reflex_class = ("mixed" if has_ct and has_tb else
+                            "Central-Timor-type" if has_ct else
+                            "Timor-Babar-type" if has_tb else "other")
+            etyma_audit.append(dict(
+                target=tgt, atlas=atlas, group=group, lect=lect, etymon=etymon,
+                reflexes="; ".join(reflexes), reflex_class=reflex_class,
+                token_count=len(part), Tetun_like_token_count=int(part.tetun_like.sum())
+            ))
 
         def cnt(s):
             return int(s.Rf.isin(cs).sum()), int(s.Rf.isin(ts).sum())
@@ -149,6 +165,10 @@ def e58():
                          p_LI_vs_TB_other=float(fisher_exact([list(li), list(tbo)])[1])))
     tests = pd.DataFrame(rows)
     tests.to_csv(os.path.join(LIT, "e58_token_tests.csv"), index=False)
+    audit = pd.DataFrame(etyma_audit).sort_values(
+        ["target", "atlas", "group", "lect", "etymon"], kind="stable"
+    )
+    audit.to_csv(os.path.join(LIT, "e58_etyma_audit.csv"), index=False)
     summ = dict(
         note="Post hoc (Addendum 17). Not part of the pre-registered decision, which stays 'unresolved'.",
         ct_changes_with_data=int((coding["class"] != "no_data").sum()),
