@@ -37,7 +37,7 @@ jobs:
       - name: Recompute post-hoc comparative-phonology audit (E58-E59)
         run: python src/45_addendum17.py all
       - name: Verify E58-E59 outputs match the committed audit
-        run: git diff --exit-code -- results/literature/e58_ct_innovations.csv results/literature/e58_token_tests.csv results/literature/e58_summary.json results/literature/e59_ma_p.csv results/literature/e59_ma_p.json
+        run: git diff --exit-code -- results/literature/e58_ct_innovations.csv results/literature/e58_token_tests.csv results/literature/e58_etyma_audit.csv results/literature/e58_summary.json results/literature/e59_ma_p.csv results/literature/e59_ma_p.json
       - name: Reproduce principal analysis, figures, paper and supplement
         env:
           IQTREE: iqtree2
