@@ -5,7 +5,7 @@
 #                                 codings and tree samples, rebuilds results/principal_estimates.csv, the figures,
 #                                 the paper PDF and supplement.
 #   bash reproduce.sh full        runs the whole pipeline from the upstream data (many hours; MrBayes, IQ-TREE and,
-#                                 for E19/E39, BEAST 2.6.7 with contacTrees). The order follows README.md.
+#                                 for E19/E39, BEAST 2.6.7 with contacTrees). The command sequence is in FULL_REPRODUCTION.md.
 #
 # Needs: Python 3.10+ with requirements.txt; IQ-TREE 2.3.6 ($IQTREE); MrBayes 3.2.7a ($MRBAYES) for full;
 # pandoc 3 and XeLaTeX for the paper. Seeds are fixed in the scripts (1234 unless stated).
@@ -21,9 +21,16 @@ if [[ "$mode" == "full" ]]; then
   export LEGACY_NFD="${LEGACY_NFD:-1}"
   step "upstream data at pinned commits"; ./src/01_fetch.sh
   # every step in FULL_REPRODUCTION.md, in order
-  ( cd src && sed -n '/^```bash$/,/^```$/p' ../FULL_REPRODUCTION.md | sed '1d;$d' | grep -v '^pip install' | grep -v '^\\./src/01_fetch' | grep -v '^cd src' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
+  (
+    cd src
+    test -s ../FULL_REPRODUCTION.md
+    grep -q '^\x60\x60\x60bash$' ../FULL_REPRODUCTION.md || { echo "Missing bash command block in FULL_REPRODUCTION.md" >&2; exit 1; }
+    sed -n '/^\x60\x60\x60bash$/,/^\x60\x60\x60$/p' ../FULL_REPRODUCTION.md | sed '1d;$d' | sed 's|MRBAYES=/path/to/mb ||' | while IFS= read -r line; do
       if [[ "$line" == *"<"* ]]; then echo "-- skipped (needs a local file or clone; run by hand): $line"; continue; fi
-      echo "-- $line"; bash -c "${line%%#*}"; done )
+      [[ -z "$line" ]] && continue
+      echo "-- $line"; bash -c "${line%%#*}"
+    done
+  )
 fi
 
 step "sound changes: E42 and the reversibility sweep (E56)"
