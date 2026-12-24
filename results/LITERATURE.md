@@ -850,7 +850,7 @@ No new analysis. A check of every dataset, coding, script output and document fo
 - **Documents.** Corrected the `Role` values and the location of the E27 coding in `DATA_DICTIONARY.md`; the addenda for E1 to E6 in the Supplement's register (E4 was never declared); a broken table in `derived/README.md`; the run times in `reproduce.sh` and `REPLICATION.md`; and the repository names, dates and pins in `PROVENANCE.md`.
 - **Checked and fine.** No duplicate form IDs; every form in exactly one cognate set per coding, and no set crosses concepts; each lect's concept count matches its forms; segments match forms apart from documented normalisation (tie bars, aspiration, ABVD's `:` for `ː`); no garbled characters in any text file; and `reproduce.sh principal` reproduces every main-text estimate.
 
-## Twelfth round: the comparative-method check (Addendum 17, post hoc)
+## Twelfth round: the comparative-method check (Addendum 17, post hoc; corrected by Addendum 19)
 
 Script: `src/45_addendum17.py`. Outputs in `results/literature/e58_*` and `e59_*`. Nothing here was declared in advance; the pre-registered C1 verdict stays "unresolved".
 
@@ -858,17 +858,29 @@ Script: `src/45_addendum17.py`. Outputs in `results/literature/e58_*` and `e59_*
 
 Grimes and Edwards's Central Timor tables carry no Lakalei or Idaté forms, so the obvious test had not been made: does Lakalei-Idate share any innovation that goes back to Proto-Central-Timor? Of the 15 changes with usable data (`e58_ct_innovations.csv`):
 
-- **Proto-Central-Timor innovations: none shared (0 of 4).**
+- **Proto-Central-Timor innovations: two of four not shared, two unclear.** The first version said none of the four was shared.
   - \*ŋ > g/k: Lakalei-Idate has *talina* 'ear', *naran* 'name', *sanulu* 'ten'. The one *k*, Lakalei *saˈkulu* 'ten', is probably a Mambae loan.
-  - \*R > ∅: it keeps *r* in *morin* 'new', *lurik* 'bone', *meran* 'red', *wɛːr* 'water' and *oor* 'bamboo'.
-  - \*-uR > o: it has *telor* 'egg'.
-  - \*z > s: it has *lala*, *arook* and *wari*.
+  - \*z > s: it has *lala* 'path' and *wari* / *huʔan* 'rain'. 'Far' (*arook*, *roon*) has *r* as in Mambae *roo*.
+  - Unclear, \*R > ∅: it keeps *r* in 'red', 'water', Idaté *lurik* 'bone' and *oor* 'bamboo', but Mambae keeps it in *mera*, *eer* and *oor* too. Lakalei *rui-n* 'bone' and *rius* 'bathe' lose it. *Morin* 'new' is marked non-cognate in table 04-10.
+  - Unclear, \*-uR > o: *telor* 'egg' and Lakalei *hiʔon* 'tail' have *o*, but 'egg' keeps *r*.
 - **Central Timor's retention of \*p.** Lakalei-Idate has the Timor-Babar innovation instead (*aat*, *yila*, *wai*, *nean*, *hitu*).
 - **Nuclear Central Timor \*j > l: partial** (3 *l*, 3 *r*). Galoli has the same split.
 - **Changes shared with only part of Central Timor: \*b > h and \*k > ∅.** Neither goes back to Proto-Central-Timor. Welaun *f* and Maubara Tokodede *v* show \*b had not reached *h*, and Tokodede keeps *k*. Galoli, Timor-Babar on every classification, has both.
 - **Five more, shared but also in Timor-Babar:** \*ma-p > b, final \*ə > a, non-final \*ə > e, \*-ay/\*-aw > e/o, \*d > r.
 
-Token tests (`e58_token_tests.csv`, both atlases, Lakalei-Idate tokens near-identical to Tetun removed):
+Word-level counts (`e58_etymon_counts.csv`, one vote per reconstructed word; the same for Lakalei and Idaté). These replace the token tests as the evidence to cite:
+
+| Character | Informative words | Side with Timor-Babar | Sign test p |
+|---|---|---|---|
+| \*p | 5 | 5 | 0.06 |
+| \*ŋ | 2 | 2 | 0.50 |
+| \*j | 2 | 1 | 1.00 |
+| \*b | 3 | 0 | 0.25 |
+| \*k | 1 | 0 | 1.00 |
+
+Two \*p words were missing from the atlases and are entered by hand in `EXTRA_WORDS`: \*puqun 'trunk' (*ai uun*, tabulated for \*q in table 04-15) and Idaté \*nipən 'teeth' (*nean*).
+
+Token tests (`e58_token_tests.csv`, both atlases, Lakalei-Idate tokens near-identical to Tetun removed). They count one word once per village, so the p-values overstate the evidence:
 
 | Character | Nuclear CT | Galoli | Other Timor-Babar | Lakalei-Idate | p vs Nuclear CT | p vs Timor-Babar |
 |---|---|---|---|---|---|---|
@@ -878,14 +890,14 @@ Token tests (`e58_token_tests.csv`, both atlases, Lakalei-Idate tokens near-iden
 | \*b > h : f/w | 83 : 0 | 5 : 0 | 6 : 25 | 15 : 0 | 1.0 | 1 × 10⁻⁷ |
 | \*k > ∅/ʔ : k | 85 : 30 | 6 : 0 | 15 : 28 | 9 : 6 | 0.36 | 0.13 |
 
-- **Reading.** By the comparative method Lakalei-Idate is **Timor-Babar**.
-  - It shares no innovation reconstructible to Proto-Central-Timor.
+- **Reading.** The evidence leans towards **Timor-Babar** and is provisional.
+  - It lacks two innovations reconstructible to Proto-Central-Timor; two more are unclear.
   - It has the two changes that separate Timor-Babar from Central Timor. Only Timor-Babar has both: Welaun has \*p > h but \*ŋ > k, and Sika has \*ŋ > n but keeps \*p.
   - Its likenesses to Central Timor are of two kinds: late lenitions it shares with Galoli as well as with Mambae and Kemak, and the vocabulary, which on this evidence reflects contact with Mambae.
   - Welaun is the same case reversed: Central Timor by \*ŋ > k, \*z > s and \*j > l, with an areal \*p > h.
 - **Not decided.** Whether Lakalei-Idate goes with Eastern Timor inside Timor-Babar. Beyond \*p and \*ŋ, the ch. 4 evidence for that node is not uniform: Lakalei-Idate keeps \*R as *r* and has *l/r* for \*z, where Eastern Timor has ∅ and *d*.
 - **Limits.**
-  - The counts are small: 4 to 6 distinct etyma per character for Lakalei-Idate.
+  - The counts are small: 1 to 5 informative words per character.
   - Many forms come from Grimes and Edwards's own tables.
   - The coding is by hand and needs a specialist's check (`SPECIALIST_REVIEW.md`).
   - Ferreira (2005) would add tokens for \*ŋ, \*j and \*z.

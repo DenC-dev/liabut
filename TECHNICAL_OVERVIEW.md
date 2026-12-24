@@ -52,7 +52,7 @@ Continuous integration runs release-integrity checks, the original descriptive a
 
 The preregistered lexical decision for the principal Idaté–Lakalei contrast remains unresolved. A later comparative-phonological audit (Addendum 17, E58–E59) is explicitly post hoc and points toward Timor-Babar; it does not retroactively become a preregistered result. It is provisional, has limited sound-change coverage, and needs independent specialist checking at the level of etyma, environments, and source readings.
 
-The post-hoc E58 sound-change audit also exports an etymon-level table (`results/literature/e58_etyma_audit.csv`) grouped by source atlas, lect and etymon. This makes the underlying reflexes inspectable and helps prevent multiple tokens from one etymon being mistaken for independent evidence. It remains descriptive and does not replace specialist review.
+The post-hoc E58 sound-change audit also exports an etymon-level table (`results/literature/e58_etyma_audit.csv`) grouped by source atlas, lect and etymon. This makes the underlying reflexes inspectable and helps prevent multiple tokens from one etymon being mistaken for independent evidence. Addendum 19 corrects the audit: Lakalei-Idaté lacks two of the four Proto-Central-Timor innovations (two are unclear), and `e58_etymon_counts.csv` counts each word once, giving five informative words for \*p and two for \*ŋ. It remains descriptive and does not replace specialist review.
 
 The repository therefore distinguishes:
 - preregistered lexical findings;

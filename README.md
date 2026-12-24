@@ -49,7 +49,7 @@ There is some evidence pointing in different directions:
 
 - Some word comparisons place Lakalei and Idaté close to Central Timor languages.
 - Other tests find that their shared words may be explained by borrowing or by contact with neighbouring languages.
-- A later comparison of sound changes points towards Timor-Babar rather than Proto-Central-Timor membership.
+- A later comparison of sound changes leans towards Timor-Babar rather than Proto-Central-Timor membership, but it rests on only a few words.
 - That sound-change comparison was carried out after the original plan was set. It is useful additional evidence, but it does not replace the original result or settle the question.
 - The evidence does not yet show exactly where Lakalei and Idaté would belong within Timor-Babar.
 

@@ -765,3 +765,12 @@ Written after every earlier result had been seen. Nothing here was declared in a
 - **E59.** Every \*ma-p etymon in the Grimes and Edwards tables across Timor, to settle whether Idaté *butin* 'white' is inherited (left open in Addendum 15).
 - **Reading.** This rule was written after the tests were run, so it is not a pre-registration. It follows the standard comparative-method criterion. Under the comparative method a subgroup is defined by innovations its members share exclusively. Lakalei-Idate would count as Central Timor if it shared at least one Proto-Central-Timor innovation absent from Timor-Babar. It would count as Timor-Babar if it shared none and had Timor-Babar's \*p > h/∅ and \*ŋ > n.
 - **Effect.** No matrix, tree, support value or pre-registered verdict changes. The LOAN-INDONESIAN exclusions of `idat1237-white-1` and `idat1237-hot-1` are recorded as false positives but left in place, so `results/principal_estimates.csv` is unchanged.
+
+### Addendum 19 (2026-12-24, post hoc): correction to E58
+
+Written after every earlier result had been seen. It corrects Addendum 17 and changes no matrix, tree, support value or pre-registered verdict. C1 stays **unresolved**. (The number 18 is used by `src/46_addendum18_r_audit.py`.)
+
+- **Two codings withdrawn.** E58 coded \*R > ∅ and \*-uR# > o as Proto-Central-Timor innovations that Lakalei-Idate does not share. Rechecked against the Grimes and Edwards tables, neither holds. *Morin* 'new' is marked non-cognate in table 04-10; Lakalei *rui-n* 'bone' lost \*R; and Mambae keeps *r* in 'red', 'water' and 'bamboo', as Lakalei-Idate does. *Telor* 'egg' and Lakalei *hiʔon* 'tail' have the vowel *o*, although 'egg' keeps *r*. Both are now classed as unclear. \*ŋ > g/k and \*z > s stay as not shared.
+- **Words instead of tokens.** The token tests count one word once per village. `e58_etymon_counts.csv` gives each reconstructed word one vote, by majority of lects on each side. The token table is kept for the record, and its p-values are no longer cited.
+- **Two words added by hand.** \*puqun 'trunk' and Idaté \*nipən 'teeth' were missed by the atlases.
+- **Reading.** Addendum 17's rule asks for no shared Proto-Central-Timor innovation. With two unclear, the rule is not met cleanly, so the result is stated as a lean towards Timor-Babar.

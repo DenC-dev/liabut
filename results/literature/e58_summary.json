@@ -1,9 +1,10 @@
 {
- "note": "Post hoc (Addendum 17). Not part of the pre-registered decision, which stays 'unresolved'.",
+ "note": "Post hoc (Addendum 17, corrected by Addendum 19). Not part of the pre-registered decision, which stays 'unresolved'.",
  "ct_changes_with_data": 15,
  "by_class": {
   "shared_not_exclusive": 5,
-  "proto_ct_not_shared": 4,
+  "proto_ct_not_shared": 2,
+  "proto_ct_unclear": 2,
   "shared_not_proto_ct": 2,
   "sub_ct_not_shared": 2,
   "partial": 1,
@@ -11,7 +12,70 @@
   "no_data": 1
  },
  "proto_ct_innovations_tested": 4,
- "proto_ct_innovations_shared_by_LI": 0,
+ "proto_ct_innovations_not_shared_by_LI": 2,
+ "proto_ct_innovations_unclear": 2,
+ "word_level_tests": {
+  "p": {
+   "Lakalei": {
+    "TB_type": 5,
+    "informative_words": 5,
+    "sign_test_p": 0.0625
+   },
+   "Idaté": {
+    "TB_type": 5,
+    "informative_words": 5,
+    "sign_test_p": 0.0625
+   }
+  },
+  "ŋ": {
+   "Lakalei": {
+    "TB_type": 2,
+    "informative_words": 2,
+    "sign_test_p": 0.5
+   },
+   "Idaté": {
+    "TB_type": 2,
+    "informative_words": 2,
+    "sign_test_p": 0.5
+   }
+  },
+  "j": {
+   "Lakalei": {
+    "TB_type": 1,
+    "informative_words": 2,
+    "sign_test_p": 1.0
+   },
+   "Idaté": {
+    "TB_type": 1,
+    "informative_words": 2,
+    "sign_test_p": 1.0
+   }
+  },
+  "b": {
+   "Lakalei": {
+    "TB_type": 0,
+    "informative_words": 3,
+    "sign_test_p": 0.25
+   },
+   "Idaté": {
+    "TB_type": 0,
+    "informative_words": 3,
+    "sign_test_p": 0.25
+   }
+  },
+  "k": {
+   "Lakalei": {
+    "TB_type": 0,
+    "informative_words": 1,
+    "sign_test_p": 1.0
+   },
+   "Idaté": {
+    "TB_type": 0,
+    "informative_words": 1,
+    "sign_test_p": 1.0
+   }
+  }
+ },
  "tetun_lookalike_threshold": 0.34,
  "li_tokens": 364,
  "li_tetun_like": 170,
@@ -62,5 +126,5 @@
    "p_LI_vs_TB_other": 0.12902609796269077
   }
  },
- "reading": "Lakalei-Idate shares none of the four Proto-Central-Timor innovations with data (*ŋ > g/k, *R > ∅ in the *baqəRu class, *-uR > o, *z > s) and has the Timor-Babar *p > h/∅ and *ŋ > n. Its Central Timor-like *b > h and *k > ∅ are not Proto-Central-Timor and occur in Galoli. Under the comparative method this places it in Timor-Babar; membership of Eastern Timor within Timor-Babar is not decided."
+ "reading": "Of the four Proto-Central-Timor innovations with data, Lakalei-Idate lacks two (*ŋ > g/k, *z > s); two are unclear (*R > ∅, *-uR > o). It has the Timor-Babar *p > h/∅ and *ŋ > n in every informative word, but those are only five and two words. Token p-values count one word many times and should not be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not Proto-Central-Timor and occur in Galoli, though in *b's three informative words it sides with Central Timor. The evidence leans towards Timor-Babar and is provisional; membership of Eastern Timor within Timor-Babar is not decided."
 }
