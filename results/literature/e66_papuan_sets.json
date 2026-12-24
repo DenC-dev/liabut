@@ -1,0 +1,80 @@
+{
+ "sets": {
+  "local": 29,
+  "widespread": 103
+ },
+ "runs": {
+  "a_none": {
+   "run": "a_none",
+   "sets_removed": 0,
+   "with Central Timor": 65.0,
+   "with Nuclear Central Timor": 43.0
+  },
+  "b_all_papuan_shared": {
+   "run": "b_all_papuan_shared",
+   "sets_removed": 132,
+   "with Central Timor": 46.0,
+   "with Nuclear Central Timor": 51.0
+  },
+  "c_local": {
+   "run": "c_local",
+   "sets_removed": 29,
+   "with Central Timor": 49.0,
+   "with Nuclear Central Timor": 66.0
+  },
+  "d_widespread": {
+   "run": "d_widespread",
+   "sets_removed": 103,
+   "with Central Timor": 55.0,
+   "with Nuclear Central Timor": 40.0
+  }
+ },
+ "controls": {
+  "local": {
+   "with Central Timor": {
+    "minimum": 48.0,
+    "median": [
+     71.0,
+     71.0
+    ],
+    "maximum": 91.0,
+    "below_observed": 1,
+    "equal_to_observed": 0
+   },
+   "with Nuclear Central Timor": {
+    "minimum": 8.0,
+    "median": [
+     34.0,
+     34.0
+    ],
+    "maximum": 57.0,
+    "below_observed": 20,
+    "equal_to_observed": 0
+   },
+   "observed below all controls": false
+  },
+  "widespread": {
+   "with Central Timor": {
+    "minimum": 14.0,
+    "median": [
+     57.0,
+     61.0
+    ],
+    "maximum": 81.0,
+    "below_observed": 8,
+    "equal_to_observed": 0
+   },
+   "with Nuclear Central Timor": {
+    "minimum": 8.0,
+    "median": [
+     22.0,
+     24.0
+    ],
+    "maximum": 68.0,
+    "below_observed": 18,
+    "equal_to_observed": 0
+   },
+   "observed below all controls": false
+  }
+ }
+}
