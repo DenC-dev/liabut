@@ -1,0 +1,98 @@
+{
+ "note": "Conditional on the published claims; exploratory; C1 stays unresolved.",
+ "T1": {
+  "contradicting_words": {
+   "Lakalei": {
+    "ŋ": [
+     "ear"
+    ],
+    "R": [
+     "earth"
+    ]
+   },
+   "Idaté": {
+    "ŋ": [
+     "ear"
+    ],
+    "R": [
+     "earth",
+     "bone"
+    ]
+   }
+  },
+  "pooled": {
+   "ŋ": [
+    "ear"
+   ],
+   "R": [
+    "bone",
+    "earth"
+   ]
+  },
+  "verdict": "weakened"
+ },
+ "T2_words_against_Hull_criteria": {
+  "Lakalei": {
+   "*p": [
+    6,
+    7
+   ],
+   "*ŋ": [
+    3,
+    4
+   ]
+  },
+  "Idaté": {
+   "*p": [
+    6,
+    7
+   ],
+   "*ŋ": [
+    4,
+    4
+   ]
+  }
+ },
+ "T3_initial_b_in_Central_Timor": {
+  "C. Mambae": [
+   "h"
+  ],
+  "Kailaku Kemak": [
+   "a",
+   "h",
+   "i"
+  ],
+  "Kutubaba Kemak": [
+   "h"
+  ],
+  "Liquiçá Tokodede": [
+   "h"
+  ],
+  "Maubara Tokodede": [
+   "v"
+  ],
+  "NW. Mambae": [
+   "h"
+  ],
+  "S. Mambae": [
+   "h"
+  ],
+  "Welaun": [
+   "f"
+  ]
+ },
+ "T5": {
+  "a_by_subgroup": {
+   "hits": 6,
+   "units": 8,
+   "rate": 0.7,
+   "LR_C_over_B": 1.43
+  },
+  "b_within_Central_Timor": {
+   "hits": 1,
+   "units": 4,
+   "rate": 0.333,
+   "LR_C_over_B": 3.0
+  }
+ }
+}
