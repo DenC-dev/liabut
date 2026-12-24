@@ -6,6 +6,7 @@ Run from the repository root (or any directory):
 
 - `python qa/check_release.py` checks release integrity.
 - `python qa/benchmark_cognates.py` reproduces descriptive agreement scores for D2 automatic LexStat/SCA clusters generated on the full dataset and writes `qa/cognate_benchmark.json`.
+- `python qa/compare_tree_rerun.py RERUN.csv OUT.csv` compares a rerun's `principal_estimates.csv` with the published one under the `REPLICATION.md` tolerances. The rerun of 24 December 2026 is in [`tree_rerun_2026-12-24.md`](tree_rerun_2026-12-24.md).
 - `python qa/heldout_cognate_evaluation.py` trains a pairwise phonological-similarity classifier and evaluates it with leave-one-lect-out and concept-held-out splits. It writes `qa/heldout_cognate_evaluation.json` and an uncertainty-ranked `qa/cognate_review_queue.csv`.
 
 The cognate benchmark scores unordered form pairs within each concept. Expert rows marked `Doubt=True` are excluded. A pair is reference-positive when the forms share at least one confident expert cognate-set label. The benchmark currently covers the forms for which expert judgments exist; it does not treat unlabeled forms as negatives.

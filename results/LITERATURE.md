@@ -1013,9 +1013,9 @@ The control passed: words closer to Tetun than to any other relative make up 11.
 | Similar to Tetun | 89 | 52 to 87 (75.5) |
 | Similar to Mambae | 61 | 54 to 80 (66.5) |
 
-- **By the declared reading, no evidence that Tetun loans hide a Central Timor link.**
+- **By the declared reading, no evidence that Tetun loans hide a Central Timor link.** The undeclared result below means that hidden Tetun influence cannot be ruled out.
 - **Seen afterwards, not declared:** hiding every Tetun-like word raises support to 89, above all 20 controls. Part of this is expected by construction, and Tetun-like words include inherited ones.
-- **The informative \*p words are not recent copies of Tetun.** Tetun has *h* there and Lakalei and Idaté have nothing, except in 'blow', which sides with Central Timor. The words that do have *h*, 'seven' and 'thin', are not among the informative words. The \*ŋ words cannot be cleared, since Tetun and native words would both have *n*.
+- **Recent copying from Tetun is less likely for the informative \*p words.** Tetun has *h* there and Lakalei and Idaté have nothing, except in 'blow', which sides with Central Timor. Borrowing still cannot be excluded, especially for 'four', 'trunk' and 'navel'. The words that do have *h*, 'seven' and 'thin', are not among the informative words. The \*ŋ words cannot be cleared, since Tetun and native words would both have *n*.
 
 ### What the newly added papers bring
 
