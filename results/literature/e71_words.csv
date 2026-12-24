@@ -1,0 +1,61 @@
+sound,etymon,gloss,position,outcome,status,Lakalei,Idaté,others,wold,note,testable,foreign_marked,native_against_Central_Timor,native_against_Galoli
+b,*batu,stone,initial,h,main,hatuk,hatu,t=t,the stone or rock,,True,False,False,False
+b,*bulan,moon,initial,h,main,hul_kai,hula,l=l,the moon,,True,False,False,False
+b,*buaq,fruit,initial,h,main,huan,huan,,the fruit,also 'heart',False,False,False,False
+b,*bituqən,star,initial,h,main,hitu,hitu(n),t=t,the star,Galoli has another word,True,False,False,False
+b,*bulu,"body hair, feather",initial,h,main,hulun,huluk,l=l,the feather,,True,False,False,False
+b,*binəhiq,seed,initial,h,main,hini,hini,n=n,the seed,,True,False,False,False
+b,*basəq,wash,initial,h,main,hasɛ,hase,s=s,to wash,,True,False,False,False
+b,*b<in>ahi,"woman, wife",initial,h,main,"hina, hɛːn",mahinak,n=n,the woman,Galoli has another word,True,False,False,False
+b,*bəRas,husked rice,initial,h,main,hɔːs,lahɔːs,s=s,the rice,"Galoli breas; *R lost, but the outcome of *R is not regular",True,False,False,False
+b,*babuy,pig,initial,h,main,hahi+,hahi,,the pig,medial *b also h,False,False,False,False
+b,*baqəRu,new,initial,h,main,"manhou, hinhou+",,,new,"in 'son-in-law' and 'daughter-in-law', literally new man and new woman; the ordinary word is now morin",False,False,False,False
+b,*buŋa,flower,initial,h,main,,hunan,ŋ=n,the flower,Galoli hunan; Lakalei hɛtuk is the Mambae word,True,False,True,False
+b,*bujəq,foam,initial,h,main,,huran,,the foam,,False,False,False,False
+b,*bəli,price,initial,h,main,,helin,l=l,the price,,True,False,False,False
+b,*buni,hide,initial,h,main,,ahunik,n=n,to hide,a- is a verb prefix,True,False,False,False
+b,*buliR,ear of grain,initial,h,main,,hulin,l=l,,in batar hulin 'corn cob',True,False,False,False
+b,*bayu,pound,initial,h,main,,hai,,to pound,,False,False,False,False
+b,*baŋun,wake someone,initial,h,main,,hanu,ŋ=n,to wake up,Alcantara (2015) 'acordar alguém',True,False,True,False
+b,*təbuh,sugarcane,medial,h,main,tehu+,tehu,t=t,the sugar cane,"Tetun has o, not e; Lakalei form from Hull (2006: 20)",True,False,False,False
+b,*balabaw,rat,medial,h,main,,malaho,l=l,the mouse or rat,initial m- for *b also elsewhere,True,False,False,False
+b,*nabuq,fall,medial,h,main,,manahu,n=n,to fall,Kemak manahu,True,False,False,False
+b,*bobo,"upper surface, above",initial,h,probable,hɔhɔn,houk,,above,,False,False,False,False
+b,*baqbaq,mouth,initial,h,probable,,hahar 'lips',,the mouth,Grimes and Edwards give another word,False,False,False,False
+b,*bubun,crown of the head,initial,h,probable,,huhun 'head',n=n,the head,,True,False,False,False
+b,*buhat,"lift, take",initial,h,probable,,huat 'take',t=t,,,True,False,False,False
+b,*buqaya,crocodile,initial,h,probable,,lahaek,,,"irregular shape, as in Tetun lafaek",False,False,False,False
+b,*buluq₂,slender bamboo,initial,h,main,hulu+,lahulu+,l=l,the bamboo,"Hull (2006: 19); Kemak hulo, Tetun fafulu",True,False,False,False
+b,*qubi,yam,medial,h,apart,ai-uhi+,uhi,,the yam,"Tetun medial *b is also h, so a Tetun loan is possible",False,False,False,False
+b,*qabu,ash,medial,h,apart,ahouk,ahuk,,the ash,Tetun ahuk,False,False,False,False
+b,*Ribu,thousand,medial,h,apart,,rihun,,,Tetun rihun,False,False,False,False
+b,*buaq,areca nut,initial,b,apart,bua,bua,,,"the same form in Tetun, Galoli, Habu and Welaun; beside huan 'fruit'",False,False,False,False
+b,*betuŋ₁,large bamboo,initial,b,apart,betu+,betuk+,,,Hull (2006: 19) calls it a Malay loan in all these languages,False,False,False,False
+b,*batad,"millet, maize",initial,b,apart,batar,batar,,,Tetun batar,False,False,False,False
+b,*babaq,"low, short",medial,d,apart,badak,badak,,,not this etymon; Tetun badak,False,False,False,False
+b,*qabaRa,shoulder,medial,b,apart,,labas,,,not this etymon (s for *R); Tetun kabas,False,False,False,False
+b,*bañən,sneeze,initial,f,apart,fani+,,,,Tetun fani,False,False,False,False
+b,*buRay?,bean,initial,h,unclear,hura-+,,,,"Hull (2006: 29-30), in hura-kasa and hura-laku; he does not link the Lakalei form to this etymon himself",False,False,False,False
+b,*buRuk,rotten,initial,b,unclear,,laburuk,,,final k kept and vowels as in Malay buruk,False,False,False,False
+b,*Rabut,root (uproot),medial,b,unclear,rabut,rabut,,,Grimes and Edwards give *Ramut 'root'; Tetun abut,False,False,False,False
+p,*pija,how much,initial,∅,main,ʔila,yila,,how much?,,False,False,False,False
+p,*puqun,trunk,initial,∅,main,ʔuːn,uːn,n=n,the tree trunk,Tetun huun,True,False,False,False
+p,*pusəj,navel,initial,∅,main,usar,usar,s=s,the navel,Tetun husar,True,False,False,False
+p,*pia,good,initial,∅,main,ʔiyan,yian,,good,,False,False,False,False
+p,*pajay,rice plant,initial,∅,main,arɛː,arek,,the rice,,False,False,False,False
+p,*panaq,shoot (arrow),initial,∅,main,,ana,n=n,to shoot,Alcantara (2015) 'atirar a flecha',True,False,False,False
+p,*nipən,tooth,medial,∅,main,nian,nean,n=n,the tooth,,True,False,False,False
+p,*qapuR,lime,medial,∅,main,ʔaːur,waʔur,,,,False,False,False,False
+p,*əpat,four,medial,∅,main,ʔaːt,aːt,t=t,four,Tetun haat,True,False,False,False
+p,*hapuy,fire,medial,∅,main,wai,wai,,the fire,w is a glide,False,False,False,False
+p,*pitu,seven,initial,h,apart,hitu,hitu,,,Tetun hitu,False,False,False,False
+p,*ma-nipis,thin,medial,h,apart,mihis,mihis,,,Tetun mihis,False,False,False,False
+p,*pahuq,mango,initial,∅,apart,aas+,as,,,Tetun haas,False,False,False,False
+p,*sapu,wipe,medial,p,apart,,sapu,,,Malay sapu,False,False,False,False
+p,*paniki,bat,initial,∅,apart,,niʔi,,,"whole syllable lost, as in Tetun and Galoli",False,False,False,False
+p,*sa-ŋa-puluq,ten,medial,∅,apart,sakulu,sanulu,,,contracted compound,False,False,False,False
+p,*palu,hit,initial,b,apart,baʔu,baʔu,,,not this etymon; Tetun baku,False,False,False,False
+p,*ma-p,"white, hot, full",initial,b,apart,"butin, banas, benu","butin, banas, nabeno",,,separate development *ma-p > b (E59),False,False,False,False
+p,*paŋudaN,pandanus,initial,h,unclear,hedek+,hedan+,,,Hull (2006: 17); Tetun hedan is the same as the Idaté form,False,False,False,False
+p,*putiq,white (in garlic),initial,h,unclear,liis-hutin+,,,,"Hull (2006: 14), who gives no etymon; the ordinary word is butin, from *ma-p",False,False,False,False
+p,*putput,blow,initial,"p, f",unclear,fuː,sapuː,,,sound-symbolic,False,False,False,False

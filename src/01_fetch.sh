@@ -14,4 +14,5 @@ get ids       https://github.com/lexibank/ids.git             bf6c9f8c7d25c15e61
 get acd       https://github.com/lexibank/acd.git             16085f25f14b43878d3d84d484ee1092f9e40335   # Addendum 10 (E35)
 get gray_et_al2009 https://github.com/phlorest/gray_et_al2009.git 85dd9d89de4dbeac26da87815689de5a4b8df6f5   # novelty check (17_gray2009.py)
 get langsci526 https://github.com/langsci/526.git          9169a5c6c5b8f7aeb15a964a64e8038ceb394bdb   # Grimes and Edwards (2026) LaTeX source (18_ge_tables.py, E7)
+get wold      https://github.com/lexibank/wold.git            1df62b9bdc7292b35982aea49b4d5bd1951f6f3e   # Addendum 28 (E71)
 echo "upstream data ready"
