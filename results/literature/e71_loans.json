@@ -1,0 +1,353 @@
+{
+ "note": "Addendum 28. Not blind. Does not change the C1 decision.",
+ "results": {
+  "declared sources": {
+   "*b": {
+    "both languages": {
+     "verdict": "not loans from a lost language",
+     "missing": [],
+     "main_outcome": "h",
+     "words": 20,
+     "by_position": {
+      "initial": 17,
+      "medial": 3
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*buRuk",
+      "*Rabut"
+     ],
+     "largest_native_share_missed": 0.139,
+     "testable": 16,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 2,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": []
+    },
+    "Lakalei": {
+     "verdict": "can't tell",
+     "missing": [
+      "9 words, 12 needed"
+     ],
+     "main_outcome": "h",
+     "words": 9,
+     "by_position": {
+      "initial": 9
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*Rabut"
+     ],
+     "largest_native_share_missed": 0.283,
+     "testable": 8,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": []
+    },
+    "Idaté": {
+     "verdict": "not loans from a lost language",
+     "missing": [],
+     "main_outcome": "h",
+     "words": 20,
+     "by_position": {
+      "initial": 17,
+      "medial": 3
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*buRuk",
+      "*Rabut"
+     ],
+     "largest_native_share_missed": 0.139,
+     "testable": 16,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 2,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": []
+    }
+   },
+   "*p": {
+    "both languages": {
+     "verdict": "can't tell",
+     "missing": [
+      "10 words, 12 needed",
+      "a published lost layer has the same outcome"
+     ],
+     "main_outcome": "∅",
+     "words": 10,
+     "by_position": {
+      "initial": 6,
+      "medial": 4
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*putput"
+     ],
+     "largest_native_share_missed": 0.259,
+     "testable": 5,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": [
+      "Schapper and Wellfelt (2018), Alor"
+     ]
+    },
+    "Lakalei": {
+     "verdict": "can't tell",
+     "missing": [
+      "9 words, 12 needed",
+      "a published lost layer has the same outcome"
+     ],
+     "main_outcome": "∅",
+     "words": 9,
+     "by_position": {
+      "initial": 5,
+      "medial": 4
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*putput"
+     ],
+     "largest_native_share_missed": 0.283,
+     "testable": 4,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": [
+      "Schapper and Wellfelt (2018), Alor"
+     ]
+    },
+    "Idaté": {
+     "verdict": "can't tell",
+     "missing": [
+      "10 words, 12 needed",
+      "a published lost layer has the same outcome"
+     ],
+     "main_outcome": "∅",
+     "words": 10,
+     "by_position": {
+      "initial": 6,
+      "medial": 4
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*putput"
+     ],
+     "largest_native_share_missed": 0.259,
+     "testable": 5,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": [
+      "Schapper and Wellfelt (2018), Alor"
+     ]
+    }
+   }
+  },
+  "with later sources": {
+   "*b": {
+    "both languages": {
+     "verdict": "not loans from a lost language",
+     "missing": [],
+     "main_outcome": "h",
+     "words": 22,
+     "by_position": {
+      "initial": 19,
+      "medial": 3
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*buRay?",
+      "*buRuk",
+      "*Rabut"
+     ],
+     "largest_native_share_missed": 0.127,
+     "testable": 17,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 2,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": []
+    },
+    "Lakalei": {
+     "verdict": "not loans from a lost language",
+     "missing": [],
+     "main_outcome": "h",
+     "words": 13,
+     "by_position": {
+      "initial": 12,
+      "medial": 1
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*buRay?",
+      "*Rabut"
+     ],
+     "largest_native_share_missed": 0.206,
+     "testable": 10,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": []
+    },
+    "Idaté": {
+     "verdict": "not loans from a lost language",
+     "missing": [],
+     "main_outcome": "h",
+     "words": 21,
+     "by_position": {
+      "initial": 18,
+      "medial": 3
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*buRuk",
+      "*Rabut"
+     ],
+     "largest_native_share_missed": 0.133,
+     "testable": 17,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 2,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": []
+    }
+   },
+   "*p": {
+    "both languages": {
+     "verdict": "can't tell",
+     "missing": [
+      "10 words, 12 needed",
+      "a published lost layer has the same outcome"
+     ],
+     "main_outcome": "∅",
+     "words": 10,
+     "by_position": {
+      "initial": 6,
+      "medial": 4
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*paŋudaN",
+      "*putiq",
+      "*putput"
+     ],
+     "largest_native_share_missed": 0.259,
+     "testable": 5,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": [
+      "Schapper and Wellfelt (2018), Alor"
+     ]
+    },
+    "Lakalei": {
+     "verdict": "can't tell",
+     "missing": [
+      "9 words, 12 needed",
+      "a published lost layer has the same outcome"
+     ],
+     "main_outcome": "∅",
+     "words": 9,
+     "by_position": {
+      "initial": 5,
+      "medial": 4
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*paŋudaN",
+      "*putiq",
+      "*putput"
+     ],
+     "largest_native_share_missed": 0.283,
+     "testable": 4,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": [
+      "Schapper and Wellfelt (2018), Alor"
+     ]
+    },
+    "Idaté": {
+     "verdict": "can't tell",
+     "missing": [
+      "10 words, 12 needed",
+      "a published lost layer has the same outcome"
+     ],
+     "main_outcome": "∅",
+     "words": 10,
+     "by_position": {
+      "initial": 6,
+      "medial": 4
+     },
+     "leftovers": 0,
+     "unclear": [
+      "*paŋudaN",
+      "*putput"
+     ],
+     "largest_native_share_missed": 0.259,
+     "testable": 5,
+     "foreign_marked": 0,
+     "native_marked": {
+      "Central_Timor": 0,
+      "Galoli": 0
+     },
+     "published_layers_with_outcome": [
+      "Schapper and Wellfelt (2018), Alor"
+     ]
+    }
+   }
+  }
+ },
+ "borrowability": {
+  "means": {
+   "b": {
+    "words": 21,
+    "mean": 0.212
+   },
+   "p": {
+    "words": 9,
+    "mean": 0.162
+   },
+   "other": {
+    "words": 33,
+    "mean": 0.133
+   }
+  },
+  "tests": {
+   "*b above *p": {
+    "difference": 0.05,
+    "p_one_sided": 0.2166
+   },
+   "*b above other words": {
+    "difference": 0.079,
+    "p_one_sided": 0.0076
+   },
+   "*p above other words": {
+    "difference": 0.029,
+    "p_one_sided": 0.2462
+   }
+  }
+ }
+}
