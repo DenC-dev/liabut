@@ -23,7 +23,8 @@ One vote per language, with the rule stated in the script. "TB" is the number of
 | \*ŋ | 2 of 2 TB | 3 of 4 TB | 4 of 4 TB | 'swim', 'ten' |
 | \*b | 0 of 3 TB | 0 of 5 TB | 0 of 6 TB | 'star', 'body hair', 'pig' (Idaté only) |
 
-- **'Navel'.** LexiRumah (Klamer 2002) has *usar* for both Lakalei and Idaté. The concept is outside the 152 in D1, so the atlases never saw it. `e62_idate_lakalei_sounds.csv` says there is no Lakalei form; there is.
+- **'Navel'.** LexiRumah (Klamer 2002) has *usar* for both Lakalei and Idaté. The concept is outside the 152 in D1, so the atlases never saw it. `e62_idate_lakalei_sounds.csv` said at `535286a` that there is no Lakalei form; there is. Pull request 6 corrects it.
+- **'Blow', the one \*p word against.** Lakalei *fuː* and Idaté *sapuː* keep a labial, like Kemak *puː* and Tokodede *pɔː* and unlike Tetun and Waima'a *huː*. The first version of this check missed it; the recount in pull request 6 found it. It may be sound-symbolic, so it is kept out of the table like the uncertain \*b words. With it, \*p is 6 of 7 (p = 0.13).
 - **'Swim'.** Kemak and Tokodede have *nagi*. The automatic atlas kept only one Mambae form, *naːn*, so the word was scored as uninformative.
 - **'Ten'.** Lakalei *sakulu* has the Central Timor k, Idaté *sanulu* has n. Lakalei *rua nulu* 'twenty' has n, which fits a borrowed 'ten'.
 - **\*b.** Three more words, 'seed', 'wash' and 'wife', also side with Central Timor (0 of 8 and 0 of 9 with them). Their etymologies need a specialist's check, so they are kept out of the table.

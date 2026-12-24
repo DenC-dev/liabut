@@ -44,6 +44,9 @@ WORDS = [
     ("p", "*pusəj", "navel", "navel", True, {
         "Mambae": "pusaʔ p", "Kemak": "pusar p", "Tokodede": "kupusa p", "Tetun": "husar h", "Waima'a": "huso h",
         "Naueti": "wusa w", "Lakalei": "usar ∅", "Idaté": "usar ∅"}),
+    ("p", "*pu", "blow", "to_blow", False, {  # possibly sound-symbolic; suggested by the parallel recount in pull request 6
+        "Mambae": "pua p", "Kemak": "puː p", "Tokodede": "pɔː p", "Tetun": "huː h", "Waima'a": "huː h", "Lakalei": "fuː f",
+        "Idaté": "sapuː p"}),
     ("ŋ", "*taliŋa", "ear", "ear", True, {
         "Mambae": "teliga g", "Kemak": "ligar g", "Tokodede": "təligi_rɔa g", "Habu": "hinan n", "Lakalei": "tina_rɔː n",
         "Idaté": "talina n"}),
