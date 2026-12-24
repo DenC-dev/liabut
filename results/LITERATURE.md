@@ -1076,6 +1076,17 @@ Two more sources were read for Rule 2. **The verdict does not change: not settle
   - 'Taro' is *kei* in both languages, and *gei* in Tokodede. ALK1-026 has *kei* too. One Central Timor language is not most of that side, and a word is not diagnostic under Rule 2.
   - 'Casuarina' *weru* is given for Lakalei and Idaté only, so it says nothing about their relatives.
 
+### The PARADISEC Idaté files (read 24 December 2026)
+
+Read under the counting plan fixed beforehand (`results/literature/e72_paradisec_plan.md`), through the author's own account. **0 of the 9 listed words were found, so E72 and the verdict do not change.**
+
+- **Read:** four short story transcripts (idt20140206_01 to _04). The collector notes that the text of the first does not match its recording.
+- **Not read:** two stories (idt20140203_01 and _02) have recordings only, and nothing was transcribed by ear.
+- **The Idaté word list is misfiled.** The transcript under idt20140210_wordlist is the Habun list: its heading says Habun, and its words are the same as in hbu20140210_wordlist. It was not counted as Idaté. The recording was not checked.
+- **What the stories do show** was already known: verbs take *n-*, *t-* and *r-* for 'he/she', 'we' and 'they', and \*b is *h* in *hatu* 'stone' and *huan* 'fruit'.
+
+Source: Virginia Dawson (collector), 2014, *Manatuto survey*, collection VD1 at catalog.paradisec.org.au, doi:10.26278/5dc582fda592f; Owen Edwards (depositor). The files are not copied here, as the access conditions require.
+
 ### Hull's later view (reported at second hand)
 
 Greksáková (2018: 122, note 80) reports that Hull (2001b: 99; her 2001a) changed his account: Tokodede, Kemak and Mambae became offshoots of Idalaka, and Idalaka was now grouped with the Fabronic languages. Albuquerque (2009) lists Idalaka as Ramelaic, but also says that the Ramelaic languages descend from Old Idalaka. Hull's article itself has not been read. This concerns who held which view; it is not evidence for either position.
@@ -1087,7 +1098,7 @@ Greksáková (2018: 122, note 80) reports that Hull (2001b: 99; her 2001a) chang
 | Klamer's 2002 survey, Idaté and Lakalei word lists and sentences (The Language Archive, hdl:1839/00-0000-0000-001E-A64D-7 and 00-0000-0000-001E-AC54-F) | Archive closed for maintenance on 24 December 2026 | Lakalei negators, prefixes and sentence grammar |
 | Hull (2001b), morphological overview | In print only; loan request placed 24 December 2026 | **Most likely to matter:** grammar of Lakalei beside every neighbor, and Hull's own later view (p. 99) |
 | Hull (1998), "The basic lexical affinities" | In print only; loan request placed 24 December 2026 | Hull's own reasons for the Ramelaic group; a longer Lakalei list |
-| Dawson et al. (2014), PARADISEC VD1 | Listed as open, but needs a free account; it holds six Idaté stories and an Idaté word list | Idaté texts, so verb forms in use |
+| Dawson et al. (2014), PARADISEC VD1: two of six Idaté stories, and the full Idaté word list | The stories are recordings without a transcript. The word-list transcript is the Habun one, filed twice | More Idaté words; about 150 from the same list are already in D1 |
 | dos Santos (2006), *Dialetu idaté* | Undergraduate thesis in Dili; no copy found online | Idaté dialect description, perhaps grammar |
 
 Grammar is the best remaining hope. Lakalei grammar is known here only through Schapper's tables.
