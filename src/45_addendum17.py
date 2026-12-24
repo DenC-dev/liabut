@@ -145,7 +145,8 @@ EXTRA_WORDS = [
     ("p", "*puqun", "LI", "Idate", "∅", "Timor-Babar-type", "idat1237-tree-1 ɑi uːn"),
     ("p", "*nipən", "LI", "Idate", "∅", "Timor-Babar-type", "idat1237-teeth-1 nean"),
     # Addendum 21 (E65): words in D1, the tables or the full LexiRumah lists (which go beyond D1's 152 concepts) that
-    # neither atlas had linked to these etyma for one side or the other.
+    # neither atlas had linked to these etyma for one side or the other. Rule: every word whose etymon is in the ACD or
+    # the Grimes and Edwards tables. Left out: *paniki 'bat', whose whole first syllable is lost.
     ("ŋ", "*saŋapuluq", "LI", "Lakalei", "k", "Central-Timor-type", "D1 saˈkulu"),
     ("ŋ", "*saŋapuluq", "LI", "Idate", "n", "Timor-Babar-type", "D1 saˈnulu"),
     ("ŋ", "*saŋapuluq", "Tetun", "tetu1246", "n", "Timor-Babar-type", "D1 saˈnulu"),
@@ -187,6 +188,14 @@ EXTRA_WORDS = [
     ("b", "*basəq", "ET", "waim1252", "w", "Timor-Babar-type", "LexiRumah wˀase"),
     ("b", "*basəq", "LI", "Lakalei", "h", "Central-Timor-type", "LexiRumah hasɛ"),
     ("b", "*basəq", "LI", "Idate", "h", "Central-Timor-type", "LexiRumah hase"),
+    ("b", "*binahi", "NCT", "kema1243", "h", "Central-Timor-type", "LexiRumah hine 'woman', hɛːr 'wife'"),
+    ("b", "*binahi", "NCT", "tuku1254", "h", "Central-Timor-type", "LexiRumah heː 'wife'"),
+    ("b", "*binahi", "NCT", "mamb1306", "h", "Central-Timor-type", "LexiRumah hiːn 'woman'"),
+    ("b", "*binahi", "Tetun", "tetu1246", "f", "Timor-Babar-type", "LexiRumah fɛːn 'wife'"),
+    ("b", "*binahi", "ET", "waim1252", "w", "Timor-Babar-type", "LexiRumah wiː 'wife'"),
+    ("b", "*binahi", "ET", "midi1237", "w", "Timor-Babar-type", "LexiRumah wiː 'wife'"),
+    ("b", "*binahi", "LI", "Lakalei", "h", "Central-Timor-type", "LexiRumah hɛːn 'wife', hina 'woman'"),
+    ("b", "*binahi", "LI", "Idate", "h", "Central-Timor-type", "LexiRumah mahiˈnɑn, mahiˈnak"),
     ("b", "*binəhiq", "NCT", "kema1243", "h", "Central-Timor-type", "LexiRumah hini 'seed'"),
     ("b", "*binəhiq", "NCT", "mamb1306", "h", "Central-Timor-type", "LexiRumah hiːn; fini in three lists"),
     ("b", "*binəhiq", "Galoli", "galo1243", "h", "Central-Timor-type", "LexiRumah hini"),
@@ -292,7 +301,7 @@ def e58():
                  "Timor-Babar reflex in ten and Lakalei in nine; the exceptions are 'blow' in both (possibly sound-symbolic) and "
                  "Lakalei saˈkulu 'ten' (possibly a loan). Token p-values count one word many times and should not "
                  "be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not "
-                 "Proto-Central-Timor and occur in Galoli, though in *b's informative words (eight in Idaté, seven in Lakalei) it sides with Central "
+                 "Proto-Central-Timor and occur in Galoli, though in *b's informative words (nine in Idaté, eight in Lakalei) it sides with Central "
                  "Timor. The evidence leans towards Timor-Babar and is provisional; "
                  "membership of Eastern Timor within Timor-Babar is not decided."))
     json.dump(summ, open(os.path.join(LIT, "e58_summary.json"), "w"), ensure_ascii=False, indent=1)
