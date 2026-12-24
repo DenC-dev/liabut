@@ -1041,7 +1041,7 @@ Table: `results/literature/e70_candidates.csv`, assessed by hand from the source
 
 - **Rule 1 also rested on a mistaken premise.** Grimes and Edwards (2026) do not list \*z > *s* as a Proto-Central-Timor change, and Wetar-Galolen has it too. More \*z words would therefore not exclude Central Timor by themselves.
 - **Verb prefixes and possessor suffixes do not help.** They are inherited, or their changes are shared with Welaun or Kemak as well as with Tetun, Habun or Galoli.
-- **Words are not diagnostics under Rule 2,** which names only sound changes and grammar. They were checked all the same, and they pull both ways. 'Cry' *sero* is in all four Central Timor languages and in no Timor-Babar language read. 'New' *morin* is in Waima'a, Midiki and Naueti and in no Central Timor language. 'Belly' (Central Timor) and 'salt' (Timor-Babar) are uncertain. Had words been allowed, the verdict would be the same, because both sides would have one.
+- **Words are not diagnostics under Rule 2,** which names only sound changes and grammar. They were checked all the same, and they pull both ways. 'Cry' *sero* is in all four Central Timor languages and in no Timor-Babar language read. 'New' *morin* is in Waima'a, Midiki and Naueti and in no Central Timor language. 'Salt' (Timor-Babar) is uncertain. 'Belly' was too, until the Atauro forms below counted against it. Had words been allowed, the verdict would be the same, because both sides would have one.
 
 ### New sources
 
@@ -1062,6 +1062,20 @@ Kline and do Rego Fernandes (2026), ALK1-026: 163 items, Tetun to Lakalei, read 
 - **No new sound evidence.** The list adds no \*ŋ word, and none of its \*p words that E58 counts has a different outcome. 'Paddy' *are* (\*pajay) has lost \*p as expected; the Central Timor forms were not checked. The E58 and E67 counts are unchanged.
 - **No verb paradigms.** Verbs are given in one form each, so the list cannot supply the grammar that is still missing.
 
+### The languages of Atauro and Hull's plant names (read 24 December 2026)
+
+Two more sources were read for Rule 2. **The verdict does not change: not settled.**
+
+- **Bracks and Edwards (2026)** give 251-word lists and verb and possessor paradigms for Rasua, Hresuk, Raklungu and Dadu'a, all in Timor-Babar.
+  - **'Belly' no longer favors Central Timor.** Beside Lakalei-Idate *baer*, Kemak *baʔir* and Welaun *baʔit* stand Raklungu *pait*, Hresuk *paʔi-k*, Rasua *apaʔi* and Dadu'a *afaʔih*. The word is probably on both sides, so row 17 of the table changes from uncertain to no. The sound correspondences have not been worked out.
+  - **'Cry' still stands as a word on the Central Timor side only.** The Atauro forms are *kua*, *-aur*, *-auk* and *-akreok*. 'New' is *waweru*, *heru*, *heheru*, with no form like *morin*.
+  - **\*ŋ is kept in three of the four languages**, Rasua in the north included (*aŋi* 'wind'). This adds to the reason Edwards (2021) gave for no longer using \*ŋ > *n* for Timor-Babar.
+  - **The paradigms add no diagnostic.** Rasua and Dadu'a have no possessor suffixes. Hresuk and Raklungu mark 'we' (inclusive) and 'they' alike, with *-k* and *-d*, which Lakalei-Idate does not match.
+- **Hull (2006)**, on Timorese plant names, cites Lakalei and Idaté forms throughout. It was read for words and sounds; his etymologies were not checked.
+  - It treats every Timoric language as coming from one Old Timorese, and does not subgroup Lakalei and Idaté.
+  - 'Taro' is *kei* in both languages, and *gei* in Tokodede. ALK1-026 has *kei* too. One Central Timor language is not most of that side, and a word is not diagnostic under Rule 2.
+  - 'Casuarina' *weru* is given for Lakalei and Idaté only, so it says nothing about their relatives.
+
 ### Hull's later view (reported at second hand)
 
 Greksáková (2018: 122, note 80) reports that Hull (2001b: 99; her 2001a) changed his account: Tokodede, Kemak and Mambae became offshoots of Idalaka, and Idalaka was now grouped with the Fabronic languages. Albuquerque (2009) lists Idalaka as Ramelaic, but also says that the Ramelaic languages descend from Old Idalaka. Hull's article itself has not been read. This concerns who held which view; it is not evidence for either position.
@@ -1071,9 +1085,9 @@ Greksáková (2018: 122, note 80) reports that Hull (2001b: 99; her 2001a) chang
 | Source | Why not reached | What it could change |
 |---|---|---|
 | Klamer's 2002 survey, Idaté and Lakalei word lists and sentences (The Language Archive, hdl:1839/00-0000-0000-001E-A64D-7 and 00-0000-0000-001E-AC54-F) | Archive closed for maintenance on 24 December 2026 | Lakalei negators, prefixes and sentence grammar |
-| Hull (2001b), morphological overview | In print only | **Most likely to matter:** grammar of Lakalei beside every neighbor, and Hull's own later view (p. 99) |
-| Hull (1998), "The basic lexical affinities" | In print only | Hull's own reasons for the Ramelaic group; a longer Lakalei list |
-| Dawson et al. (2014), PARADISEC VD1 | Site refused the connection | Idaté texts, so verb forms in use |
+| Hull (2001b), morphological overview | In print only; loan request placed 24 December 2026 | **Most likely to matter:** grammar of Lakalei beside every neighbor, and Hull's own later view (p. 99) |
+| Hull (1998), "The basic lexical affinities" | In print only; loan request placed 24 December 2026 | Hull's own reasons for the Ramelaic group; a longer Lakalei list |
+| Dawson et al. (2014), PARADISEC VD1 | Listed as open, but needs a free account; it holds six Idaté stories and an Idaté word list | Idaté texts, so verb forms in use |
 | dos Santos (2006), *Dialetu idaté* | Undergraduate thesis in Dili; no copy found online | Idaté dialect description, perhaps grammar |
 
 Grammar is the best remaining hope. Lakalei grammar is known here only through Schapper's tables.
@@ -1108,6 +1122,7 @@ Grammar is the best remaining hope. Lakalei grammar is known here only through S
 - Albuquerque, Davi Borges de. 2010. As línguas do Timor Leste: perspectivas e prospectivas. *Língua e Literatura* 27: 313–335.
 - Alcantara, Maressa Xavier. 2015. *Descrição fonética e fonológica da língua idaté do Timor Leste*. MA thesis, Universidade de São Paulo. doi:10.11606/D.8.2014.tde-11052015-171431.
 - Albuquerque, Davi Borges de. 2014. *A língua portuguesa em Timor-Leste: uma abordagem ecolinguística*. PhD thesis, Universidade de Brasília.
+- Bracks, Christoph and Owen Edwards. 2026. The languages of Atauro Island. *Oceanic Linguistics* 65(1): 94–128.
 - dos Santos, Hercu Pereira. 2006. *Dialetu idaté*. Undergraduate thesis, Universidade Timor Lorosa’e.
 - Ferreira, Luísa. 2005. *Ma Ta Su’ar Idate, Mai Ita Koalia Idate*. Timor Loro Sa’e-Nippon Culture Center.
 - Capell, Arthur. 1944. Peoples and languages of Timor. *Oceania* 14(4): 311–337.
@@ -1128,6 +1143,7 @@ Grammar is the best remaining hope. Lakalei grammar is known here only through S
 - Hull, Geoffrey. 2001a. O mapa linguístico de Timor Leste: uma orientação dialectológica. *Studies in Languages and Cultures of East Timor* 4: 1–19.
 - Hull, Geoffrey. 2001b. A morphological overview of the Timoric Sprachbund. *Studies in Languages and Cultures of East Timor* 4.
 - Hull, Geoffrey. 2003. Lia-Bekais nia fatin iha dalen-lubun Timór. *Studies in Languages and Cultures of East Timor* 5: 55–78.
+- Hull, Geoffrey. 2006. *Timorese plant names and their origins*. Dili: Instituto Nacional de Linguística.
 - Kaiping, Gereon A. and Marian Klamer. 2022. The dialect chain of the Timor-Alor-Pantar language family: a new analysis using systematic Bayesian phylogenetics. *Language Dynamics and Change* 12(2): 274–326.
 - Kline and do Rego Fernandes. 2026. *Lakalei Wordlist and Interview* (ALK1-026). Kaipuleohone. hdl:10125/737824.
 - Klamer, Marian. 2023. Traces of pre-modern contacts between Timor-Alor-Pantar and Austronesian speakers. In Marian Klamer and Francesca R. Moro (eds.), *Traces of contact in the lexicon*, 57–99. Leiden: Brill. doi:10.1163/9789004529458_004.
