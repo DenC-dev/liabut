@@ -1087,6 +1087,20 @@ Read under the counting plan fixed beforehand (`results/literature/e72_paradisec
 
 Source: Virginia Dawson (collector), 2014, *Manatuto survey*, collection VD1 at catalog.paradisec.org.au, doi:10.26278/5dc582fda592f; Owen Edwards (depositor). The files are not copied here, as the access conditions require.
 
+### The rest of PARADISEC (searched 24 December 2026)
+
+The whole catalog was searched, file texts included, for Idaté, Lakalei and Idalaka in several spellings, for Isní and Lolein, for places in the area, and for each neighboring language. **There is no further Idaté or Lakalei data, and the verdict does not change: not settled.**
+
+- **Lakalei** occurs once in the archive, in Edwards's 2016 thesis on Amarasi, as a name on a map. **Idaté** occurs in collection VD1, on that map, and on Capell's sketch map (AC2-TLANGD102), which gives it an area of its own beside Mambai and says nothing about its relatives.
+- **Capell's Timor notes** (AC2) cover Galoli, Tetun, Atauro, Vaikenu, Kupang and several Papuan languages. Neither Idaté nor Lakalei is in the catalog descriptions; the handwritten pages can't be searched and were not all read.
+- **Music from Timor-Leste** (RD1) lists neither language.
+- **Edwards's long Welaun list** (OE8, 630 items) agrees with the Welaun forms already used: *kolu* 'wind', *loka* 'hear', *kulaʔaan* 'young', *nani* 'swim'.
+- **'Rotten'.** Culhane's Midiki list from Venilale (KC2) has *kroe*, as in Lakalei *kroʔeːk*, Habun *nakroek* and Waimaʔa *kroe*. That makes three of the five Eastern Timor languages, though Dawson's Midiki list has *noso*. It is a word, and Mambae *broe* may be related, so it does not count under Rule 2.
+- **'Soul'** was not found in the Habun, Midiki and Dadu'a texts, so the nearby forms wanted by the counting plan are still unknown.
+- **Not read:** Dawson's Midiki grammar notes (the file did not display), most Galoli stories, Culhane's Waimaʔa texts, and all recordings.
+
+Sources, all at catalog.paradisec.org.au: Arthur Capell, AC2; Kirsten Culhane (2019), *Waima'a and Midiki Recordings*, KC2, doi:10.26278/dh06-3d26; Ros Dunlop, RD1, doi:10.4225/72/56E975FA37DF9; Owen Edwards (2018), *Long Welaun wordlist from Oele'u*, OE8, doi:10.26278/5ba515bba3d81.
+
 ### Hull's later view (reported at second hand)
 
 Greksáková (2018: 122, note 80) reports that Hull (2001b: 99; her 2001a) changed his account: Tokodede, Kemak and Mambae became offshoots of Idalaka, and Idalaka was now grouped with the Fabronic languages. Albuquerque (2009) lists Idalaka as Ramelaic, but also says that the Ramelaic languages descend from Old Idalaka. Hull's article itself has not been read. This concerns who held which view; it is not evidence for either position.
