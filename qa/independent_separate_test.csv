@@ -1,0 +1,10 @@
+measure,lists,idate_list,D,D_low,D_high,D_excludes_0,pair_similarity,next_best,next_best_pair,pair_support
+lexstat,as published,idat1237,0.078,0.028,0.133,True,0.701,0.528,laka1255 ~ kema1243-kaila,0.9984
+lexstat,as published,idat1237-cribas,0.069,-0.001,0.138,False,0.656,0.557,idat1237-cribas ~ habu1241,0.9698
+lexstat,Klamer lists only,idat1237,0.111,0.026,0.203,True,0.701,0.57,laka1255 ~ mamb1306,0.9836
+sca,as published,idat1237,0.039,-0.014,0.093,False,0.701,0.583,laka1255 ~ kema1243-kaila,0.9786
+sca,as published,idat1237-cribas,-0.003,-0.079,0.07,False,0.664,0.583,laka1255 ~ kema1243-kaila,0.9267
+sca,Klamer lists only,idat1237,0.046,-0.053,0.148,False,0.701,0.568,laka1255 ~ tetu1246,0.9894
+edit,as published,idat1237,0.027,-0.003,0.056,False,0.57,0.395,laka1255 ~ habu1241,1.0
+edit,as published,idat1237-cribas,0.026,-0.011,0.063,False,0.492,0.456,idat1237-cribas ~ habu1241,0.8827
+edit,Klamer lists only,idat1237,0.036,-0.014,0.087,False,0.57,0.455,laka1255 ~ tetu1246,0.9996
