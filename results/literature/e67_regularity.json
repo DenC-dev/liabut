@@ -1,0 +1,221 @@
+{
+ "note": "Exploratory (Addendum 23). LR above 1 favors Timor-Babar. Does not change the C1 decision.",
+ "summary": {
+  "Lakalei": {
+   "range": [
+    0.371,
+    3.09
+   ],
+   "stable": false,
+   "readings": [
+    "does not decide",
+    "leans Timor-Babar"
+   ]
+  },
+  "Idaté": {
+   "range": [
+    3.263,
+    19.836
+   ],
+   "stable": false,
+   "readings": [
+    "leans Timor-Babar",
+    "supports Timor-Babar"
+   ]
+  }
+ },
+ "variants": {
+  "a main": {
+   "Lakalei": {
+    "LR_by_sound": {
+     "*p": 3.17,
+     "*ŋ": 0.898,
+     "*b": 0.209
+    },
+    "LR_combined": 0.595,
+    "reading": "does not decide",
+    "words_as_independent": {
+     "*p": 41100.0,
+     "*ŋ": 3.21,
+     "*b": 8.84e-05,
+     "combined": 11.7
+    }
+   },
+   "Idaté": {
+    "LR_by_sound": {
+     "*p": 3.17,
+     "*ŋ": 9.342,
+     "*b": 0.208
+    },
+    "LR_combined": 6.146,
+    "reading": "leans Timor-Babar",
+    "words_as_independent": {
+     "*p": 41100.0,
+     "*ŋ": 176.0,
+     "*b": 3.67e-05,
+     "combined": 266.0
+    }
+   }
+  },
+  "b Welaun as Central Timor": {
+   "Lakalei": {
+    "LR_by_sound": {
+     "*p": 1.874,
+     "*ŋ": 0.76,
+     "*b": 0.261
+    },
+    "LR_combined": 0.371,
+    "reading": "does not decide",
+    "words_as_independent": {
+     "*p": 97.1,
+     "*ŋ": 2.33,
+     "*b": 0.000311,
+     "combined": 0.0703
+    }
+   },
+   "Idaté": {
+    "LR_by_sound": {
+     "*p": 1.874,
+     "*ŋ": 12.342,
+     "*b": 0.259
+    },
+    "LR_combined": 5.986,
+    "reading": "leans Timor-Babar",
+    "words_as_independent": {
+     "*p": 97.1,
+     "*ŋ": 133.0,
+     "*b": 0.000148,
+     "combined": 1.91
+    }
+   }
+  },
+  "c without four flagged words": {
+   "Lakalei": {
+    "LR_by_sound": {
+     "*p": 10.54,
+     "*ŋ": 0.898,
+     "*b": 0.205
+    },
+    "LR_combined": 1.935,
+    "reading": "does not decide",
+    "words_as_independent": {
+     "*p": 896000.0,
+     "*ŋ": 3.21,
+     "*b": 0.00094,
+     "combined": 2700.0
+    }
+   },
+   "Idaté": {
+    "LR_by_sound": {
+     "*p": 10.54,
+     "*ŋ": 9.342,
+     "*b": 0.201
+    },
+    "LR_combined": 19.836,
+    "reading": "supports Timor-Babar",
+    "words_as_independent": {
+     "*p": 896000.0,
+     "*ŋ": 176.0,
+     "*b": 0.000327,
+     "combined": 51600.0
+    }
+   }
+  },
+  "d without words close to Tetun": {
+   "Lakalei": {
+    "LR_by_sound": {
+     "*p": 2.48,
+     "*ŋ": 0.783,
+     "*b": 0.209
+    },
+    "LR_combined": 0.406,
+    "reading": "does not decide",
+    "words_as_independent": {
+     "*p": 75.7,
+     "*ŋ": 0.694,
+     "*b": 8.84e-05,
+     "combined": 0.00465
+    }
+   },
+   "Idaté": {
+    "LR_by_sound": {
+     "*p": 2.48,
+     "*ŋ": 6.338,
+     "*b": 0.208
+    },
+    "LR_combined": 3.263,
+    "reading": "leans Timor-Babar",
+    "words_as_independent": {
+     "*p": 75.7,
+     "*ŋ": 35.4,
+     "*b": 3.67e-05,
+     "combined": 0.0984
+    }
+   }
+  },
+  "e Rote-Meto added": {
+   "Lakalei": {
+    "LR_by_sound": {
+     "*p": 8.064,
+     "*ŋ": 2.074,
+     "*b": 0.185
+    },
+    "LR_combined": 3.09,
+    "reading": "leans Timor-Babar",
+    "words_as_independent": {
+     "*p": 144000.0,
+     "*ŋ": 9.04,
+     "*b": 9.99e-09,
+     "combined": 0.013
+    }
+   },
+   "Idaté": {
+    "LR_by_sound": {
+     "*p": 8.064,
+     "*ŋ": 7.965,
+     "*b": 0.184
+    },
+    "LR_combined": 11.805,
+    "reading": "supports Timor-Babar",
+    "words_as_independent": {
+     "*p": 144000.0,
+     "*ŋ": 126.0,
+     "*b": 1.47e-09,
+     "combined": 0.0266
+    }
+   }
+  },
+  "f Eastern Timor as one unit": {
+   "Lakalei": {
+    "LR_by_sound": {
+     "*p": 3.577,
+     "*ŋ": 0.898,
+     "*b": 0.292
+    },
+    "LR_combined": 0.937,
+    "reading": "does not decide",
+    "words_as_independent": {
+     "*p": 46600.0,
+     "*ŋ": 3.21,
+     "*b": 0.00126,
+     "combined": 189.0
+    }
+   },
+   "Idaté": {
+    "LR_by_sound": {
+     "*p": 3.577,
+     "*ŋ": 9.342,
+     "*b": 0.29
+    },
+    "LR_combined": 9.686,
+    "reading": "leans Timor-Babar",
+    "words_as_independent": {
+     "*p": 46600.0,
+     "*ŋ": 176.0,
+     "*b": 0.000693,
+     "combined": 5700.0
+    }
+   }
+  }
+ }
+}

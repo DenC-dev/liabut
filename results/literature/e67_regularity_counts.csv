@@ -1,0 +1,199 @@
+variant,sound,language,side,TB_type,words
+a main,*p,Mambae,Central Timor,0,7
+a main,*p,Kemak,Central Timor,0,8
+a main,*p,Tokodede,Central Timor,0,8
+a main,*p,Tetun,Timor-Babar,7,7
+a main,*p,Habu,Timor-Babar,4,4
+a main,*p,Waimaʔa,Timor-Babar,5,5
+a main,*p,Naueti,Timor-Babar,2,2
+a main,*p,Midiki,Timor-Babar,2,2
+a main,*p,Galoli,Timor-Babar,2,2
+a main,*p,Lakalei,tested,6,7
+a main,*p,Idaté,tested,6,7
+a main,*ŋ,Mambae,Central Timor,1,4
+a main,*ŋ,Kemak,Central Timor,0,2
+a main,*ŋ,Tokodede,Central Timor,0,2
+a main,*ŋ,Tetun,Timor-Babar,4,4
+a main,*ŋ,Habu,Timor-Babar,5,5
+a main,*ŋ,Waimaʔa,Timor-Babar,0,0
+a main,*ŋ,Naueti,Timor-Babar,0,0
+a main,*ŋ,Midiki,Timor-Babar,1,1
+a main,*ŋ,Galoli,Timor-Babar,3,3
+a main,*ŋ,Lakalei,tested,3,4
+a main,*ŋ,Idaté,tested,4,4
+a main,*b,Mambae,Central Timor,0,9
+a main,*b,Kemak,Central Timor,0,8
+a main,*b,Tokodede,Central Timor,0,8
+a main,*b,Tetun,Timor-Babar,4,4
+a main,*b,Habu,Timor-Babar,4,4
+a main,*b,Waimaʔa,Timor-Babar,5,5
+a main,*b,Naueti,Timor-Babar,3,3
+a main,*b,Midiki,Timor-Babar,3,3
+a main,*b,Galoli,Timor-Babar,0,5
+a main,*b,Lakalei,tested,0,8
+a main,*b,Idaté,tested,0,9
+b Welaun as Central Timor,*p,Mambae,Central Timor,0,7
+b Welaun as Central Timor,*p,Kemak,Central Timor,0,8
+b Welaun as Central Timor,*p,Tokodede,Central Timor,0,8
+b Welaun as Central Timor,*p,Welaun,Central Timor,5,5
+b Welaun as Central Timor,*p,Tetun,Timor-Babar,7,7
+b Welaun as Central Timor,*p,Habu,Timor-Babar,4,4
+b Welaun as Central Timor,*p,Waimaʔa,Timor-Babar,5,5
+b Welaun as Central Timor,*p,Naueti,Timor-Babar,2,2
+b Welaun as Central Timor,*p,Midiki,Timor-Babar,2,2
+b Welaun as Central Timor,*p,Galoli,Timor-Babar,2,2
+b Welaun as Central Timor,*p,Lakalei,tested,6,7
+b Welaun as Central Timor,*p,Idaté,tested,6,7
+b Welaun as Central Timor,*ŋ,Mambae,Central Timor,1,4
+b Welaun as Central Timor,*ŋ,Kemak,Central Timor,0,2
+b Welaun as Central Timor,*ŋ,Tokodede,Central Timor,0,2
+b Welaun as Central Timor,*ŋ,Welaun,Central Timor,1,3
+b Welaun as Central Timor,*ŋ,Tetun,Timor-Babar,3,3
+b Welaun as Central Timor,*ŋ,Habu,Timor-Babar,5,5
+b Welaun as Central Timor,*ŋ,Waimaʔa,Timor-Babar,1,1
+b Welaun as Central Timor,*ŋ,Naueti,Timor-Babar,1,1
+b Welaun as Central Timor,*ŋ,Midiki,Timor-Babar,0,0
+b Welaun as Central Timor,*ŋ,Galoli,Timor-Babar,3,3
+b Welaun as Central Timor,*ŋ,Lakalei,tested,3,4
+b Welaun as Central Timor,*ŋ,Idaté,tested,4,4
+b Welaun as Central Timor,*b,Mambae,Central Timor,0,9
+b Welaun as Central Timor,*b,Kemak,Central Timor,0,8
+b Welaun as Central Timor,*b,Tokodede,Central Timor,0,8
+b Welaun as Central Timor,*b,Welaun,Central Timor,5,5
+b Welaun as Central Timor,*b,Tetun,Timor-Babar,4,4
+b Welaun as Central Timor,*b,Habu,Timor-Babar,4,4
+b Welaun as Central Timor,*b,Waimaʔa,Timor-Babar,5,5
+b Welaun as Central Timor,*b,Naueti,Timor-Babar,3,3
+b Welaun as Central Timor,*b,Midiki,Timor-Babar,3,3
+b Welaun as Central Timor,*b,Galoli,Timor-Babar,0,5
+b Welaun as Central Timor,*b,Lakalei,tested,0,8
+b Welaun as Central Timor,*b,Idaté,tested,0,9
+c without four flagged words,*p,Mambae,Central Timor,0,6
+c without four flagged words,*p,Kemak,Central Timor,0,7
+c without four flagged words,*p,Tokodede,Central Timor,0,7
+c without four flagged words,*p,Tetun,Timor-Babar,6,6
+c without four flagged words,*p,Habu,Timor-Babar,4,4
+c without four flagged words,*p,Waimaʔa,Timor-Babar,4,4
+c without four flagged words,*p,Naueti,Timor-Babar,2,2
+c without four flagged words,*p,Midiki,Timor-Babar,2,2
+c without four flagged words,*p,Galoli,Timor-Babar,2,2
+c without four flagged words,*p,Lakalei,tested,6,6
+c without four flagged words,*p,Idaté,tested,6,6
+c without four flagged words,*ŋ,Mambae,Central Timor,1,4
+c without four flagged words,*ŋ,Kemak,Central Timor,0,2
+c without four flagged words,*ŋ,Tokodede,Central Timor,0,2
+c without four flagged words,*ŋ,Tetun,Timor-Babar,4,4
+c without four flagged words,*ŋ,Habu,Timor-Babar,5,5
+c without four flagged words,*ŋ,Waimaʔa,Timor-Babar,0,0
+c without four flagged words,*ŋ,Naueti,Timor-Babar,0,0
+c without four flagged words,*ŋ,Midiki,Timor-Babar,1,1
+c without four flagged words,*ŋ,Galoli,Timor-Babar,3,3
+c without four flagged words,*ŋ,Lakalei,tested,3,4
+c without four flagged words,*ŋ,Idaté,tested,4,4
+c without four flagged words,*b,Mambae,Central Timor,0,6
+c without four flagged words,*b,Kemak,Central Timor,0,5
+c without four flagged words,*b,Tokodede,Central Timor,0,6
+c without four flagged words,*b,Tetun,Timor-Babar,3,3
+c without four flagged words,*b,Habu,Timor-Babar,4,4
+c without four flagged words,*b,Waimaʔa,Timor-Babar,4,4
+c without four flagged words,*b,Naueti,Timor-Babar,3,3
+c without four flagged words,*b,Midiki,Timor-Babar,2,2
+c without four flagged words,*b,Galoli,Timor-Babar,0,3
+c without four flagged words,*b,Lakalei,tested,0,5
+c without four flagged words,*b,Idaté,tested,0,6
+d without words close to Tetun,*p,Mambae,Central Timor,0,4
+d without words close to Tetun,*p,Kemak,Central Timor,0,5
+d without words close to Tetun,*p,Tokodede,Central Timor,0,5
+d without words close to Tetun,*p,Tetun,Timor-Babar,4,4
+d without words close to Tetun,*p,Habu,Timor-Babar,3,3
+d without words close to Tetun,*p,Waimaʔa,Timor-Babar,2,2
+d without words close to Tetun,*p,Naueti,Timor-Babar,1,1
+d without words close to Tetun,*p,Midiki,Timor-Babar,1,1
+d without words close to Tetun,*p,Galoli,Timor-Babar,1,1
+d without words close to Tetun,*p,Lakalei,tested,3,4
+d without words close to Tetun,*p,Idaté,tested,3,4
+d without words close to Tetun,*ŋ,Mambae,Central Timor,0,2
+d without words close to Tetun,*ŋ,Kemak,Central Timor,0,1
+d without words close to Tetun,*ŋ,Tokodede,Central Timor,0,1
+d without words close to Tetun,*ŋ,Tetun,Timor-Babar,2,2
+d without words close to Tetun,*ŋ,Habu,Timor-Babar,3,3
+d without words close to Tetun,*ŋ,Waimaʔa,Timor-Babar,0,0
+d without words close to Tetun,*ŋ,Naueti,Timor-Babar,0,0
+d without words close to Tetun,*ŋ,Midiki,Timor-Babar,0,0
+d without words close to Tetun,*ŋ,Galoli,Timor-Babar,2,2
+d without words close to Tetun,*ŋ,Lakalei,tested,1,2
+d without words close to Tetun,*ŋ,Idaté,tested,2,2
+d without words close to Tetun,*b,Mambae,Central Timor,0,9
+d without words close to Tetun,*b,Kemak,Central Timor,0,8
+d without words close to Tetun,*b,Tokodede,Central Timor,0,8
+d without words close to Tetun,*b,Tetun,Timor-Babar,4,4
+d without words close to Tetun,*b,Habu,Timor-Babar,4,4
+d without words close to Tetun,*b,Waimaʔa,Timor-Babar,5,5
+d without words close to Tetun,*b,Naueti,Timor-Babar,3,3
+d without words close to Tetun,*b,Midiki,Timor-Babar,3,3
+d without words close to Tetun,*b,Galoli,Timor-Babar,0,5
+d without words close to Tetun,*b,Lakalei,tested,0,8
+d without words close to Tetun,*b,Idaté,tested,0,9
+e Rote-Meto added,*p,Mambae,Central Timor,0,7
+e Rote-Meto added,*p,Kemak,Central Timor,0,8
+e Rote-Meto added,*p,Tokodede,Central Timor,0,8
+e Rote-Meto added,*p,Tetun,Timor-Babar,7,7
+e Rote-Meto added,*p,Habu,Timor-Babar,4,4
+e Rote-Meto added,*p,Waimaʔa,Timor-Babar,5,5
+e Rote-Meto added,*p,Naueti,Timor-Babar,2,2
+e Rote-Meto added,*p,Midiki,Timor-Babar,2,2
+e Rote-Meto added,*p,Galoli,Timor-Babar,2,2
+e Rote-Meto added,*p,Rote-Meto,Timor-Babar,42,51
+e Rote-Meto added,*p,Lakalei,tested,6,7
+e Rote-Meto added,*p,Idaté,tested,6,7
+e Rote-Meto added,*ŋ,Mambae,Central Timor,1,4
+e Rote-Meto added,*ŋ,Kemak,Central Timor,0,2
+e Rote-Meto added,*ŋ,Tokodede,Central Timor,0,2
+e Rote-Meto added,*ŋ,Tetun,Timor-Babar,4,4
+e Rote-Meto added,*ŋ,Habu,Timor-Babar,5,5
+e Rote-Meto added,*ŋ,Waimaʔa,Timor-Babar,0,0
+e Rote-Meto added,*ŋ,Naueti,Timor-Babar,0,0
+e Rote-Meto added,*ŋ,Midiki,Timor-Babar,1,1
+e Rote-Meto added,*ŋ,Galoli,Timor-Babar,3,3
+e Rote-Meto added,*ŋ,Rote-Meto,Timor-Babar,21,25
+e Rote-Meto added,*ŋ,Lakalei,tested,3,4
+e Rote-Meto added,*ŋ,Idaté,tested,4,4
+e Rote-Meto added,*b,Mambae,Central Timor,0,9
+e Rote-Meto added,*b,Kemak,Central Timor,0,8
+e Rote-Meto added,*b,Tokodede,Central Timor,0,8
+e Rote-Meto added,*b,Tetun,Timor-Babar,4,4
+e Rote-Meto added,*b,Habu,Timor-Babar,4,4
+e Rote-Meto added,*b,Waimaʔa,Timor-Babar,5,5
+e Rote-Meto added,*b,Naueti,Timor-Babar,3,3
+e Rote-Meto added,*b,Midiki,Timor-Babar,3,3
+e Rote-Meto added,*b,Galoli,Timor-Babar,0,5
+e Rote-Meto added,*b,Rote-Meto,Timor-Babar,60,60
+e Rote-Meto added,*b,Lakalei,tested,0,8
+e Rote-Meto added,*b,Idaté,tested,0,9
+f Eastern Timor as one unit,*p,Mambae,Central Timor,0,7
+f Eastern Timor as one unit,*p,Kemak,Central Timor,0,8
+f Eastern Timor as one unit,*p,Tokodede,Central Timor,0,8
+f Eastern Timor as one unit,*p,Tetun,Timor-Babar,7,7
+f Eastern Timor as one unit,*p,Habu,Timor-Babar,4,4
+f Eastern Timor as one unit,*p,Galoli,Timor-Babar,2,2
+f Eastern Timor as one unit,*p,Eastern,Timor-Babar,5,5
+f Eastern Timor as one unit,*p,Lakalei,tested,6,7
+f Eastern Timor as one unit,*p,Idaté,tested,6,7
+f Eastern Timor as one unit,*ŋ,Mambae,Central Timor,1,4
+f Eastern Timor as one unit,*ŋ,Kemak,Central Timor,0,2
+f Eastern Timor as one unit,*ŋ,Tokodede,Central Timor,0,2
+f Eastern Timor as one unit,*ŋ,Tetun,Timor-Babar,4,4
+f Eastern Timor as one unit,*ŋ,Habu,Timor-Babar,5,5
+f Eastern Timor as one unit,*ŋ,Galoli,Timor-Babar,3,3
+f Eastern Timor as one unit,*ŋ,Eastern,Timor-Babar,1,1
+f Eastern Timor as one unit,*ŋ,Lakalei,tested,3,4
+f Eastern Timor as one unit,*ŋ,Idaté,tested,4,4
+f Eastern Timor as one unit,*b,Mambae,Central Timor,0,9
+f Eastern Timor as one unit,*b,Kemak,Central Timor,0,8
+f Eastern Timor as one unit,*b,Tokodede,Central Timor,0,8
+f Eastern Timor as one unit,*b,Tetun,Timor-Babar,4,4
+f Eastern Timor as one unit,*b,Habu,Timor-Babar,3,3
+f Eastern Timor as one unit,*b,Galoli,Timor-Babar,0,5
+f Eastern Timor as one unit,*b,Eastern,Timor-Babar,4,4
+f Eastern Timor as one unit,*b,Lakalei,tested,0,8
+f Eastern Timor as one unit,*b,Idaté,tested,0,9

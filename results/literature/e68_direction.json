@@ -1,0 +1,39 @@
+{
+ "note": "Exploratory (Addendum 24). Does not change the C1 decision.",
+ "sets": {
+  "Austronesian": 104,
+  "undetermined": 25,
+  "Papuan": 3
+ },
+ "sets_with_Lakalei_or_Idate": {
+  "Austronesian": 48,
+  "undetermined": 6,
+  "Papuan": 2
+ },
+ "schapper_check": {
+  "cloud-316": "undetermined",
+  "meat-1061": "Austronesian",
+  "moon-1075": "Austronesian",
+  "thousand-1736": "Austronesian"
+ },
+ "rule_reliable": true,
+ "nothing_removed": 65.0,
+ "runs": {
+  "p_papuan": {
+   "support": 73.0,
+   "sets_removed": 3,
+   "control_min": 63.0,
+   "control_median": 70.5,
+   "control_max": 89.0,
+   "below_all_controls": false
+  },
+  "u_papuan_and_undetermined": {
+   "support": 49.0,
+   "sets_removed": 28,
+   "control_min": 48.0,
+   "control_median": 74.0,
+   "control_max": 87.0,
+   "below_all_controls": false
+  }
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "note": "Exploratory (Addendum 25). Does not change the C1 decision.",
+ "screen": {
+  "idat1237": {
+   "Mambae": {
+    "words": 130,
+    "like": 30,
+    "only": 7,
+    "only_share": 0.054
+   },
+   "Tetun": {
+    "words": 128,
+    "like": 44,
+    "only": 7,
+    "only_share": 0.055
+   }
+  },
+  "idat1237-cribas": {
+   "Mambae": {
+    "words": 135,
+    "like": 26,
+    "only": 7,
+    "only_share": 0.052
+   },
+   "Tetun": {
+    "words": 134,
+    "like": 31,
+    "only": 2,
+    "only_share": 0.015
+   }
+  },
+  "kema1243-kaila": {
+   "Mambae": {
+    "words": 144,
+    "like": 33,
+    "only": 13,
+    "only_share": 0.09
+   },
+   "Tetun": {
+    "words": 141,
+    "like": 16,
+    "only": 3,
+    "only_share": 0.021
+   }
+  },
+  "laka1255": {
+   "Mambae": {
+    "words": 141,
+    "like": 44,
+    "only": 11,
+    "only_share": 0.078
+   },
+   "Tetun": {
+    "words": 139,
+    "like": 52,
+    "only": 9,
+    "only_share": 0.065
+   }
+  },
+  "tuku1254": {
+   "Mambae": {
+    "words": 140,
+    "like": 42,
+    "only": 22,
+    "only_share": 0.157
+   },
+   "Tetun": {
+    "words": 138,
+    "like": 14,
+    "only": 0,
+    "only_share": 0.0
+   }
+  },
+  "west2547-welaun": {
+   "Mambae": {
+    "words": 146,
+    "like": 19,
+    "only": 1,
+    "only_share": 0.007
+   },
+   "Tetun": {
+    "words": 145,
+    "like": 52,
+    "only": 17,
+    "only_share": 0.117
+   }
+  }
+ },
+ "control_passed": true,
+ "nothing_masked": 65.0,
+ "trees": {
+  "Tetun-only": {
+   "concepts_masked": {
+    "laka1255": 7,
+    "idat1237_cribas": 2
+   },
+   "support": 71.0,
+   "control_min": 61.0,
+   "control_median": 65.5,
+   "control_max": 80.0,
+   "from_median": 5.5
+  },
+  "Tetun-like": {
+   "concepts_masked": {
+    "laka1255": 44,
+    "idat1237_cribas": 24
+   },
+   "support": 89.0,
+   "control_min": 52.0,
+   "control_median": 75.5,
+   "control_max": 87.0,
+   "from_median": 13.5
+  },
+  "Mambae-only": {
+   "concepts_masked": {
+    "laka1255": 11,
+    "idat1237_cribas": 6
+   },
+   "support": 62.0,
+   "control_min": 57.0,
+   "control_median": 67.0,
+   "control_max": 80.0,
+   "from_median": -5.0
+  },
+  "Mambae-like": {
+   "concepts_masked": {
+    "laka1255": 38,
+    "idat1237_cribas": 19
+   },
+   "support": 61.0,
+   "control_min": 54.0,
+   "control_median": 66.5,
+   "control_max": 80.0,
+   "from_median": -5.5
+  }
+ },
+ "tetun_loans_hide_link": false,
+ "p_words_with_h": {
+  "Lakalei": [
+   "*manipis",
+   "*pitu"
+  ],
+  "Idaté": [
+   "*ma-nipis",
+   "*manipis",
+   "*pitu"
+  ]
+ },
+ "ratio_g_without_h_words": {
+  "Lakalei": {
+   "LR": 0.595,
+   "reading": "does not decide"
+  },
+  "Idaté": {
+   "LR": 6.146,
+   "reading": "leans Timor-Babar"
+  }
+ },
+ "ratio_h_without_ng": {
+  "Lakalei": {
+   "LR": 0.662,
+   "reading": "does not decide"
+  },
+  "Idaté": {
+   "LR": 0.658,
+   "reading": "does not decide"
+  }
+ },
+ "ratio_main": {
+  "Lakalei": {
+   "LR": 0.595,
+   "reading": "does not decide"
+  },
+  "Idaté": {
+   "LR": 6.146,
+   "reading": "leans Timor-Babar"
+  }
+ }
+}
