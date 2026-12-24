@@ -1,35 +1,60 @@
 {
  "note": "Conditional on the published claims; exploratory; C1 stays unresolved.",
  "T1": {
-  "contradicting_words": {
-   "Lakalei": {
+  "declared_rule": {
+   "contradicting_words": {
+    "Lakalei": {
+     "ŋ": [
+      "ear"
+     ],
+     "R": []
+    },
+    "Idaté": {
+     "ŋ": [
+      "ear"
+     ],
+     "R": []
+    }
+   },
+   "pooled": {
+    "ŋ": [
+     "ear"
+    ],
+    "R": []
+   },
+   "verdict": "stands"
+  },
+  "if_Dadu'a_is_excluded_as_a_source": {
+   "contradicting_words": {
+    "Lakalei": {
+     "ŋ": [
+      "ear"
+     ],
+     "R": [
+      "earth"
+     ]
+    },
+    "Idaté": {
+     "ŋ": [
+      "ear"
+     ],
+     "R": [
+      "earth",
+      "bone"
+     ]
+    }
+   },
+   "pooled": {
     "ŋ": [
      "ear"
     ],
     "R": [
+     "bone",
      "earth"
     ]
    },
-   "Idaté": {
-    "ŋ": [
-     "ear"
-    ],
-    "R": [
-     "earth",
-     "bone"
-    ]
-   }
-  },
-  "pooled": {
-   "ŋ": [
-    "ear"
-   ],
-   "R": [
-    "bone",
-    "earth"
-   ]
-  },
-  "verdict": "weakened"
+   "verdict": "weakened"
+  }
  },
  "T2_words_against_Hull_criteria": {
   "Lakalei": {

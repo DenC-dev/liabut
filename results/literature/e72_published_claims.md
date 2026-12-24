@@ -41,16 +41,18 @@ If more than one position survives, the answer is *not settled between them*, an
 
 ## Results (24 December 2026)
 
+**Corrected the same day.** The first version said that no language near Lakalei-Idate keeps \*R in 'earth' and 'bone'. That was wrong. Dadu'a, on the north coast of Timor about 22 km from the nearest Idaté point, has *rare* and *ruri*. Both words are now possible loans, and position A moves from *weakened* to *stands* by the declared rule. T2 to T5 are unchanged.
+
 Words: `e72_words.csv`. Counts: `e72_claims.json`, from `src/54_addendum29_claims.py`. The words were matched by hand and no specialist has checked them.
 
 | Position | Under the claims | Why |
 |---|---|---|
-| A, descends from Proto-Central-Timor | **Weakened**, one word short of the declared line for *refuted* | Three words contradict it, across two separate sound changes |
+| A, descends from Proto-Central-Timor | **Stands** by the declared rule, with one secure word against it. *Weakened* if Dadu'a can be excluded as a source | 'Ear' contradicts it. 'Earth' and 'bone' do too, unless they are loans |
 | Hull's Ramelaic, by its reported criteria (H1) | **Fails for Idaté and Lakalei** | \*p: 6 of 7 words against, in both. \*ŋ: 3 of 4 against in Lakalei, 4 of 4 in Idaté |
 | B, sister of Central Timor | **Survives** | \*p loss is common enough in the region to have happened twice |
 | C, inside Timor-Babar | **Survives** | No secure word keeps \*p |
 
-**The placement is not settled: B and C both survive.** What does follow is the next point.
+**The placement is not settled: A, B and C all survive.** What does follow is the next point.
 
 ### T3: \*b > *h* is no evidence for a sister relationship
 
@@ -59,22 +61,24 @@ The study has counted \*b as pointing to Central Timor (0 of 8 and 0 of 9 words 
 1. Welaun has *f* and Maubara Tokodede has *v*. Proto-Central-Timor therefore did not have *h*. Neither did Proto-Nuclear-Central-Timor or Proto-Tokodede.
 2. Their classification accordingly lists \*b > *h* separately under Kemak, Liquiçá Tokodede and Mambae.
 3. If Lakalei-Idate split off *before* Proto-Central-Timor (B), or belongs to Timor-Babar (C), its *h* cannot be inherited together with theirs. It arose separately or spread by contact.
-4. It could be inherited only if Lakalei-Idate were inside Nuclear Central Timor, in a branch with Mambae or with Kemak. That is a case of A, and meets the contradictions of T1. It would also need \*p to disappear without passing through *h*, because \*b was already *h* there and the two never merged. G3 has \*p pass through \*\*h.
+4. It could be inherited only if Lakalei-Idate were inside Nuclear Central Timor, in a branch with Mambae or with Kemak. That is a case of A, and has 'ear' against it (T1). It would also need \*p to disappear without passing through *h*, because \*b was already *h* there and the two never merged. G3 has \*p pass through \*\*h.
 
 So the likeness in \*b is real, but it decides between A and the rest, not between B and C. This is a deduction from G1, G3 and G4 plus the assumption that *h* does not turn back into *v* or *f*. It does not depend on how many \*b words there are. The facts about Welaun and Maubara were already noted in E58; what is new is the consequence for each position.
 
-### T1: words that Proto-Central-Timor could not have passed on
+### T1: words that Proto-Central-Timor could not have passed on, unless they are loans
 
 | Word | Central Timor | Lakalei | Idaté | Possible source nearby |
 |---|---|---|---|---|
-| 'ear' \*taliŋa | *lika-t, liga-r, teligi, tliga* | *tina* | *talina* | none: Tetun *tilun*, Habu *hinan*, Galoli (Talur) *kinaron* |
-| 'earth' \*daRəq | *lai, rae, rae, rae* | *lare* | *larek* | none: Tetun and Habu *rai*, Galoli *rea* |
-| 'bone' \*duRi | *lui-t, rui-r, rui, rui* | *ruin* | *lurik* | none: Tetun, Habu and Galoli *ruin* |
+| 'ear' \*taliŋa | *lika-t, liga-r, teligi, tliga* | *tina* | *talina* | none for Idaté *talina*: Tetun *tilun*, Habu *hinan*, Galoli (Talur) *kinaron*, Dadu'a *kina* all lack *tal-* |
+| 'earth' \*daRəq | *lai, rae, rae, rae* | *lare* | *larek* | Dadu'a *rare*. Not Tetun or Habu *rai*, nor Galoli *rea* |
+| 'bone' \*duRi | *lui-t, rui-r, rui, rui* | *ruin* | *lurik* | Dadu'a *ruri*. Not Tetun, Habu or Galoli *ruin* |
 
-- **\*R meets the line of two words; \*ŋ has only one.** 'Name', 'ten' and 'swim' also have *n*, but Tetun has the same forms, so they could be loans. By the declared rule this is *weakened*, not *refuted*.
-- **Lakalei alone** has two of the three words. Its *ruin* is the same as Tetun and may be a loan.
+- **By the declared rule, no sound reaches two secure words, so A *stands*.** 'Ear' is the only word against it with no possible source. 'Name', 'ten' and 'swim' also have *n*, but Tetun has the same forms.
+- **It turns on Dadu'a.** Dadu'a belongs with the languages of Atauro and is also spoken on the north coast of Timor. That is believed to be due to a migration from Atauro, a belief Grimes and Edwards say needs investigation (ch. 4, citing Penn 2006: 4). No date is given. A loan would have to explain initial *l* in both words, and 'earth' in Lakalei too, about 55 km from Dadu'a. That makes it less likely but does not exclude it.
+- **If Dadu'a is excluded,** \*R has two secure words and \*ŋ one. A is then *weakened*, one \*ŋ word short of *refuted*.
+- **Lakalei alone** has 'ear' and 'earth'. Its *ruin* is the same as Tetun and may be a loan.
 - **The losses of \*R do not match.** Central Timor lost it in 'earth' and 'bone', where Idaté keeps it. Mambae kept it in 'blood' (*lara*), where Lakalei and Idaté lost it. G2 treats loss *in the same words* as a mark of Central Timor.
-- **Languages of Wetar and Atauro keep \*R in 'earth' and 'bone' too** (*rare, ruri*). They do not adjoin Lakalei-Idate, but an old loan from there cannot be excluded. Keeping a sound is not evidence of a shared branch.
+- **Languages of Wetar and Atauro keep \*R in 'earth' and 'bone' too** (*rare, ruri*), like Dadu'a. Keeping a sound is not evidence of a shared branch.
 - **Not counted, though they look similar:** 'egg' *telor* and 'tail' (vowel lowering shows \*R was still there in Proto-Nuclear-Central-Timor; *telor* could be Malay), 'dry in the sun' *awari*, and 'saliva' *ʔabar*.
 - **One word fits A:** Lakalei *sakulu* 'ten', possibly a Mambae loan.
 
@@ -95,8 +99,8 @@ The first line counts a subgroup if any member has the change, so it overstates 
 
 | Dropped | What falls |
 |---|---|
-| G1 (\*ŋ > \*\*g) | 'Ear' no longer counts against A; 'earth' and 'bone' still do. T3 stands |
-| G2 (\*R) | A has only 'ear' against it. T3 stands |
+| G1 (\*ŋ > \*\*g) | 'Ear' no longer counts against A; 'earth' and 'bone' still do if they are not loans. T3 stands |
+| G2 (\*R) | 'Earth' and 'bone' no longer count against A, whatever their source. T3 stands |
 | G3 (\*p) | T4 and T5 lose their basis. T3 loses its last argument, not its first three |
 | G4 (Maubara *v*, Welaun *f*) | T3 falls |
 | Welaun as a Central Timor language | T1 and T3 stand, through Maubara; T5 (b) loses its one hit |
@@ -113,4 +117,4 @@ As reported, it makes Mambae, Kemak and Tokodede offshoots of Idalaka. They keep
 
 ### What would decide between B and C
 
-An innovation that Lakalei-Idate shares with all of Central Timor and no Timor-Babar language, or with Timor-Babar and no Central Timor language. E70 looked for these and found none that passes. One more \*ŋ word in Idaté or Lakalei with *n*, where Central Timor has *g* or *k* and no neighbor could have supplied it, would complete the case against A.
+An innovation that Lakalei-Idate shares with all of Central Timor and no Timor-Babar language, or with Timor-Babar and no Central Timor language. E70 looked for these and found none that passes. Completing the case against A takes two things: one more \*ŋ word with *n* that no neighbor could have supplied, and grounds for excluding Dadu'a as the source of 'earth' and 'bone', or two other \*R words.
