@@ -79,6 +79,6 @@ jobs:
             results/principal_estimates.csv
             results/literature/e58_etyma_audit.csv
             paper/*.pdf
-            paper/*.tex
+            paper/latex/*.tex
           if-no-files-found: warn
           retention-days: 30

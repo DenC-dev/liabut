@@ -135,7 +135,7 @@ A further attempt was made to retrieve the actual source files rather than rely 
 - Bibliographic pagination for Hull (1998) is inconsistent: Glottolog and ASJP give pp. 97–174; Andrew Kline's bibliography and several other citations give pp. 97–202. Confirm against the actual volume before finalizing the citation.
 - The local runtime again failed DNS resolution for the PARADISEC and Minerva Access hosts. No archive files, Hull scan, or new lexical forms were downloaded or imported.
 
-A detailed, reproducible acquisition and import procedure is now in [ACQUISITION_PROTOCOL.md](../../ACQUISITION_PROTOCOL.md). It specifies the archive item manifest, staging layout, canonical transcription fields, duplicate checks, audio-review rules, and the gate before data can enter the analysis.
+A detailed, reproducible acquisition and import procedure is now in [ACQUISITION_PROTOCOL.md](../../notes/ACQUISITION_PROTOCOL.md). It specifies the archive item manifest, staging layout, canonical transcription fields, duplicate checks, audio-review rules, and the gate before data can enter the analysis.
 
 ### Collins et al. (2006): what the accessible record actually establishes
 

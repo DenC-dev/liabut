@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these data or this code, please cite them as below."
+message: "Please cite the paper. If you use the data, also cite the original sources in PROVENANCE.md."
 title: "Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages"
 type: software
 authors:
@@ -23,3 +23,14 @@ abstract: >-
   mock referee report. Derived datasets include Grimes and Edwards's (2026) comparative tables as data, expert and
   automatic reflex atlases, sound-change matrices, a specialist review packet, an audit trail of every exclusion,
   a data dictionary, provenance notes and a one-command reproduction script.
+preferred-citation:
+  type: unpublished
+  title: "Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages"
+  authors:
+    - family-names: Crowley
+      given-names: Dennis
+      affiliation: Phaistos Labs
+  year: 2026
+  month: 12
+  notes: "Working paper"
+  url: "https://github.com/DenC-dev/liabut"
