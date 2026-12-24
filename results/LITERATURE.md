@@ -1164,6 +1164,16 @@ E69 calls recent copying from Tetun less likely for the \*p words, because Tetun
 - Schapper, Antoinette and Emilie Wellfelt. 2018. Reconstructing contact between Alor and Timor: evidence from language and beyond. *NUSA* 64: 95–116.
 - Hull, Geoffrey. 2006. *Timorese plant names and their origins*. Dili: Instituto Nacional de Linguística. The word forms on pp. 9 to 59 were listed in full for this round.
 
+## Nineteenth round: are Welaun's \*p words Tetun loans? (Addendum 30)
+
+Full account: `results/literature/e73_welaun_loans.md`. Rules were committed before the word search.
+
+- **Why it matters.** \*p loss does not count for Timor-Babar under Rule 2 because Welaun, a Central Timor language, has *h* too. If Welaun had only borrowed that *h* from Tetun, \*p would count.
+- **Can't tell.** Of 18 Welaun words with plain \*p, two are marked as Tetun loans (*hira* 'how much', *hare* 'rice plant'), none is marked as native, and 16 can't be told. The verdict stays **not settled**.
+- **The evidence is thin on both sides.** Edwards (2019) rests Welaun's initial \*p > *h* on two words that differ from Tetun, *honu* 'full' and *hoat* 'four'. His one such word with medial \*p, *tabi* 'winnow', keeps a labial.
+- **One marker failed.** The rules took *o* for \*ə as a sign of a native word, but Tetun has it too, so it was dropped.
+- **Two Idaté words.** 'Swim' is *nani* in one pair of sources and *namuʔa* or *mua* in Klamer and Alcantara (2015: 143). Without it the \*ŋ count is 3 of 3, and no reading changes. 'Soul' is *sumalar* (Alcantara 2015: 142), with *l* for \*ŋ, and counts for neither side.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
