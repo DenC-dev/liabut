@@ -12,7 +12,7 @@ Liabut is computational linguistics research on Idaté and Lakalei, two Austrone
 
 Scholars disagree about where the two languages belong. Hull groups them with their neighbors Mambae, Kemak and Tokodede, in what is called Central Timor. Grimes and Edwards place them in Timor-Babar, with Tetun and the languages further east. The paper tests both proposals in two ways: with family trees built from basic vocabulary, and with a word-by-word comparison of sound changes.
 
-**The answer so far:** the vocabulary does not settle it. The sound changes lean towards Timor-Babar, but on few words, and one sound points the other way.
+**The answer so far:** the vocabulary does not settle it. The sound changes lean only weakly towards Timor-Babar: \*p points that way, \*b points to Central Timor, and once the words are weighed Lakalei is undecided. The question is still open.
 
 ## Abstract
 
@@ -33,6 +33,8 @@ Hull places Idaté and Lakalei with Mambae, Kemak and Tokodede; Grimes and Edwar
 | Lexical trees | Lakalei-Idate beside Central Timor (posterior 0.91), but sensitive to coding and choice of languages | Exploratory |
 | Sound changes, \*p and \*ŋ | Side with Timor-Babar in 10 of 11 informative words for Idaté and 9 of 11 for Lakalei | Post hoc |
 | Sound changes, \*b | Side with Central Timor in all 9 informative words for Idaté and all 8 for Lakalei | Post hoc |
+| The same words, weighed by how regular each sound is in the two groups | Lakalei undecided. Idaté leans to Timor-Babar only if \*ŋ is counted, which Edwards (2021) no longer accepts as evidence for that group | Exploratory |
+| Loans from Papuan languages or Tetun | No evidence that Papuan loans create the link to Central Timor, or that Tetun loans hide it | Exploratory |
 
 ### Newer results, not yet in the paper
 
@@ -57,6 +59,7 @@ These were added on 24 December 2026, under rules written before each test was r
 | Welaun, the paper's secondary question | [Section in the paper's text](paper/liabut.md#welaun-c2) |
 | Sound changes | [Reflexes of \*p](derived/audit/p_reflexes.csv), [`derived/reflex_atlas/`](derived/reflex_atlas), [`derived/sound_change_matrix/`](derived/sound_change_matrix) |
 | Post-hoc sound-change audit | [Word-level counts](results/literature/e58_etymon_counts.csv), [reflexes by word](results/literature/e58_etyma_audit.csv) |
+| Weighing the words, and the loan tests | [Weights](results/literature/e67_regularity.json), [Papuan sets](results/literature/e68_direction.json), [Tetun screen](results/literature/e69_tetun.json) |
 | Paper source and figures | [`paper/latex/liabut.tex`](paper/latex/liabut.tex), [`paper/make_figures.py`](paper/make_figures.py) |
 
 The code is in [`src/`](src), numbered in the order it was written. Working documents that the paper does not rely on, including a technical overview and the plan for finding more word lists, are in [`notes/`](notes).
