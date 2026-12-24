@@ -943,6 +943,28 @@ Scripts: `src/48_addendum21_ferreira.py` (E63, E64) and `src/45_addendum17.py` (
 - **Left out to be cautious:** *niʔi* 'bat' < \*paniki, where the whole first syllable is gone.
 - **A separate recount** by hand from the raw sources is in pull request 5 (`qa/independent_word_recount.csv`). It agrees on 'navel', 'swim', 'ten', 'star', 'body hair' and 'pig', and sets aside 'blow', 'seed', 'wash' and 'wife' because their etymologies need a specialist's check. Without those four the two counts are identical: \*p 6 of 6 for both languages, \*ŋ 3 of 4 and 4 of 4, \*b 0 of 5 and 0 of 6.
 
+## Fifteenth round: the sets shared with Papuan languages (Addendum 22)
+
+Script: `src/49_addendum22_papuan.py`. Exploratory: the split and the reading were committed before these trees were run, but after E48 and the count of widespread sets were known. Prompted by Klamer (2023).
+
+### E66: which Papuan-shared sets carry the support?
+
+Of the 132 sets, 103 are widespread (also in Flores-Lembata, Rote-Meto, Helong, Wetar, Babar or Luangic-Kisaric) and 29 are local. Lakalei and Idaté are not held together in any of these runs.
+
+| UFBoot % | Sets removed | With Central Timor | With Nuclear Central Timor |
+|---|---|---|---|
+| Nothing removed | 0 | 65 | 43 |
+| All Papuan-shared sets (repeats E48 exactly) | 132 | 46 | 51 |
+| Local sets only | 29 | 49 | 66 |
+| 20 random removals matched to the local sets, range (median) | 29 | 48 to 91 (71) | 8 to 57 (34) |
+| Widespread sets only | 103 | 55 | 40 |
+| 20 random removals matched to the widespread sets, range (median) | 103 | 14 to 81 (59) | 8 to 68 (23) |
+
+- **By the declared reading, no evidence that Papuan-linked local vocabulary carries the Central Timor link.** Support without the local sets (49) is not below all 20 controls. It is close: one control is lower (48). This is not evidence that there was no contact.
+- **The earlier comparison was not like for like.** The 70% usually set beside E48's 46% comes from a run that holds Lakalei and Idaté together (E44). Without that constraint the starting point is 65%.
+- **Seen afterwards, not declared:** without the local sets, support for Lakalei-Idate with Mambae, Kemak and Tokodede but not Welaun rises to 66, above all 20 controls. The local sets may bear more on Welaun's place than on the link itself.
+- **The support value is fragile.** Removing 29 random sets out of 1,353 moves it anywhere from 48% to 91%.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
@@ -992,6 +1014,7 @@ Scripts: `src/48_addendum21_ferreira.py` (E63, E64) and `src/45_addendum17.py` (
 - Hull, Geoffrey. 2001b. A morphological overview of the Timoric Sprachbund. *Studies in Languages and Cultures of East Timor* 4.
 - Hull, Geoffrey. 2003. Lia-Bekais nia fatin iha dalen-lubun Timór. *Studies in Languages and Cultures of East Timor* 5: 55–78.
 - Kaiping, Gereon A. and Marian Klamer. 2022. The dialect chain of the Timor-Alor-Pantar language family: a new analysis using systematic Bayesian phylogenetics. *Language Dynamics and Change* 12(2): 274–326.
+- Klamer, Marian. 2023. Traces of pre-modern contacts between Timor-Alor-Pantar and Austronesian speakers. In Marian Klamer and Francesca R. Moro (eds.), *Traces of contact in the lexicon*, 57–99. Leiden: Brill. doi:10.1163/9789004529458_004.
 - Neureiter, Nico et al. 2022. Detecting contact in language trees: a Bayesian phylogenetic model with horizontal transfer. *Humanities and Social Sciences Communications* 9. doi:10.1057/s41599-022-01211-7. Software: github.com/NicoNeureiter/contacTrees.
 - Mandaru, A. Mans, John W. Haan and Gomer Liufeto. 1998. *Morfologi dan sintaksis bahasa Kemak*. Jakarta: Pusat Pembinaan dan Pengembangan Bahasa.
 - Oliveira, Sandra et al. 2022. Ancient genomes from the last three millennia support multiple human dispersals into Wallacea. *Nature Ecology and Evolution* 6(7): 1024–1034.
