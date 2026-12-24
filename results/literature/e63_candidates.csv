@@ -1,0 +1,24 @@
+Headword,English,Tetun,Etymon,Target,Type,Tier,Decision,NED_Tetun,Tetun_like
+waur,lime (for chewing),ahu,*qapuR,p,TB,supporting,"accepted: *p lost, w- before a as in wai 'fire' < *hapuy, final *R > r as in telor 'egg'; Lakalei ʔaːur, Galoli aur; Kemak and Tokodede rapo is *dapuR 'ash'",0.75,False
+yian,good,diak,*pia,p,TB,supporting,"accepted: *p lost, y- before i as in yila < *pija; Lakalei ʔiyan, Habu hian, Midiki and Naueti hia, Waimaʔa hie; Central Timor has other words. ACD also has *ma-pia, and *ma-p is excluded by rule, but *ma-p gives b in Idaté",0.5,False
+mali,laugh,hamanasa,*malip,p,,,"not scored: final *p is lost on both sides (Tokodede and Welaun mali, Habu and Galoli mali)",0.75,False
+ni'i,bat,niki,*paniki,p,,,"rejected: the whole first syllable is lost, as in Tetun and Galoli; left out to be cautious, although Mambae fniː keeps the consonant",0.25,True
+hasan,cheek,hasan,*pasu,p,,,rejected: vowels do not match and the word is identical to Tetun; it would also fail the Tetun screen,0.0,True
+bian,plate,bikan,*piŋgan,p,,,"rejected: Malay pinggan, a known loan, through Tetun bikan",0.2,True
+abo,grandparent,abo,*empu,p,,,"rejected: Portuguese avo, avó, identical in Tetun",0.0,True
+abas,cotton,kabas,*kapas,p,,,"rejected: kapas is a loan across the region, not a PMP etymon",0.2,True
+bau,beat,baku,"*pukpuk, *pekpek",p,,,rejected: consonants do not match; Tetun baku,0.25,True
+mu,banana,hudi,*punti,p,,,rejected: from *muku,0.75,False
+soai,snake,samea,*nipay,p,,,rejected: marked non-cognate by Grimes and Edwards,0.8,False
+beli,hungry,hamlaha,*lapaR,p,,,rejected: marked non-cognate by Grimes and Edwards,0.86,False
+biti,mat,biti,*tepiR,p,,,rejected: consonants do not match,0.0,True
+esi,tie,kesi,*kapit,p,,,rejected: consonants do not match,0.25,True
+anau,wake up,hader,*baŋun,ŋ,,,"rejected: *b should give h, and final *n is missing",0.8,False
+ulas,wind,anin,*haŋin,ŋ,,,rejected: a different word,1.0,False
+sero,cry,tanis,*taŋis,ŋ,,,rejected: a different word,1.0,False
+sei,hear,rona,*deŋeR,ŋ,,,rejected: marked non-cognate by Grimes and Edwards,1.0,False
+lalehan,sky,lalehan,*laŋit,ŋ,,,"rejected: a different word, shared with Tetun",0.0,True
+lamuruk,cold,malirin,*diŋin,ŋ,,,rejected: consonants do not match,0.71,False
+woar,night,kalan,"*Rabiqi, *beRŋi",R,,,rejected: *R and *b do not match,0.8,False
+ru'ut,grass,du'ut,*Ramut,R,,,"rejected: Tetun du'ut shows initial *d, not *R",0.25,True
+rihun,heavy,todan,*Ribu,R,,,rejected: the gloss does not match; probably 'thousand' (D1 Cribas rihun isa),0.8,False

@@ -1,0 +1,23 @@
+{
+ "rule": "Addendum 21",
+ "new_words": [
+  "waur",
+  "yian"
+ ],
+ "pass_Tetun_screen": 2,
+ "Central_Timor_type": 0,
+ "informative": 0,
+ "supporting": 2,
+ "verdict": "no change",
+ "repeat_attestations": {
+  "wai": "*hapuy",
+  "yila": "*pija",
+  "nean": "*nipən",
+  "at": "*əpat",
+  "usar": "*pusəj",
+  "hitu": "*pitu",
+  "talinan": "*taliŋa",
+  "yinun": "*ijuŋ",
+  "sanulu": "*saŋapuluq"
+ }
+}

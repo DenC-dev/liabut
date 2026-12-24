@@ -13,6 +13,7 @@ e59_ma_p.csv, e59_ma_p.json, and the etymon-level e58_etyma_audit.csv.
 
 Corrected by Addendum 19 (24 December 2026). The *R and *-uR# codings were wrong or too strong and are now
 proto_ct_unclear, and e58_etymon_counts.csv counts each reconstructed word once instead of once per recorded form.
+Addendum 21 (24 December 2026) adds words that neither atlas had linked to Lakalei or Idaté, 'ten' above all.
 """
 import json
 import os
@@ -143,6 +144,56 @@ EXTRA_WORDS = [
     ("p", "*puqun", "LI", "Lakalei", "∅", "Timor-Babar-type", "table 04-15 ai uun; laka1255-tree-1"),
     ("p", "*puqun", "LI", "Idate", "∅", "Timor-Babar-type", "idat1237-tree-1 ɑi uːn"),
     ("p", "*nipən", "LI", "Idate", "∅", "Timor-Babar-type", "idat1237-teeth-1 nean"),
+    # Addendum 21 (E65): words in D1, the tables or the full LexiRumah lists (which go beyond D1's 152 concepts) that
+    # neither atlas had linked to these etyma for one side or the other.
+    ("ŋ", "*saŋapuluq", "LI", "Lakalei", "k", "Central-Timor-type", "D1 saˈkulu"),
+    ("ŋ", "*saŋapuluq", "LI", "Idate", "n", "Timor-Babar-type", "D1 saˈnulu"),
+    ("ŋ", "*saŋapuluq", "Tetun", "tetu1246", "n", "Timor-Babar-type", "D1 saˈnulu"),
+    ("ŋ", "*saŋapuluq", "Habu", "habu1241", "n", "Timor-Babar-type", "D1 sanulu"),
+    ("ŋ", "*naŋuy", "NCT", "kema1243 (nine lists)", "g", "Central-Timor-type", "LexiRumah nagi"),
+    ("ŋ", "*naŋuy", "NCT", "tuku1254", "g", "Central-Timor-type", "LexiRumah nagi"),
+    ("p", "*pusəj", "Tetun", "tetu1246", "h", "Timor-Babar-type", "LexiRumah husɑr"),
+    ("p", "*pusəj", "ET", "waim1252", "h", "Timor-Babar-type", "LexiRumah huso"),
+    ("p", "*pusəj", "LI", "Lakalei", "∅", "Timor-Babar-type", "LexiRumah uˈsar"),
+    ("p", "*pusəj", "LI", "Idate", "∅", "Timor-Babar-type", "LexiRumah uˈsɑr; Ferreira usar"),
+    ("p", "*putput", "NCT", "kema1243", "p", "Central-Timor-type", "LexiRumah puː 'blow'"),
+    ("p", "*putput", "NCT", "tuku1254", "p", "Central-Timor-type", "LexiRumah pɔː"),
+    ("p", "*putput", "NCT", "mamb1306", "p", "Central-Timor-type", "LexiRumah pua; fuː in five lists"),
+    ("p", "*putput", "Tetun", "tetu1246", "h", "Timor-Babar-type", "LexiRumah huː"),
+    ("p", "*putput", "ET", "waim1252", "h", "Timor-Babar-type", "LexiRumah huː"),
+    ("p", "*putput", "LI", "Lakalei", "f", "Central-Timor-type", "LexiRumah fuː"),
+    ("p", "*putput", "LI", "Idate", "p", "Central-Timor-type", "LexiRumah sɑˈpuː"),
+    ("p", "*qapuR", "Tetun", "tetu1246", "h", "Timor-Babar-type", "LexiRumah ʔahu 'lime'"),
+    ("p", "*qapuR", "ET", "waim1252", "∅", "Timor-Babar-type", "LexiRumah au"),
+    ("p", "*qapuR", "Galoli", "galo1243", "∅", "Timor-Babar-type", "LexiRumah aur"),
+    ("p", "*qapuR", "LI", "Lakalei", "∅", "Timor-Babar-type", "LexiRumah ʔaːur"),
+    ("p", "*qapuR", "LI", "Idate", "∅", "Timor-Babar-type", "LexiRumah waˈʔur; Ferreira waur"),
+    ("p", "*pia", "Habu", "habu1241", "h", "Timor-Babar-type", "D1 hian 'good'"),
+    ("p", "*pia", "ET", "waim1252", "h", "Timor-Babar-type", "D1 hie"),
+    ("p", "*pia", "ET", "naue1237", "h", "Timor-Babar-type", "D1 hia"),
+    ("p", "*pia", "LI", "Lakalei", "∅", "Timor-Babar-type", "D1 ʔiyɑn"),
+    ("p", "*pia", "LI", "Idate", "∅", "Timor-Babar-type", "D1 jian; Ferreira yian"),
+    ("b", "*bituqən", "LI", "Lakalei", "h", "Central-Timor-type", "D1 hitu"),
+    ("b", "*bituqən", "LI", "Idate", "h", "Central-Timor-type", "D1 hitu"),
+    ("b", "*babuy", "LI", "Idate", "h", "Central-Timor-type", "table 04-16 hahi"),
+    ("b", "*bulu", "Habu", "habu1241", "w", "Timor-Babar-type", "LexiRumah wulun"),
+    ("b", "*bulu", "ET", "waim1252", "w", "Timor-Babar-type", "LexiRumah wulu"),
+    ("b", "*bulu", "Tetun", "tetu1246", "f", "Timor-Babar-type", "LexiRumah fulun"),
+    ("b", "*basəq", "NCT", "Kemak", "h", "Central-Timor-type", "table 05-18 hasa 'wash'"),
+    ("b", "*basəq", "NCT", "Tokodede", "h", "Central-Timor-type", "kahasa"),
+    ("b", "*basəq", "NCT", "C. Mambae", "h", "Central-Timor-type", "haes"),
+    ("b", "*basəq", "Galoli", "galo1243", "h", "Central-Timor-type", "LexiRumah hase"),
+    ("b", "*basəq", "Tetun", "tetu1246", "f", "Timor-Babar-type", "LexiRumah fɑse"),
+    ("b", "*basəq", "ET", "waim1252", "w", "Timor-Babar-type", "LexiRumah wˀase"),
+    ("b", "*basəq", "LI", "Lakalei", "h", "Central-Timor-type", "LexiRumah hasɛ"),
+    ("b", "*basəq", "LI", "Idate", "h", "Central-Timor-type", "LexiRumah hase"),
+    ("b", "*binəhiq", "NCT", "kema1243", "h", "Central-Timor-type", "LexiRumah hini 'seed'"),
+    ("b", "*binəhiq", "NCT", "mamb1306", "h", "Central-Timor-type", "LexiRumah hiːn; fini in three lists"),
+    ("b", "*binəhiq", "Galoli", "galo1243", "h", "Central-Timor-type", "LexiRumah hini"),
+    ("b", "*binəhiq", "Tetun", "tetu1246", "f", "Timor-Babar-type", "LexiRumah fini"),
+    ("b", "*binəhiq", "ET", "waim1252", "w", "Timor-Babar-type", "LexiRumah wine"),
+    ("b", "*binəhiq", "LI", "Lakalei", "h", "Central-Timor-type", "LexiRumah hini"),
+    ("b", "*binəhiq", "LI", "Idate", "h", "Central-Timor-type", "LexiRumah hini"),
 ]
 
 
@@ -237,10 +288,11 @@ def e58():
         tests={r["target"]: {k: r[k] for k in ("NCT_ct_tb", "Galoli", "TB_other", "LI_non_Tetun_like",
                                                "LI_distinct_etyma", "p_LI_vs_NCT", "p_LI_vs_TB_other")} for r in rows},
         reading=("Of the four Proto-Central-Timor innovations with data, Lakalei-Idate lacks two (*ŋ > g/k, *z > s); "
-                 "two are unclear (*R > ∅, *-uR > o). It has the Timor-Babar *p > h/∅ and *ŋ > n in every informative "
-                 "word, but those are only five and two words. Token p-values count one word many times and should not "
+                 "two are unclear (*R > ∅, *-uR > o). Of eleven informative *p and *ŋ words, Idaté has the "
+                 "Timor-Babar reflex in ten and Lakalei in nine; the exceptions are 'blow' in both (possibly sound-symbolic) and "
+                 "Lakalei saˈkulu 'ten' (possibly a loan). Token p-values count one word many times and should not "
                  "be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not "
-                 "Proto-Central-Timor and occur in Galoli, though in *b's three informative words it sides with Central "
+                 "Proto-Central-Timor and occur in Galoli, though in *b's informative words (eight in Idaté, seven in Lakalei) it sides with Central "
                  "Timor. The evidence leans towards Timor-Babar and is provisional; "
                  "membership of Eastern Timor within Timor-Babar is not decided."))
     json.dump(summ, open(os.path.join(LIT, "e58_summary.json"), "w"), ensure_ascii=False, indent=1)
