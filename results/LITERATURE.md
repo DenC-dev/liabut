@@ -965,6 +965,66 @@ Of the 132 sets, 103 are widespread (also in Flores-Lembata, Rote-Meto, Helong, 
 - **Seen afterwards, not declared:** without the local sets, support for Lakalei-Idate with Mambae, Kemak and Tokodede but not Welaun rises to 66, above all 20 controls. The local sets may bear more on Welaun's place than on the link itself.
 - **The support value is fragile.** Removing 29 random sets out of 1,353 moves it anywhere from 48% to 91%.
 
+## Sixteenth round: weighing the words, and two loan screens (Addenda 23 to 25)
+
+Scripts: `src/50_addendum23_regularity.py`, `src/51_addendum24_direction.py`, `src/52_addendum25_tetun.py`. Exploratory: each rule was committed before its test was run. The C1 decision stays **unresolved**.
+
+### E67: how much do the \*p, \*ŋ and \*b words weigh?
+
+Likelihood ratios; above 1 favors Timor-Babar. The declared classes are 3 to 10 "leans" and 10 or more "supports".
+
+| | \*p | \*ŋ | \*b | Combined | Range over six variants | Combined without \*ŋ (Addendum 25) |
+|---|---|---|---|---|---|---|
+| Lakalei | 3.17 | 0.90 | 0.21 | **0.60** (does not decide) | 0.37 to 3.09 | 0.66 (does not decide) |
+| Idaté | 3.17 | 9.34 | 0.21 | **6.15** (leans Timor-Babar) | 3.26 to 19.84 | 0.66 (does not decide) |
+
+- **The result is stable for neither language.** Some variants of each fall in a different class.
+- **One word separates the two languages:** *sakulu* 'ten', which has *k* in Lakalei.
+- **Counting words as independent overstates the evidence greatly.** For \*p alone it would give 41,100 instead of 3.17.
+- **\*b weighs against Timor-Babar less than its word count suggests,** because Galoli, a Timor-Babar language, also has *h* in all five of its words.
+- **Edwards (2021) has withdrawn \*ŋ.** Page 81: \*ŋ > n "cannot be cited in support of Timor-Babar", since Helong and the languages of South Atauro keep \*ŋ. This was read after E67 was run, and the rule was not changed. Without \*ŋ, Idaté's lean disappears.
+
+### E68: which way did the words shared with Papuan languages go?
+
+| Class | Sets | With Lakalei or Idaté |
+|---|---|---|
+| Austronesian | 104 | 48 |
+| Undetermined | 25 | 6 |
+| Papuan | 3 | 2 |
+
+The check against Schapper's list of Bunaq loans passed. One of the three "Papuan" sets, 'old people', is known to be Austronesian, so the class is smaller still.
+
+| UFBoot %, with Central Timor | Sets removed | Support | 20 random removals, range (median) |
+|---|---|---|---|
+| Nothing removed | 0 | 65 | |
+| Papuan | 3 | 73 | 63 to 89 (70.5) |
+| Papuan and undetermined | 28 | 49 | 48 to 87 (74) |
+
+- **By the declared reading, three sets are too few to test anything,** and the upper bound gives no evidence that Papuan loans carry the Central Timor link. It is close, as in E66, and largely repeats it.
+
+### E69: do Tetun loans hide the link?
+
+The control passed: words closer to Tetun than to any other relative make up 11.7% of Welaun, 2.1% of Kemak and none of Tokodede. The share is 6.5% in Lakalei and 1.5% to 5.5% in the two Idaté lists.
+
+| Words hidden in Lakalei and Idaté | Support | 20 random maskings, range (median) |
+|---|---|---|
+| Closest to Tetun | 71 | 61 to 80 (65.5) |
+| Closest to Mambae | 62 | 57 to 80 (67) |
+| Similar to Tetun | 89 | 52 to 87 (75.5) |
+| Similar to Mambae | 61 | 54 to 80 (66.5) |
+
+- **By the declared reading, no evidence that Tetun loans hide a Central Timor link.**
+- **Seen afterwards, not declared:** hiding every Tetun-like word raises support to 89, above all 20 controls. Part of this is expected by construction, and Tetun-like words include inherited ones.
+- **The informative \*p words are not recent copies of Tetun.** Tetun has *h* there and Lakalei and Idaté have nothing, except in 'blow', which sides with Central Timor. The words that do have *h*, 'seven' and 'thin', are not among the informative words. The \*ŋ words cannot be cleared, since Tetun and native words would both have *n*.
+
+### What the newly added papers bring
+
+- **Edwards (2021), pp. 76–86.** Lakalei-Idate is its own branch within Timor-Babar, and \*p > h/∅ is the only change left defining Timor-Babar as a whole. 'Seven' in Central Timor may be a Tetun loan. The lowered vowels of 'egg' and 'tail', which agree with Central Timor in E58, may come from contact with Mambae (p. 85).
+- **Schapper (2011b).** Bunaq took many words from its Austronesian neighbors, while speakers of those languages rarely learn Bunaq. This fits the direction found in E68.
+- **Schapper and Zobel (2024).** They accept Central Timor and other small groups but say that links between them still need to be established, and that contact among these Austronesian languages has had little attention. They take no position on Lakalei-Idate.
+- **Hull (1998), "The languages of Timor 1772–1997".** This is a history of the field, not the lexical study cited in the paper. It treats Idaté, Isní, Lolein and Lakalei as dialects of one language, Idalaka, and gives no sound criteria. Only the relevant passages were read.
+- **Read in part, nothing to change here:** List and Forkel (2022), a borrowing method for unrelated families; Usher and Schapper (2022), the origin of the Papuan languages of Timor; Evans et al. (2021), on borrowing and trees; McWilliam (2007), on Fataluku culture. Heston (2016), on stress in the Papuan languages, was read in full.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
@@ -980,7 +1040,7 @@ Of the 132 sets, 103 are widespread (also in Flores-Lembata, Rote-Meto, Helong, 
 - **Purwa et al. (1994).** *Struktur bahasa Idate*: an Indonesian-era grammar, and the source of ASJP's Idaté list.
 - **Mandaru, Haan and Liufeto (1998).** *Morfologi dan sintaksis bahasa Kemak*, from the same national language centre. Both are probably in the Indonesian ministry's repository (repositori.kemendikdasmen.go.id), but that site blocks automated access, so they have to be downloaded by hand.
 - **Capell's Galoli notes.** Typed phrase lists and a draft paper, "Galoli: a language of Portuguese Timor" (PARADISEC, series TGAL).
-- **Hull (1998).** Wordlists and lexical percentages for all of Timor's Austronesian languages. Only the Habu and Naueti lists are reachable, through ASJP.
+- **Hull (1998), "The basic lexical affinities".** Wordlists and lexical percentages for all of Timor's Austronesian languages. Only the Habu and Naueti lists are reachable, through ASJP.
 - **Earlier phonological descriptions.**
   - H. Fogaça (2013): Mambae of Same, with a word list.
   - Hull (2003): Southern Mambai.
@@ -1004,12 +1064,15 @@ Of the 132 sets, 103 are widespread (also in Flores-Lembata, Rote-Meto, Helong, 
 - Donohue, Mark and Charles E. Grimes. 2008. Yet more on the position of the languages of eastern Indonesia and East Timor. *Oceanic Linguistics* 47(1): 114–158.
 - de Jesus, Gabriel and Sérgio Nunes. 2024. Data collection pipeline for low-resource languages: a case study on constructing a Tetun text corpus. *LREC-COLING 2024*, 4368–4380.
 - Edwards, Owen. 2019. Reintroducing Welaun. *Oceanic Linguistics* 58(1): 31–58.
+- Edwards, Owen. 2021. *Rote-Meto Comparative Dictionary*. Canberra: ANU Press. doi:10.22459/RMCD.2021.
+- Evans, Cara L., Simon J. Greenhill, Joseph Watts, Johann-Mattis List, Carlos A. Botero, Russell D. Gray and Kathryn R. Kirby. 2021. The uses and abuses of tree thinking in cultural evolution. *Philosophical Transactions of the Royal Society B* 376: 20200056. doi:10.1098/rstb.2020.0056.
 - Edwards, Owen and Charles E. Grimes. 2026. Appendices to *The Austronesian languages of eastern Indonesia and Timor-Leste*. DataverseNO. doi:10.18710/3CT9RO.
 - Fogaça, Helem Andressa de Oliveira. 2013. *Estudo fonético e fonológico do Mambae de Same*. MA thesis, Universidade de Brasília.
 - Fogaça, Jessé Silveira. 2015. *Aspectos gramaticais da língua Makasae de Timor-Leste*. PhD thesis, Universidade de Brasília.
 - Gomes, Sibylle M. et al. 2015. Human settlement history between Sunda and Sahul: a focus on East Timor (Timor-Leste) and the Pleistocenic mtDNA diversity. *BMC Genomics* 16: 70.
 - Grimes, Charles E. and Owen Edwards. 2026. *The Austronesian languages of eastern Indonesia and Timor-Leste*. Berlin: Language Science Press.
 - Hull, Geoffrey. 1998. The basic lexical affinities of Timor's Austronesian languages: a preliminary investigation. *Studies in Languages and Cultures of East Timor* 1.
+- Hull, Geoffrey. 1998. The languages of Timor 1772–1997: a literature review. *Studies in Languages and Cultures of East Timor* 1: 1–38.
 - Hull, Geoffrey. 2001a. O mapa linguístico de Timor Leste: uma orientação dialectológica. *Studies in Languages and Cultures of East Timor* 4: 1–19.
 - Hull, Geoffrey. 2001b. A morphological overview of the Timoric Sprachbund. *Studies in Languages and Cultures of East Timor* 4.
 - Hull, Geoffrey. 2003. Lia-Bekais nia fatin iha dalen-lubun Timór. *Studies in Languages and Cultures of East Timor* 5: 55–78.
@@ -1019,6 +1082,9 @@ Of the 132 sets, 103 are widespread (also in Flores-Lembata, Rote-Meto, Helong, 
 - Mandaru, A. Mans, John W. Haan and Gomer Liufeto. 1998. *Morfologi dan sintaksis bahasa Kemak*. Jakarta: Pusat Pembinaan dan Pengembangan Bahasa.
 - Oliveira, Sandra et al. 2022. Ancient genomes from the last three millennia support multiple human dispersals into Wallacea. *Nature Ecology and Evolution* 6(7): 1024–1034.
 - Purwa, I Made et al. 1994. *Struktur bahasa Idate*. Jakarta: Pusat Pembinaan dan Pengembangan Bahasa.
+- Schapper, Antoinette. 2011b. Crossing the border: historical and linguistic divides among the Bunaq in central Timor. *Wacana* 13(1).
+- Schapper, Antoinette and Erik Zobel. 2024. Languages of Timor and southern Maluku. In *The Oxford Guide to the Malayo-Polynesian Languages of Southeast Asia*, chapter 35. Oxford: Oxford University Press.
+- Usher, Timothy and Antoinette Schapper. 2022. The Greater West Bomberai language family. *Oceanic Linguistics* 61(1): 469–527. doi:10.1353/ol.2022.0004.
 - Schapper, Antoinette. 2020. The origins of isolating word structure in eastern Timor. In David Gil and Antoinette Schapper (eds.), *Austronesian undressed*, 391–446. Amsterdam: Benjamins.
 - Souto, Luis et al. 2006. Y-STR haplotype diversity in distinct linguistic groups from East Timor. *American Journal of Human Biology* 18(5): 691–701.
 - Tumonggor, Meryanne K. et al. 2014. Isolation, contact and social behavior shaped genetic diversity in West Timor. *Journal of Human Genetics* 59(9): 494–503.
