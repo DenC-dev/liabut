@@ -157,7 +157,7 @@ Andrew Kline's [Timor-Leste Languages Bibliography](https://andrewlkline.github.
 5. Record licence and permission status before redistributing transcriptions. A source being accessible online does not mean its contents are openly licensed.
 6. Re-run the existing source and duplicate checks, then document exactly which new observations enter each analysis.
 
-For the more detailed prior audit of Idaté and Lakalei wordlist availability, see [wordlist_sources_audit.md](results/literature/wordlist_sources_audit.md) and [PROVENANCE.md](PROVENANCE.md).
+For the more detailed prior audit of Idaté and Lakalei wordlist availability, see [wordlist_sources_audit.md](../results/literature/wordlist_sources_audit.md) and [PROVENANCE.md](../PROVENANCE.md).
 
 
 ## Download and access status (16 December 2026)
@@ -179,4 +179,4 @@ A download attempt was made from the working environment, but outbound network/D
 
 ## New external benchmark: Edwards (2018)
 
-Edwards's *Top-Down Historical Phonology of Rote-Meto* is now documented in [the dedicated external benchmark audit](results/literature/edwards_2018_external_benchmark.md). Its classification distinguishes Lakalei and Idaté: both are placed in the broader Timor-Wetar-Babar grouping, but Lakalei is further assigned to an Eastern Timor subgroup while Idaté is excluded from that narrower subgroup. Welaun is placed in Central Timor. The paper's footnote 21 attributes the Lakalei and Idaté forms to Virginia Dawson (personal communication, 2014). The identity of those forms with the VD1 archive data remains unverified. The paper is a published prediction source, not a new raw wordlist; do not import its summary table as lexical observations.
+Edwards's *Top-Down Historical Phonology of Rote-Meto* is now documented in [the dedicated external benchmark audit](../results/literature/edwards_2018_external_benchmark.md). Its classification distinguishes Lakalei and Idaté: both are placed in the broader Timor-Wetar-Babar grouping, but Lakalei is further assigned to an Eastern Timor subgroup while Idaté is excluded from that narrower subgroup. Welaun is placed in Central Timor. The paper's footnote 21 attributes the Lakalei and Idaté forms to Virginia Dawson (personal communication, 2014). The identity of those forms with the VD1 archive data remains unverified. The paper is a published prediction source, not a new raw wordlist; do not import its summary table as lexical observations.

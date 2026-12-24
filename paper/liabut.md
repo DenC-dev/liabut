@@ -33,7 +33,7 @@ Each lect (a word list for one language variety) needed at least 100 of the 152 
 
 # Design: what each analysis can establish
 
-The protocol was written on October 10, 2026, before any analysis. Eighteen dated addenda (1 to 17 and 19), kept in the repository's `PROTOCOL.md`, extended it. All but Addenda 1, 17 and 19 were committed before the analyses they govern; Addendum 17 was written after its tests were run and Addendum 19 corrects it; Addendum 1 re-scored the gate after it had failed (Table 3), and one exploratory analysis (E4) was never declared. Each addendum was written after the results of the previous ones had been seen. The analyses therefore fall into four classes that can establish different things (Table 2).
+The protocol was written on October 10, 2026, before any analysis. Twenty dated addenda (1 to 17 and 19 to 21), kept in the repository's `PROTOCOL.md`, extended it. All but Addenda 1, 17 and 19 were committed before the analyses they govern; Addendum 17 was written after its tests were run and Addendum 19 corrects it; Addendum 1 re-scored the gate after it had failed (Table 3), and one exploratory analysis (E4) was never declared. Each addendum was written after the results of the previous ones had been seen. The analyses therefore fall into four classes that can establish different things (Table 2).
 
 | Class | Analyses | What it can establish |
 |-----------------|---------------------|-------------------------|
@@ -248,7 +248,7 @@ Taken together, the comparative-method audit leans towards Timor-Babar rather th
 | Exclusive shared innovations | Two after internal review, not specialist-reviewed | Up to nine, awaiting specialist review | Exploratory |
 | \*p lenition | Six origins if irreversible | Two origins if irreversible; tie if reversible | Exploratory |
 | Fuller phonology, any reversibility | Never the cheapest tree | Cheapest when restorations are cheap | Exploratory |
-| Post-hoc comparative-phonology audit (E58) | Shares \*b > h and \*k > ∅ with part of Central Timor; two Proto-Central-Timor innovations unclear | Lacks two of four Proto-Central-Timor innovations; \*p in five words and \*ŋ in two | Post hoc |
+| Post-hoc comparative-phonology audit (E58) | Shares \*b > h and \*k > ∅ with part of Central Timor; two Proto-Central-Timor innovations unclear | Lacks two of four Proto-Central-Timor innovations; sides with Timor-Babar in six of seven \*p words, and in three (Lakalei) or four (Idaté) of four \*ŋ words | Post hoc |
 
 : The two classifications against the main lines of evidence for C1.
 

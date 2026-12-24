@@ -3,7 +3,7 @@
     python3 paper/make_figures.py            # uses paper/data/*.geojson (already clipped)
     NE_DIR=/path/to/natural-earth/geojson python3 paper/make_figures.py clip   # re-clip from Natural Earth 10m
 
-Writes paper/figures/map.pdf, tree.pdf, sounds.pdf and triplets.pdf, plus PNG and SVG copies for the website.
+Writes paper/figures/map.pdf, tree.pdf, sounds.pdf and triplets.pdf, plus PNG copies for the README.
 """
 import csv
 import importlib.util
@@ -39,7 +39,6 @@ plt.rcParams.update({
     "font.family": "Gentium Book Plus", "font.size": 8.5, "text.color": INK, "axes.edgecolor": RULE,
     "axes.labelcolor": INK2, "xtick.color": INK3, "ytick.color": INK3, "figure.facecolor": "white",
     "savefig.facecolor": "white", "pdf.fonttype": 42,
-    "svg.hashsalt": "liabut",  # stable SVG ids, so a rebuild with unchanged data changes no file (dates: SOURCE_DATE_EPOCH)
 })
 
 # ---------------------------------------------------------------- the 24 lects
@@ -295,8 +294,6 @@ def tree_figure():
     ax.axis("off")
     fig.savefig(os.path.join(FIG, "tree.pdf"), bbox_inches="tight", pad_inches=0.02)
     fig.savefig(os.path.join(FIG, "tree.png"), dpi=200, bbox_inches="tight", pad_inches=0.02)
-    with plt.rc_context({"svg.fonttype": "none"}):
-        fig.savefig(os.path.join(FIG, "tree.svg"), bbox_inches="tight", pad_inches=0.02, transparent=True)
     plt.close(fig)
 
 
@@ -357,8 +354,6 @@ def sounds_figure():
     ax.axis("off")
     fig.savefig(os.path.join(FIG, "sounds.pdf"), bbox_inches="tight", pad_inches=0.02)
     fig.savefig(os.path.join(FIG, "sounds.png"), dpi=200, bbox_inches="tight", pad_inches=0.02)
-    with plt.rc_context({"svg.fonttype": "none"}):
-        fig.savefig(os.path.join(FIG, "sounds.svg"), bbox_inches="tight", pad_inches=0.02, transparent=True)
     plt.close(fig)
 
 
