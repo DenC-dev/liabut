@@ -17,26 +17,26 @@
  "word_level_tests": {
   "p": {
    "Lakalei": {
-    "TB_type": 5,
-    "informative_words": 5,
-    "sign_test_p": 0.0625
+    "TB_type": 6,
+    "informative_words": 7,
+    "sign_test_p": 0.125
    },
    "Idaté": {
-    "TB_type": 5,
-    "informative_words": 5,
-    "sign_test_p": 0.0625
+    "TB_type": 6,
+    "informative_words": 7,
+    "sign_test_p": 0.125
    }
   },
   "ŋ": {
    "Lakalei": {
-    "TB_type": 2,
-    "informative_words": 2,
-    "sign_test_p": 0.5
+    "TB_type": 3,
+    "informative_words": 4,
+    "sign_test_p": 0.625
    },
    "Idaté": {
-    "TB_type": 2,
-    "informative_words": 2,
-    "sign_test_p": 0.5
+    "TB_type": 4,
+    "informative_words": 4,
+    "sign_test_p": 0.125
    }
   },
   "j": {
@@ -54,13 +54,13 @@
   "b": {
    "Lakalei": {
     "TB_type": 0,
-    "informative_words": 3,
-    "sign_test_p": 0.25
+    "informative_words": 8,
+    "sign_test_p": 0.0078125
    },
    "Idaté": {
     "TB_type": 0,
-    "informative_words": 3,
-    "sign_test_p": 0.25
+    "informative_words": 9,
+    "sign_test_p": 0.00390625
    }
   },
   "k": {
@@ -126,5 +126,5 @@
    "p_LI_vs_TB_other": 0.12902609796269077
   }
  },
- "reading": "Of the four Proto-Central-Timor innovations with data, Lakalei-Idate lacks two (*ŋ > g/k, *z > s); two are unclear (*R > ∅, *-uR > o). It has the Timor-Babar *p > h/∅ and *ŋ > n in every informative word, but those are only five and two words. Token p-values count one word many times and should not be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not Proto-Central-Timor and occur in Galoli, though in *b's three informative words it sides with Central Timor. The evidence leans towards Timor-Babar and is provisional; membership of Eastern Timor within Timor-Babar is not decided."
+ "reading": "Of the four Proto-Central-Timor innovations with data, Lakalei-Idate lacks two (*ŋ > g/k, *z > s); two are unclear (*R > ∅, *-uR > o). Of eleven informative *p and *ŋ words, Idaté has the Timor-Babar reflex in ten and Lakalei in nine; the exceptions are 'blow' in both (possibly sound-symbolic) and Lakalei saˈkulu 'ten' (possibly a loan). Token p-values count one word many times and should not be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not Proto-Central-Timor and occur in Galoli, though in *b's informative words (nine in Idaté, eight in Lakalei) it sides with Central Timor. The evidence leans towards Timor-Babar and is provisional; membership of Eastern Timor within Timor-Babar is not decided."
 }

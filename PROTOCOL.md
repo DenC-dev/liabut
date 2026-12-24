@@ -788,3 +788,23 @@ Written with every earlier result known, including E44 (Lakalei alone 84% with C
 - **E61, pairing.** The share of bootstraps in which Lakalei and Idaté are more similar to each other than either is to any west or east lect.
   - *Rule.* The pair is supported if the share is at least 95% with both Idaté lists under both codings.
 - **E62, sounds (descriptive).** Reflexes in the two languages word by word, adding Laclubar Idaté from Ferreira (2005), as digitized in the Out of Papua database, as a separate lect. The Ferreira forms were read before this addendum was written, so E62 tests nothing.
+
+### Addendum 21 (2026-12-24): new Idaté words from Ferreira (2005) (E63 to E65)
+
+Written and committed before the dictionary was searched for new etyma. It is **not a blind test**. Every earlier result was known. Earlier sessions had read the dictionary and cited some twenty of its words in the source audit and E62 (among them 'navel', 'fire' and 'ten'), and the first ten alphabetical entries were seen while checking that the page loads. It cannot change the C1 decision, which stays **unresolved**.
+
+- **Source.** Ferreira (2005), Laclubar Idaté, all 327 entries as digitized in the Out of Papua database (source 756). Laclubar stays a separate lect.
+- **Finding the words.** Every entry is compared by gloss with every PMP, PCEMP or PCMP etymon in the *Austronesian Comparative Dictionary* (Blust et al. 2023) or the two reflex atlases that contains \*p, \*ŋ, or initial \*R. A match needs the same or a directly related meaning, and the remaining consonants must correspond as they do in words already accepted for Idaté. All candidates considered are listed with the reason for each decision, including the rejected ones.
+- **What counts as new.** The word is absent from Table 3 of the manuscript and from `e58_etymon_counts.csv`. Words already counted are listed as repeat attestations only.
+- **Two tiers.**
+  - *Informative*: Mambae, Kemak and Tokodede mostly show the Central Timor type and the other Timor-Babar languages mostly the other type, as in Addendum 19.
+  - *Supporting*: the etymon is secure but one of the two sides has no form in the atlases.
+- **Coding.** \*p: *p*, *f* or *b* is Central Timor type; *h*, *w*, *ʔ* or loss is Timor-Babar type. \*ŋ: *g* or *k* against *n*. These are the E58 classes. Etyma with \*ma-p are left out, since *b* there is common to both sides (E59).
+- **Tetun screen.** Each word is compared with the Tetun equivalent that Ferreira prints beside it. Normalized edit distance of 0.34 or less marks it as a possible loan. Results are given with and without these words.
+- **E63, \*p and \*ŋ.** *Rule*, on new words of either tier that pass the Tetun screen:
+  - *strengthened* if there are at least three and no more than one is of Central Timor type;
+  - *weakened* if two or more are of Central Timor type. Calling them loans afterwards does not remove them;
+  - *no change* otherwise.
+- **E64, initial \*R.** Edwards (2018) predicts *r* in Idaté and loss in Lakalei. All words with initial \*R in either language are listed from D1 and Ferreira. Known before writing: D1 has 'root' as Idaté *raput*, *rabut* and Lakalei *rabut*. Descriptive only.
+- **E65, recount of E58.** \*sa-ŋa-puluq 'ten' meets the Addendum 19 definition of an informative word, but the atlases hold no Lakalei-Idate form for it, so it was left out of `e58_etymon_counts.csv` although D1 has Idaté *sanulu* and Lakalei *sakulu*. The recount applies the Addendum 19 definition to every \*p and \*ŋ word with a D1 form in either language. This corrects an omission and was found before the dictionary was searched.
+- **Added after the search (E65).** While the dictionary was being scored, the full LexiRumah lists were found to hold Lakalei and Idaté words outside D1's 152 concepts. The recount therefore uses those lists too, and covers \*b as well as \*p and \*ŋ so that it is not one-sided. This widening was not declared in advance and does not affect the E63 verdict.

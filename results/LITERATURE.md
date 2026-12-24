@@ -868,7 +868,7 @@ Grimes and Edwards's Central Timor tables carry no Lakalei or Idaté forms, so t
 - **Changes shared with only part of Central Timor: \*b > h and \*k > ∅.** Neither goes back to Proto-Central-Timor. Welaun *f* and Maubara Tokodede *v* show \*b had not reached *h*, and Tokodede keeps *k*. Galoli, Timor-Babar on every classification, has both.
 - **Five more, shared but also in Timor-Babar:** \*ma-p > b, final \*ə > a, non-final \*ə > e, \*-ay/\*-aw > e/o, \*d > r.
 
-Word-level counts (`e58_etymon_counts.csv`, one vote per reconstructed word; the same for Lakalei and Idaté). These replace the token tests as the evidence to cite:
+Word-level counts as of Addendum 19 (one vote per reconstructed word; the same for Lakalei and Idaté). **Superseded by the recount in the fourteenth round below**; `e58_etymon_counts.csv` now holds the new counts. These replace the token tests as the evidence to cite:
 
 | Character | Informative words | Side with Timor-Babar | Sign test p |
 |---|---|---|---|
@@ -922,7 +922,26 @@ Script: `src/47_addendum20_separate.py`. Rules for E60 and E61 were committed be
 
 - **E60: a difference in affiliation is not established.** D is above 0 in one of four runs. Under LexStat the difference sits in the less stable concepts (0.113, 0.049 to 0.186; and 0.092, 0.001 to 0.182) and is not found in the stable ones, which would point to contact.
 - **E61: the pair is not supported under the declared rule**, which needed 95% in all four runs and got it in three. Each is still the other's closest list in every run on all concepts.
-- **E62, descriptive** (`e62_idate_lakalei_sounds.csv`). Where the two differ on \*R, Lakalei has lost it and Idaté kept it ('bone', 'fry'), the same direction as Edwards (2018) reports for initial \*R. Laclubar Idaté (Ferreira 2005, digitized in the Out of Papua database, CC BY-NC 4.0) adds *usar* 'navel' < \*pusəj, with \*p lost.
+- **E62, descriptive** (`e62_idate_lakalei_sounds.csv`). Where the two differ on \*R, Lakalei has lost it and Idaté kept it ('bone', 'fry'), the same direction as Edwards (2018) reports for initial \*R. Laclubar Idaté (Ferreira 2005, digitized in the Out of Papua database, CC BY-NC 4.0) adds *usar* 'navel' < \*pusəj, with \*p lost. (Corrected by Addendum 21: LexiRumah has *usar* for both languages.)
+
+## Fourteenth round: Ferreira's dictionary and a recount (Addendum 21)
+
+Scripts: `src/48_addendum21_ferreira.py` (E63, E64) and `src/45_addendum17.py` (E65). The rules were committed before the dictionary was searched, but the search was not blind.
+
+- **E63: no change.** The 327 entries of Ferreira (2005) gave two new \*p words, *waur* 'lime' < \*qapuR and *yian* 'good' < \*pia, both with \*p lost. The rule needed three. No new \*ŋ word was found. Neither has a Central Timor cognate to compare, so they are supporting, not informative. 'Good' also has the form *ma-pia* in the ACD, and leaving it out would give one word and the same verdict. Every decision is in `e63_candidates.csv`, and the raw gloss matches are in `e63_gloss_matches.csv`.
+- **Beyond the rule, not declared:** LexiRumah has both words for Lakalei too, *ʔaːur* and *ʔiyan*. Habu *hian*, Midiki and Naueti *hia* and Waimaʔa *hie* belong with 'good'; Central Timor has other words.
+- **E64: initial \*R does not separate the two languages in the words available.** Edwards (2018) reports loss in Lakalei and *r* in Idaté. In 'root' both keep *r* (Lakalei *rabut*, Idaté *raput*, *rabut*), where Tetun *abut* and Habu *amun* have lost it. In 'hundred' both have *atus*, like the whole region, so it is probably a loan. 'Thousand' is known only for Idaté. The *b* of 'root' is unexplained if it continues \*Ramut. The earlier statement that no initial-\*R word was available was wrong: 'root' was in D1 but the atlases had not linked it to a \*R etymon.
+- **E65: recount.** The rule is every word whose etymon is in the ACD or the Grimes and Edwards tables. Words were added that the atlases had not linked, from D1, the tables and the full LexiRumah lists, for \*p, \*ŋ and \*b alike. Informative words on the Timor-Babar side:
+
+| Character | Lakalei | Idaté | Added |
+|---|---|---|---|
+| \*p | 6 of 7 | 6 of 7 | 'navel' (Timor-Babar), 'blow' (Central Timor) |
+| \*ŋ | 3 of 4 | 4 of 4 | 'swim' (Timor-Babar), 'ten' (Lakalei *sakulu* Central Timor, Idaté *sanulu* Timor-Babar) |
+| \*b | 0 of 8 | 0 of 9 | 'star', 'body hair', 'seed', 'wash', 'wife', Idaté 'pig' (all Central Timor) |
+
+- **Two exceptions to the \*p and \*ŋ pattern.** 'Blow' may be sound-symbolic: Welaun, which has \*p > h elsewhere, also has *fuː*. Lakalei *sakulu* may be a Mambae loan, since 'twenty' is *rua nulu*. Both are still counted.
+- **Left out to be cautious:** *niʔi* 'bat' < \*paniki, where the whole first syllable is gone.
+- **A separate recount** by hand from the raw sources is in pull request 5 (`qa/independent_word_recount.csv`). It agrees on 'navel', 'swim', 'ten', 'star', 'body hair' and 'pig', and sets aside 'blow', 'seed', 'wash' and 'wife' because their etymologies need a specialist's check. Without those four the two counts are identical: \*p 6 of 6 for both languages, \*ŋ 3 of 4 and 4 of 4, \*b 0 of 5 and 0 of 6.
 
 ## Not yet used, and worth getting
 

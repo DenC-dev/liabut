@@ -1,8 +1,13 @@
 target,etymon,NCT,TB_other,informative,Lakalei,Idaté,Lakalei_reflexes,Idaté_reflexes
+b,*babuy,CT,TB,True,,CT,,h
+b,*basəq,CT,TB,True,CT,CT,h,h
 b,*batu,CT,TB,True,CT,CT,h,h
+b,*binahi,CT,TB,True,CT,CT,h,h
+b,*binəhiq,CT,TB,True,CT,CT,h,h
+b,*bituqən,CT,TB,True,CT,CT,h,h
 b,*buaq,CT,TB,True,CT,CT,h,h
 b,*bulan,CT,TB,True,CT,CT,h,h
-b,*bulu,CT,,False,CT,CT,h,h
+b,*bulu,CT,TB,True,CT,CT,h,h
 b,*buŋa,,,False,,CT,,h
 b,*mababaq,,,False,,,b; d,b; d; d; p
 b,*qabaRa,,,False,,,,b
@@ -26,14 +31,19 @@ p,*hapuy,CT,TB,True,TB,TB,w,w
 p,*manipis,TB,TB,False,TB,TB,h,h
 p,*nipən,CT,TB,True,TB,TB,∅,∅
 p,*palu,CT,CT,False,CT,CT,b,p
+p,*pia,,TB,False,TB,TB,∅,∅
 p,*pija,CT,TB,True,TB,TB,∅,∅
 p,*pitu,,TB,False,TB,TB,h,h
 p,*puqun,CT,TB,True,TB,TB,∅,∅
+p,*pusəj,CT,TB,True,TB,TB,∅,∅
+p,*putput,CT,TB,True,CT,CT,f,p
+p,*qapuR,,TB,False,TB,TB,∅,∅
 p,*əpat,CT,TB,True,TB,TB,ʔ; ∅,ʔ; ∅
 ŋ,*buŋa,,,False,,TB,,n
 ŋ,*ijuŋ,TB,TB,False,TB,TB,n,n; r
 ŋ,*maRaŋaw,TB,TB,False,,TB,,n
-ŋ,*naŋuy,TB,TB,False,TB,TB,n,m; n
+ŋ,*naŋuy,CT,TB,True,TB,TB,n,m; n
+ŋ,*saŋapuluq,CT,TB,True,CT,TB,k,n
 ŋ,*saŋəlaR,,TB,False,TB,TB,n,n
 ŋ,*taliŋa,CT,TB,True,TB,TB,n,n
 ŋ,*ŋajan,CT,TB,True,TB,TB,n,n
