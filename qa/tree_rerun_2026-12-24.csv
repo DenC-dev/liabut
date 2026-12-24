@@ -1,0 +1,34 @@
+Section,Estimate,Published,Rerun,Tolerance,Agrees
+Pre-registered,C1 decision (step 8),"""unresolved""","""unresolved""",identical,yes
+Pre-registered,C2 decision (step 8),"""unresolved""","""unresolved""",identical,yes
+Trees,"Posterior, Lakalei-Idate + Central Timor (unrooted)",0.905,0.899,within 0.05,yes
+Trees,"Posterior, Timor-Babar (unrooted)",0.0,0.0,within 0.05,yes
+Trees,"Posterior, Lakalei-Idate + Eastern Timor (unrooted)",0.0,0.0,within 0.05,yes
+Root,"Root on Flores, seven outgroups, MrBayes",0.927,0.926,within 0.05,yes
+Root,"Root on Rote-Meto + Helong, seven outgroups, MrBayes",0.073,0.073,within 0.05,yes
+Root,"Root on Central Timor stem, seven outgroups, MrBayes",0.0,0.0,within 0.05,yes
+Root,"Lakalei-Idate + Central Timor rooted clade, MrBayes",0.999,0.999,within 0.05,yes
+Root,"Same, UFBoot, all seven outgroups",0.98,0.982,within 5 points,yes
+Root,"Same, UFBoot, far outgroups",0.979,0.98,within 5 points,yes
+Root,"Same, UFBoot, near outgroups",0.978,0.96,within 5 points,yes
+Root,"Timor-Babar rooted clade, MrBayes",0.0,0.0,within 0.05,yes
+Root,Root on Central Timor stem in every E57 variant below 0.05,true,true,identical,yes
+Kept together,"UFBoot with Central Timor, primary lists",70.0,72.0,within 5 points,yes
+Kept together,"UFBoot with Central Timor, independent lists",98.0,98.0,within 5 points,yes
+Kept together,"UFBoot with Habu, Idaté alone, primary lists",38.0,40.0,within 5 points,yes
+Topology tests,"AU p, Timor-Babar rooted, primary",0.0107,0.00846,same side of 0.05,yes
+Topology tests,"AU p, Lakalei-Idate + Eastern Timor, primary",0.173,0.161,same side of 0.05,yes
+Topology tests,"AU p, Lakalei-Idate + Eastern Timor, independent",0.0701,0.0717,same side of 0.05,yes
+Topology tests,Smallest Holm-adjusted p over all eleven tests,0.1177,0.0931,identical,no
+Topology tests,"SOWH p, eastern placement, primary",0.0099,0.0099,same side of 0.05,yes
+Bayes factors,"ln BF, Lakalei-Idate + Central Timor against Lakalei-Idate + Eastern Timor",11.78,11.64,within 2,yes
+Bayes factors,"ln BF, Central Timor with Welaun against Welaun + Tetun",7.56,7.14,within 2,yes
+Shared innovations,"Cleaned, polarised, stable: LI + NCT against Habu",10,10,identical,yes
+Shared innovations,"Cleaned, polarised, stable: LI + Habu",12,12,identical,yes
+Sound changes,"*p kept, Lakalei-Idate (kept, words)","[0, 6]","[0, 6]",identical,yes
+Sound changes,"*p kept, Nuclear Central Timor (kept, words)","[54, 55]","[54, 55]",identical,yes
+Sound changes,"*p lenition, origins on the lexical tree if irreversible",6.0,6.0,identical,yes
+Sound changes,"*p lenition, origins on Grimes and Edwards's split if irreversible",2.0,2.0,identical,yes
+Sound changes,"*p lenition, cheapest tree when a restoration costs as much as a change","[""H"", ""G"", ""GE""]","[""H"", ""G"", ""GE""]",identical,yes
+Sound changes,"*p lenition, cheapest tree when a restoration costs twice a change","[""GE""]","[""GE""]",identical,yes
+Calibration,Undisputed sound-change groups recovered at posterior 0.95 (of 10),6,5,identical,no
