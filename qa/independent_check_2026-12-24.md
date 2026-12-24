@@ -11,7 +11,7 @@ Run by Claude at commit `535286a` with code written for this check. It is a chec
 | E60 and E61, new code (`independent_separate_test.py`) | reproduced; both verdicts stand |
 | E58 word counts, recounted by hand from the raw sources (`independent_word_recount.py`) | direction confirmed, but words are missing from all three counts |
 
-The tree and Bayesian analyses were not rerun.
+The tree and Bayesian analyses were rerun afterwards: see [`tree_rerun_2026-12-24.md`](tree_rerun_2026-12-24.md).
 
 ## Word counts
 
