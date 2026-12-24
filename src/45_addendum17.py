@@ -10,6 +10,9 @@ The coding is in CODING below, so a reviewer can change it. (b) Token tests on b
 consonants, with Lakalei-Idate tokens near-identical to a Tetun form for the same etymon (normalised edit distance
 <= 0.34) removed. Writes results/literature/e58_ct_innovations.csv, e58_token_tests.csv, e58_summary.json,
 e59_ma_p.csv, e59_ma_p.json, and the etymon-level e58_etyma_audit.csv.
+
+Corrected by Addendum 19 (24 December 2026). The *R and *-uR# codings were wrong or too strong and are now
+proto_ct_unclear, and e58_etymon_counts.csv counts each reconstructed word once instead of once per recorded form.
 """
 import json
 import os
@@ -19,7 +22,7 @@ import unicodedata
 
 import numpy as np
 import pandas as pd
-from scipy.stats import fisher_exact
+from scipy.stats import binomtest, fisher_exact
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # not common.py, which needs lingpy
 RES = os.path.join(REPO, "results")
@@ -33,7 +36,7 @@ TB_OTHER = ["Tetun", "Habu", "ET", "Galoli"]
 NED_LOOKALIKE = 0.34
 
 # (GE table, change, scope within Central Timor, Lakalei-Idate forms, status, Timor-Babar comparanda, class)
-# class: proto_ct_not_shared | ct_retention_li_tb | partial | shared_not_proto_ct | shared_not_exclusive |
+# class: proto_ct_not_shared | proto_ct_unclear | ct_retention_li_tb | partial | shared_not_proto_ct | shared_not_exclusive |
 #        sub_ct_not_shared | no_data
 CODING = [
     ("05-04", "*ŋ > **g/k", "Proto-CT (Mambae, Kemak, Tokodede, Welaun)",
@@ -41,12 +44,15 @@ CODING = [
      "Not shared; one isolated k, probably a Mambae loan", "n throughout (Tetun, Habun, Waimaʔa, Naueti, Galoli)",
      "proto_ct_not_shared"),
     ("05-05", "*R > ∅ (the *baqəRu, *duRi class)", "Proto-CT",
-     "morin 'new', lurik 'bone', meran 'red', wɛːr 'water', oor 'bamboo' keep r; rius, raan lose it",
-     "Not shared; Lakalei-Idate keeps r where all of Central Timor loses it", "mostly ∅", "proto_ct_not_shared"),
-    ("05-11", "*-uR# > o", "Proto-CT", "telor 'egg' (R kept), yiʔan/hiʔon 'tail'", "Not shared",
-     "Tetun tolun, Habun telin", "proto_ct_not_shared"),
-    ("05-14", "*z > s", "Proto-CT, Welaun included", "lala 'path', arook/roon 'far', wari 'rain' (l/r)",
-     "Not shared", "d/y (Tetun dalan, dook; Habun yala)", "proto_ct_not_shared"),
+     "r kept in meren/meran 'red', wɛːr 'water', Idaté lurik 'bone', oor 'bamboo'; lost in Lakalei rui-n 'bone', "
+     "rius/a-rius 'bathe'; morin 'new' is marked non-cognate in table 04-10",
+     "Unclear; Mambae keeps r in the same words (mera 'red', eer 'water', oor 'bamboo')",
+     "∅ too (E. Tetun, Habun rui-n 'bone'), so the loss does not separate the two sides", "proto_ct_unclear"),
+    ("05-11", "*-uR# > o", "Proto-CT", "telor 'egg' (o, but R kept); Lakalei hiʔon, Idaté yiʔan 'tail'",
+     "Unclear; the vowel is o in 'egg' and in Lakalei 'tail' (cf. Kemak hiʔo-r), but 'egg' keeps r",
+     "Tetun tolun, Habun telin; but Midiki htelo", "proto_ct_unclear"),
+    ("05-14", "*z > s", "Proto-CT, Welaun included", "lal/lala 'path', huʔan/wari 'rain' (no s); arook/roon 'far' (r, cf. C. Mambae roo)",
+     "Not shared in 'path' or 'rain'; 'far' has r on both sides", "d/y (Tetun dalan, dook; Habun yala)", "proto_ct_not_shared"),
     ("05-13", "*j > l", "Nuclear Central Timor (Welaun l/r)",
      "yila/ila 'how much', lelo 'sun', melu-k 'bile' (l); naran, maran, huran (r); inun (n)",
      "Partial (3 l, 3 r)", "r in Tetun, Habun, Eastern Timor; Galoli l/r, like Lakalei-Idate", "partial"),
@@ -126,6 +132,45 @@ def tokens():
     return t
 
 
+# Words the reflex atlases miss: (target, etymon, group, lect, reflexes, class, source). *puqun is tabulated for *q in
+# table 04-15, not for *p; the Idaté forms are in D1 but fell outside the automatic atlas's alignment threshold.
+EXTRA_WORDS = [
+    ("p", "*puqun", "NCT", "Kemak", "p", "Central-Timor-type", "table 05-01 ai puun"),
+    ("p", "*puqun", "NCT", "Tokodede", "p", "Central-Timor-type", "table 05-01 puu"),
+    ("p", "*puqun", "NCT", "C. Mambae", "f", "Central-Timor-type", "table 05-01 fuu"),
+    ("p", "*puqun", "Tetun", "E. Tetun", "h", "Timor-Babar-type", "table 04-15 huun"),
+    ("p", "*puqun", "ET", "Waimaʔa", "h", "Timor-Babar-type", "table 04-15 hoʔo"),
+    ("p", "*puqun", "LI", "Lakalei", "∅", "Timor-Babar-type", "table 04-15 ai uun; laka1255-tree-1"),
+    ("p", "*puqun", "LI", "Idate", "∅", "Timor-Babar-type", "idat1237-tree-1 ɑi uːn"),
+    ("p", "*nipən", "LI", "Idate", "∅", "Timor-Babar-type", "idat1237-teeth-1 nean"),
+]
+
+
+def etymon_counts(audit):
+    """One vote per reconstructed word. A word is informative if the majority of Nuclear Central Timor lects has the
+    Central Timor-type reflex and the majority of the other Timor-Babar lects the Timor-Babar-type one."""
+    extra = pd.DataFrame(EXTRA_WORDS, columns=["target", "etymon", "group", "lect", "reflexes", "reflex_class", "source"])
+    a = pd.concat([audit, extra], ignore_index=True)
+    a = a.assign(k=a.etymon.map(etym_key),
+                     vote=a.reflex_class.map({"Central-Timor-type": 1, "Timor-Babar-type": -1}).fillna(0),
+                     variety=a.lect.map(lambda x: "Lakalei" if x in ("Lakalei", "laka1255") else "Idaté"))
+
+    def side(d):
+        v = np.sign(d.vote.sum())
+        return {1: "CT", -1: "TB"}.get(int(v), "")
+    rows = []
+    for (tgt, k), d in a.groupby(["target", "k"], sort=True):
+        li = d[d.group == "LI"]
+        if li.empty:
+            continue
+        nct, tbo = side(d[d.group == "NCT"]), side(d[d.group.isin(TB_OTHER)])
+        rows.append(dict(target=tgt, etymon="*" + k, NCT=nct, TB_other=tbo, informative=nct == "CT" and tbo == "TB",
+                         **{v: side(li[li.variety == v]) for v in ("Lakalei", "Idaté")},
+                         **{v + "_reflexes": "; ".join(sorted(set(li[li.variety == v].reflexes)))
+                            for v in ("Lakalei", "Idaté")}))
+    return pd.DataFrame(rows)
+
+
 def e58():
     coding = pd.DataFrame(CODING, columns=["GE_table", "change", "scope_in_CT", "Lakalei_Idate_forms", "LI_status",
                                            "Timor_Babar_comparanda", "class"])
@@ -169,19 +214,35 @@ def e58():
         ["target", "atlas", "group", "lect", "etymon"], kind="stable"
     )
     audit.to_csv(os.path.join(LIT, "e58_etyma_audit.csv"), index=False)
+    words = etymon_counts(audit)
+    words.to_csv(os.path.join(LIT, "e58_etymon_counts.csv"), index=False)
+    word_tests = {}
+    for tgt in DIAG:
+        inf = words[(words.target == tgt) & words.informative]
+        word_tests[tgt] = {}
+        for v in ("Lakalei", "Idaté"):
+            tb, n = int((inf[v] == "TB").sum()), int(inf[v].isin(["CT", "TB"]).sum())
+            word_tests[tgt][v] = dict(TB_type=tb, informative_words=n,
+                                      sign_test_p=float(binomtest(tb, n).pvalue) if n else None)
     summ = dict(
-        note="Post hoc (Addendum 17). Not part of the pre-registered decision, which stays 'unresolved'.",
+        note="Post hoc (Addendum 17, corrected by Addendum 19). Not part of the pre-registered decision, which stays 'unresolved'.",
         ct_changes_with_data=int((coding["class"] != "no_data").sum()),
         by_class=coding["class"].value_counts().to_dict(),
-        proto_ct_innovations_tested=int((coding["class"] == "proto_ct_not_shared").sum()), proto_ct_innovations_shared_by_LI=0,
+        proto_ct_innovations_tested=int(coding["class"].str.startswith("proto_ct_").sum()),
+        proto_ct_innovations_not_shared_by_LI=int((coding["class"] == "proto_ct_not_shared").sum()),
+        proto_ct_innovations_unclear=int((coding["class"] == "proto_ct_unclear").sum()),
+        word_level_tests=word_tests,
         tetun_lookalike_threshold=NED_LOOKALIKE,
         li_tokens=int((t.G == "LI").sum()), li_tetun_like=int(t[t.G == "LI"].tetun_like.sum()),
         tests={r["target"]: {k: r[k] for k in ("NCT_ct_tb", "Galoli", "TB_other", "LI_non_Tetun_like",
                                                "LI_distinct_etyma", "p_LI_vs_NCT", "p_LI_vs_TB_other")} for r in rows},
-        reading=("Lakalei-Idate shares none of the four Proto-Central-Timor innovations with data (*ŋ > g/k, *R > ∅ in "
-                 "the *baqəRu class, *-uR > o, *z > s) and has the Timor-Babar *p > h/∅ and *ŋ > n. Its Central "
-                 "Timor-like *b > h and *k > ∅ are not Proto-Central-Timor and occur in Galoli. Under the comparative "
-                 "method this places it in Timor-Babar; membership of Eastern Timor within Timor-Babar is not decided."))
+        reading=("Of the four Proto-Central-Timor innovations with data, Lakalei-Idate lacks two (*ŋ > g/k, *z > s); "
+                 "two are unclear (*R > ∅, *-uR > o). It has the Timor-Babar *p > h/∅ and *ŋ > n in every informative "
+                 "word, but those are only five and two words. Token p-values count one word many times and should not "
+                 "be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not "
+                 "Proto-Central-Timor and occur in Galoli, though in *b's three informative words it sides with Central "
+                 "Timor. The evidence leans towards Timor-Babar and is provisional; "
+                 "membership of Eastern Timor within Timor-Babar is not decided."))
     json.dump(summ, open(os.path.join(LIT, "e58_summary.json"), "w"), ensure_ascii=False, indent=1)
     print(tests[["target", "NCT_ct_tb", "Galoli", "TB_other", "LI_non_Tetun_like", "p_LI_vs_NCT", "p_LI_vs_TB_other"]]
           .to_string(index=False))
