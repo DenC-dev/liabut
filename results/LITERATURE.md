@@ -1025,6 +1025,44 @@ The control passed: words closer to Tetun than to any other relative make up 11.
 - **Hull (1998), "The languages of Timor 1772–1997".** This is a history of the field, not the lexical study cited in the paper. It treats Idaté, Isní, Lolein and Lakalei as dialects of one language, Idalaka, and gives no sound criteria. Only the relevant passages were read.
 - **Read in part, nothing to change here:** List and Forkel (2022), a borrowing method for unrelated families; Usher and Schapper (2022), the origin of the Papuan languages of Timor; Evans et al. (2021), on borrowing and trees; McWilliam (2007), on Fataluku culture. Heston (2016), on stress in the Papuan languages, was read in full.
 
+## Seventeenth round: what would settle it (Addendum 26)
+
+Table: `results/literature/e70_candidates.csv`, assessed by hand from the sources named in each row. The rules were committed (b45dbc1) before any of the new sources was opened. Rule 1 was not blind. The C1 decision stays **unresolved**.
+
+### E70: verdict under the declared rules
+
+**Not settled.** No sound change, grammatical form or paradigm passes Rule 2 for either side.
+
+| Rule | Result |
+|---|---|
+| Rule 1, excluding a place inside Central Timor | **Not met.** It needs three \*z words kept apart from \*s. There is one clear word, 'path' *lala*, and at best a second, 'rain'. 'Far' *roon* has the same *r* as Mambae and Tokodede. |
+| Rule 2, sound changes, grammar and paradigms (15 candidates) | **None passes** for Central Timor, none for Timor-Babar. |
+| Rule 3 | None on either side: **not settled**. |
+
+- **Rule 1 also rested on a mistaken premise.** Grimes and Edwards (2026) do not list \*z > *s* as a Proto-Central-Timor change, and Wetar-Galolen has it too. More \*z words would therefore not exclude Central Timor by themselves.
+- **Verb prefixes and possessor suffixes do not help.** They are inherited, or their changes are shared with Welaun or Kemak as well as with Tetun, Habun or Galoli.
+- **Words are not diagnostics under Rule 2,** which names only sound changes and grammar. They were checked all the same, and they pull both ways. 'Cry' *sero* is in all four Central Timor languages and in no Timor-Babar language read. 'New' *morin* is in Waima'a, Midiki and Naueti and in no Central Timor language. 'Belly' (Central Timor) and 'salt' (Timor-Babar) are uncertain. Had words been allowed, the verdict would be the same, because both sides would have one.
+
+### New sources
+
+- **Purwa et al. (1994)**, read in full from the scan's text, which has many recognition errors. A grammar of Laclubar Idaté with ten speakers.
+- **Grimes and Edwards (2026)**, the chapters on Timor-Babar and Central Timor. They say that Lakalei-Idate may belong with Eastern Timor, and that \*p weakening is very weak evidence.
+- **Schapper (2020)**, preprint: prefixes and suffixes for the languages of eastern Timor. Its Lakalei data come from Hull (2001b).
+- **Mandaru, Haan and Liufeto (1998)**, in part: Kemak affixes and negators.
+- **Hull's language page** for the Instituto Nacional de Linguística (archived 2006). He calls Idalaka closely related to Tetum and Habun, with features shared with Galoli. His later view was thus less one-sided than the Ramelaic grouping suggests.
+
+### What could not be reached, and what it could change (Rule 4)
+
+| Source | Why not reached | What it could change |
+|---|---|---|
+| Kline and do Rego Fernandes, *Lakalei Wordlist and Interview* (Kaipuleohone ALK1-026, 2026, hdl:10125/737824) | The site checks for automated visitors. A person can download it. | New Lakalei field data: more \*p, \*ŋ and \*b words, and whether 'cry', 'new' and 'belly' recur |
+| Klamer's 2002 survey, Idaté and Lakalei word lists and sentences (The Language Archive, hdl:1839/00-0000-0000-001E-A64D-7 and 00-0000-0000-001E-AC54-F) | Archive closed for maintenance on 24 December 2026 | Lakalei negators, prefixes and sentence grammar |
+| Hull (2001b), morphological overview | In print only | **Most likely to matter:** grammar of Lakalei beside every neighbor |
+| Hull (1998), "The basic lexical affinities" | In print only | Hull's own reasons for the Ramelaic group; a longer Lakalei list |
+| Dawson et al. (2014), PARADISEC VD1 | Site refused the connection | Idaté texts, so verb forms in use |
+
+Grammar is the best remaining hope. Lakalei grammar is known here only through Schapper's tables.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
@@ -1037,8 +1075,6 @@ The control passed: words closer to Tetun than to any other relative make up 11.
   - **Tokodede:** the Lekede'e Study Group's (2006) Tokodede–Tetun–English dictionary.
   - **Welaun:** da Silva's (2012) Wekais–Tetun dictionary.
 - **Alcantara's full corpus.** The thesis describes 800 words and 420 sentences collected with 73 speakers, but Appendix 2 publishes only the 184 examples used in the dissertation. The underlying corpus/recordings were not located as an open download. These 184 forms are already transcribed in `derived/alcantara2015_idate/`; a further data request or permission-based access would be needed to obtain the full corpus.
-- **Purwa et al. (1994).** *Struktur bahasa Idate*: an Indonesian-era grammar, and the source of ASJP's Idaté list.
-- **Mandaru, Haan and Liufeto (1998).** *Morfologi dan sintaksis bahasa Kemak*, from the same national language centre. Both are probably in the Indonesian ministry's repository (repositori.kemendikdasmen.go.id), but that site blocks automated access, so they have to be downloaded by hand.
 - **Capell's Galoli notes.** Typed phrase lists and a draft paper, "Galoli: a language of Portuguese Timor" (PARADISEC, series TGAL).
 - **Hull (1998), "The basic lexical affinities".** Wordlists and lexical percentages for all of Timor's Austronesian languages. Only the Habu and Naueti lists are reachable, through ASJP.
 - **Earlier phonological descriptions.**
@@ -1077,6 +1113,7 @@ The control passed: words closer to Tetun than to any other relative make up 11.
 - Hull, Geoffrey. 2001b. A morphological overview of the Timoric Sprachbund. *Studies in Languages and Cultures of East Timor* 4.
 - Hull, Geoffrey. 2003. Lia-Bekais nia fatin iha dalen-lubun Timór. *Studies in Languages and Cultures of East Timor* 5: 55–78.
 - Kaiping, Gereon A. and Marian Klamer. 2022. The dialect chain of the Timor-Alor-Pantar language family: a new analysis using systematic Bayesian phylogenetics. *Language Dynamics and Change* 12(2): 274–326.
+- Kline and do Rego Fernandes. 2026. *Lakalei Wordlist and Interview* (ALK1-026). Kaipuleohone. hdl:10125/737824.
 - Klamer, Marian. 2023. Traces of pre-modern contacts between Timor-Alor-Pantar and Austronesian speakers. In Marian Klamer and Francesca R. Moro (eds.), *Traces of contact in the lexicon*, 57–99. Leiden: Brill. doi:10.1163/9789004529458_004.
 - Neureiter, Nico et al. 2022. Detecting contact in language trees: a Bayesian phylogenetic model with horizontal transfer. *Humanities and Social Sciences Communications* 9. doi:10.1057/s41599-022-01211-7. Software: github.com/NicoNeureiter/contacTrees.
 - Mandaru, A. Mans, John W. Haan and Gomer Liufeto. 1998. *Morfologi dan sintaksis bahasa Kemak*. Jakarta: Pusat Pembinaan dan Pengembangan Bahasa.

@@ -1,0 +1,28 @@
+No,Kind,Candidate,Favors,Lakalei_Idate,Central_Timor,Timor_Babar,a_innovation,b_most_of_side,c_absent_other_side,d_both_or_not_loan,e_three_words,Passes,Note,Sources
+1,sound,*p > h or zero,C,zero in both,"Welaun h; Kemak, Tokodede, Mambae p",h or zero throughout,yes,yes,no,yes,yes,no,Welaun has it too. Known before the rules were written.,GE2026 ch. 4-5; Edwards 2019
+2,sound,*b > h,B,h in both,"h in Kemak, Tokodede, Mambae",h in Galoli,yes,yes,no,yes,yes,no,Galoli has it too. Known before the rules were written.,GE2026 ch. 4-5
+3,sound,*ŋ > n,C,"n in most words; k in Lakalei, Isní and Lolein ten",g or k,"n in Eastern Timor, Wetar-Atauro; ŋ in Helong and South Atauro",yes,yes,no,yes,yes,no,Welaun nani swim. Edwards 2021 p. 81 no longer uses it for Timor-Babar.,GE2026 ch. 4-5; Edwards 2021
+4,sound,*ŋ > g or k in ten,B,"Lakalei sakulu, Lolein sakulu, Isní sakúl; Idaté sanulu","sagulu, sakulu; Kemak also sapulu",sanulu,yes,yes,yes,no,no,no,One word. Idaté lacks it.,D1; Hull INL page
+5,sound,*z kept apart from *s (Rule 1),against A,path l; far r; rain without s,"path s, l or other; far r in Mambae and Tokodede, s in Kemak and Welaun","d, y, s, r, ty by language",,,,,no,no,"Rule 1 needs three words and has at most two. Its premise also fails: GE2026 do not list *z > s as a Proto-Central-Timor change, and Wetar-Galolen has it.",D1; GE2026 ch. 4-5; Purwa 1994; Ferreira 2005
+6,sound,*j > l,B,l in sun and how many,l,l or r in Galoli,yes,yes,no,yes,no,no,Also in Galoli.,GE2026 ch. 4; Edwards 2019
+7,sound,*ma-p > b or mp,either,b in white,p or b,"b or p in Galoli, Habun, Kawaimina",yes,yes,no,yes,no,no,Found on both sides.,GE2026 ch. 4-5; Edwards 2019
+8,sound,*q > h in excrement,C,Idaté tahek,not found,Habun tahek only,yes,no,yes,no,no,no,"One word, one language on each side. Possibly contact.",GE2026 tables
+9,paradigm,subject prefixes on verbs,C,"Idaté u-, m-/o-, n-/na-, t-, r-; Lakalei m-, n-","Welaun k-, m-, n-; Mambae relic n-; none in Kemak, Tokodede","Tetun, Habun, Galoli; none in Kawaimina",no,yes,no,yes,,no,"Retention from PMP, and Welaun has it.",Schapper 2020; Purwa 1994
+10,paradigm,no prefix for we (exclusive) and you (plural),C,Idaté,Welaun,Tetun; Habun partly,yes,no,no,no,,no,"A loss, shared with Welaun.",Schapper 2020; Purwa 1994
+11,paradigm,2SG and 3SG possessor both -n,C,both,Welaun,Tetun Fehan,yes,no,no,yes,,no,Shared with Welaun.,Schapper 2020
+12,paradigm,one plural possessor suffix -r,either,Idaté; Lakalei -n or -r,Kemak -r,Galoli -r; Tetun partly,yes,no,no,yes,,no,Found on both sides.,Schapper 2020; Purwa 1994
+13,grammar,"causative a-, stative ma-",either,Idaté,a- in Welaun; ma- in Kemak,widespread,no,,no,,,no,Inherited and widespread.,Schapper 2020; Edwards 2019; Mandaru et al. 1998
+14,grammar,negator,neither,"Idaté bi, boi, bui","Kemak tai, maki","Tetun la, haʔi",,no,,,,no,No match on either side in the sources read. Lakalei form not reached.,Purwa 1994; Mandaru et al. 1998; Schapper 2015; GE2026 ch. 15
+15,grammar,1PL.INCL prefix ka-,C,absent: Idaté has t-,absent,Wetar-Atauro only,yes,yes,yes,no,,no,A Wetar-Atauro innovation that Idaté lacks. Counts against a place inside Wetar-Atauro.,GE2026 ch. 4; Purwa 1994
+16,word,cry sero,B,"sero, nasero in both","Mambae sero, Kemak sio, Tokodede seːo, Welaun soː","none: tanis, tani, hana, nei, rakreok and others",yes,yes,yes,yes,,words only,"The r is lost where it is lost in water, so it is not a copy from Kemak, Tokodede or Welaun. A loan from Mambae is not excluded.",D1; Edwards 2019; Mandaru et al. 1998
+17,word,belly baer,B,baer in both,"Kemak baʔir, Welaun baʔit, Mambae bai; Tokodede kabu",Daduʔa afaʔih may be related,yes,yes,uncertain,yes,,uncertain,Fails if the Daduʔa word is related.,D1; Penn 2006
+18,word,new morin,C,"morin, mori in both","heu, foun","Kawaimina mori, morin; Tetun foun, Habun woun, Galoli heu",yes,yes,yes,yes,,words only,Three of the five Eastern Timor languages of GE2026. Central Flores muri new shows that the change of meaning can happen twice.,D1; GE2026 tables
+19,word,salt masi,C,masi in both,"sia, Kemak also uːs","masin, masi, mahin, asi in most",yes,yes,yes,uncertain,,uncertain,The ACD says this replacement happened separately in many languages; it is also in Rote-Meto and Sumba. A Tetun loan is possible in Idaté.,"D1; ACD *qasiRa, *qasiN"
+20,word,good hian,C,"ʔiyan, ian in both",other words,"Habun hian, Midiki and Naueti hia, Waimaʔa hie",no,yes,yes,yes,,no,Retention of *pia with *p lost.,D1
+21,word,far roon,B,both,"Mambae roo, Tokodede koro","Raklungu, Hresuk, Daduʔa roo",no,no,no,yes,,no,Retention of *zauq; r also in Atauro.,GE2026 tables
+22,word,green moron,B,both,"Mambae moro, Tokodede mogorot; Kemak, Welaun mosok","moso and similar in Wetar-Atauro, Galoli",no,no,no,yes,,no,The word itself is on both sides.,D1; GE2026 tables
+23,word,banana muu,either,Idaté,"Kemak, Tokodede, Mambae","Galoli, Habun, Wetar-Atauro",yes,yes,no,no,,no,Found on both sides.,GE2026
+24,word,many waʔik,C,both,Welaun waʔin,"Tetun, Habun, Galoli",yes,yes,no,yes,,no,Welaun has it.,D1
+25,word,rotten kroek,C,both,"Mambae broe, Tokodede brɔːwe may be related","Habun nakroek, Waimaʔa kroe",yes,no,uncertain,yes,,no,Two languages of Eastern Timor only.,D1
+26,word,"flower, tongue, yellow, canoe in Lakalei",B,Lakalei only,Mambae and others,varies,,,,no,,no,"Lakalei only, beside Mambae. Loans are not excluded.",D1
+27,word,who eta,B,both,Mambae forms doubtful,not found,yes,no,yes,yes,,no,Not in most of Central Timor.,D1

@@ -7,11 +7,13 @@ This is an acquisition checklist, not a claim that every item is openly download
 | Priority | Source | Material to seek | Access |
 |---|---|---|---|
 | 1 | Ferreira, Luísa (2005), *Ma Ta Su'ar Idate, Mai Ita Koalia Idate* | Laclubar Idaté dictionary: basic vocabulary, example sentences and alphabetical entries. Keep separate from the existing Cribas Idaté lect. | [Digitised OCR copy](https://vici.marianklamer.org/uploads/1/2/4/7/124768088/ferreira_2005_idate_dictionary-ocr.pdf). Copyright is held by Timor Loro Sa'e-Nippon Culture Center; do not redistribute the scan or extracted data without permission. |
-| 2 | Purwa, Sudiartha, Mandala Putra & Widaningsih (1994), *Struktur bahasa Idate* | Idaté grammar, glossed examples and vocabulary. | [Indonesian language agency repository](https://repositori.kemendikdasmen.go.id/). Search the title. The repository may need to be accessed in a browser. |
+| 2 | Purwa, Sudiartha, Mandala Putra & Widaningsih (1994), *Struktur bahasa Idate* | Read for E70. Idaté grammar, glossed examples and vocabulary. | [Scan](https://repositori.kemendikdasmen.go.id/3861/1/Struktur%20Bahasa%20Idate%20%20%20%20%20123h.pdf) |
 | 3 | Dawson (collector), Edwards et al. (2014), PARADISEC collection VD1 | Idaté texts and wordlists; compare with the Dawson lists already represented in LexiRumah to identify genuinely additional forms. | [PARADISEC catalogue](https://catalog.paradisec.org.au/), collection VD1. Check access conditions. |
 | 4 | Ferreira & Morito (2005), *Hakerek kona ba Timor Loro Sa'e*, issues 14–15, Part II | Idaté texts in the TL-NCC periodical; extract lexical forms only where glosses and context support them. | Locate print or digitised copies; check whether the holder of Ferreira (2005) also has these issues. |
 | 5 | da Silva (2012), *Disionáriu Wekais–Tetun* | Welaun/Wekais vocabulary, potentially valuable independent lexical evidence. | Seek a library or author-held copy; record locality and dialect carefully. |
 | 6 | Ross (2016), Kawaimina recordings | Recordings of approximately 200-item lists for Kairui, Midiki and Naueti; useful comparative outgroups if transcriptions can be made reliably. | [Kaipuleohone archive record](https://hdl.handle.net/10125/24065). |
+| 7 | Kline & do Rego Fernandes (2026), *Lakalei Wordlist and Interview*, ALK1-026 | New Lakalei word list (CSV) and recording. Not yet read. | [Kaipuleohone](https://hdl.handle.net/10125/737824). Download by hand. |
+| 8 | Klamer (2002), East Timor survey | Idaté and Lakalei word lists and transcribed sentences. Not yet read. | The Language Archive: [Idaté](https://hdl.handle.net/1839/00-0000-0000-001E-A64D-7), [Lakalei](https://hdl.handle.net/1839/00-0000-0000-001E-AC54-F). Closed for maintenance on 24 December 2026. |
 
 ## Comparative and phonological references
 
