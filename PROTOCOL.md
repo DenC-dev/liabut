@@ -774,3 +774,17 @@ Written after every earlier result had been seen. It corrects Addendum 17 and ch
 - **Words instead of tokens.** The token tests count one word once per village. `e58_etymon_counts.csv` gives each reconstructed word one vote, by majority of lects on each side. The token table is kept for the record, and its p-values are no longer cited.
 - **Two words added by hand.** \*puqun 'trunk' and Idaté \*nipən 'teeth' were missed by the atlases.
 - **Reading.** Addendum 17's rule asks for no shared Proto-Central-Timor innovation. With two unclear, the rule is not met cleanly, so the result is stated as a lean towards Timor-Babar.
+
+### Addendum 20 (2026-12-24): Idaté and Lakalei tested separately (E60 to E62)
+
+Written with every earlier result known, including E44 (Lakalei alone 84% with Central Timor; Idaté alone 52%, and 38% with Habu), and committed before E60 and E61 were run. It cannot change the C1 decision.
+
+- **Question.** Do Idaté and Lakalei have the same outside affiliations, and do they form a pair?
+- **Lects.** Lakalei `laka1255`; Idaté `idat1237` (Klamer) and `idat1237-cribas` (Dawson), each tested on its own. West: `mamb1306-Slete`, `kema1243-kaila`, `tuku1254`. East: `tetu1245-suai`, `habu1241`, `waim1252`, `midi1237`, `naue1237`. Loans coded LOAN-* are dropped, as in the primary analysis.
+- **Similarity.** For two lects, the share of concepts attested in both on which they share a cognate set.
+- **E60, affiliation.** W(L) is mean similarity to the west minus mean similarity to the east. D = W(Lakalei) minus W(Idaté). D_H is the same with Habu as the only eastern lect. Intervals are 95% percentile intervals from 10,000 concept bootstraps (seed 1).
+  - *Rule.* The two differ in affiliation if the interval for D excludes 0 with both Idaté lists under both LexStat and SCA codings. Anything less is reported as not established.
+  - *Reading.* D is also computed on the 60 Leipzig-Jakarta concepts and on the rest. A difference confined to the rest points to contact.
+- **E61, pairing.** The share of bootstraps in which Lakalei and Idaté are more similar to each other than either is to any west or east lect.
+  - *Rule.* The pair is supported if the share is at least 95% with both Idaté lists under both codings.
+- **E62, sounds (descriptive).** Reflexes in the two languages word by word, adding Laclubar Idaté from Ferreira (2005), as digitized in the Out of Papua database, as a separate lect. The Ferreira forms were read before this addendum was written, so E62 tests nothing.
