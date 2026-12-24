@@ -33,7 +33,7 @@ Each lect (a word list for one language variety) needed at least 100 of the 152 
 
 # Design: what each analysis can establish
 
-The protocol was written on October 10, 2026, before any analysis. Twenty dated addenda (1 to 17 and 19 to 21), kept in the repository's `PROTOCOL.md`, extended it. All but Addenda 1, 17 and 19 were committed before the analyses they govern; Addendum 17 was written after its tests were run and Addendum 19 corrects it; Addendum 1 re-scored the gate after it had failed (Table 3), and one exploratory analysis (E4) was never declared. Each addendum was written after the results of the previous ones had been seen. The analyses therefore fall into four classes that can establish different things (Table 2).
+The protocol was written on October 10, 2026, before any analysis. Twenty-one dated addenda (1 to 17 and 19 to 22), kept in the repository's `PROTOCOL.md`, extended it. All but Addenda 1, 17 and 19 were committed before the analyses they govern; Addendum 17 was written after its tests were run and Addendum 19 corrects it; Addendum 1 re-scored the gate after it had failed (Table 3), and one exploratory analysis (E4) was never declared. Each addendum was written after the results of the previous ones had been seen. The analyses therefore fall into four classes that can establish different things (Table 2).
 
 | Class | Analyses | What it can establish |
 |-----------------|---------------------|-------------------------|
