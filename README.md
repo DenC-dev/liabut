@@ -6,7 +6,13 @@ Dennis Crowley, Phaistos Labs. Working paper, December 2026.
 
 ### **[Read the paper (PDF)](paper/liabut.pdf)** · [Supplement (PDF)](paper/liabut_supplement.pdf) · [Text on GitHub](paper/liabut.md) · [How to cite](#how-to-cite)
 
-This repository, Liabut, holds the paper together with the data, code, protocol and results behind it.
+Liabut is computational linguistics research on Idaté and Lakalei, two Austronesian languages of central Timor-Leste. This repository holds the paper together with the data, code, protocol and results behind it.
+
+## The question
+
+Scholars disagree about where the two languages belong. Hull groups them with their neighbors Mambae, Kemak and Tokodede, in what is called Central Timor. Grimes and Edwards place them in Timor-Babar, with Tetun and the languages further east. The paper tests both proposals in two ways: with family trees built from basic vocabulary, and with a word-by-word comparison of sound changes.
+
+**The answer so far:** the vocabulary does not settle it. The sound changes lean towards Timor-Babar, but on few words, and one sound points the other way.
 
 ## Abstract
 
@@ -27,9 +33,16 @@ Hull places Idaté and Lakalei with Mambae, Kemak and Tokodede; Grimes and Edwar
 | Lexical trees | Lakalei-Idate beside Central Timor (posterior 0.91), but sensitive to coding and choice of languages | Exploratory |
 | Sound changes, \*p and \*ŋ | Side with Timor-Babar in 10 of 11 informative words for Idaté and 9 of 11 for Lakalei | Post hoc |
 | Sound changes, \*b | Side with Central Timor in all 9 informative words for Idaté and all 8 for Lakalei | Post hoc |
-| Welaun | Consistent with Central Timor once easily borrowed words are set aside | Not settled by vocabulary |
 
-Taken together, the evidence leans towards Timor-Babar and does not settle the question.
+### Newer results, not yet in the paper
+
+These were added on 24 December 2026, under rules written before each test was run. None of them changes the findings above.
+
+| Question | Result | Where |
+|---|---|---|
+| Do Idaté and Lakalei have different outside ties when tested separately? | Not established: a difference appears in one of four runs | [E60](results/literature/e60_e61_separate.json) |
+| Are they each other's closest relatives? | They are the closest match in every run on the full word lists, but the pair misses the 95% rule in one of four | [E61](results/literature/e60_e61_separate.json) |
+| Do new Idaté words from Ferreira's (2005) dictionary change the picture? | No: two new \*p words lean towards Timor-Babar, and the rule needed three | [E63](results/literature/e63_summary.json) |
 
 ## Where the evidence for each part of the paper is
 
@@ -41,6 +54,7 @@ Taken together, the evidence leans towards Timor-Babar and does not settle the q
 | Pre-registered tests | [Decision](results/decision.json), [results report](results/REPORT.md) |
 | Primary analysis, root and robustness | [Record of every later analysis](results/LITERATURE.md), [`results/literature/`](results/literature) |
 | Shared retentions and innovations | [The 47 decisive comparisons](derived/audit/decisive_comparisons.csv), [every exclusion](derived/audit/exclusions.csv) |
+| Welaun, the paper's secondary question | [Section in the paper's text](paper/liabut.md#welaun-c2) |
 | Sound changes | [Reflexes of \*p](derived/audit/p_reflexes.csv), [`derived/reflex_atlas/`](derived/reflex_atlas), [`derived/sound_change_matrix/`](derived/sound_change_matrix) |
 | Post-hoc sound-change audit | [Word-level counts](results/literature/e58_etymon_counts.csv), [reflexes by word](results/literature/e58_etyma_audit.csv) |
 | Paper source and figures | [`paper/latex/liabut.tex`](paper/latex/liabut.tex), [`paper/make_figures.py`](paper/make_figures.py) |
@@ -60,7 +74,7 @@ bash reproduce.sh full        # the whole pipeline from the upstream data (many 
 ## Checks, and what is still needed
 
 - Automated checks run on every change; [`qa/`](qa/README.md) describes them and their limits.
-- A [recount of the sound-change words with separate code](qa/independent_check_2026-12-24.md) is included. It is not an outside replication.
+- An [internal check with separate code](qa/independent_check_2026-12-24.md) rebuilt the word lists and cognate sets exactly and recounted the sound-change words. It did not rerun the trees, and it is not an outside replication.
 - The paper still needs a [review by a specialist in these languages](SPECIALIST_REVIEW.md) and a [replication by someone not involved in the study](REPLICATION.md). Both files say exactly what to do.
 
 ## How to cite
