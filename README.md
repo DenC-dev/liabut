@@ -46,7 +46,7 @@ These were added on 24 December 2026, under rules written before each test was r
 | Are they each other's closest relatives? | They are the closest match in every run on the full word lists, but the pair misses the 95% rule in one of four | [E61](results/literature/e60_e61_separate.json) |
 | Do new Idaté words from Ferreira's (2005) dictionary change the picture? | No: two new \*p words lean towards Timor-Babar, and the rule needed three | [E63](results/literature/e63_summary.json) |
 | Does any sound change or point of grammar settle where they belong? | No: none of 15 candidates passes the rules, on either side. Five sources could not be reached | [E70](results/LITERATURE.md#seventeenth-round-what-would-settle-it-addendum-26) |
-| Are the \*b words, which side with Central Timor, loans from a lost Austronesian language? | No for Idaté (20 of 20 words follow one pattern). Lakalei has too few words to tell, and so do the \*p words | [E71](results/LITERATURE.md#eighteenth-round-are-the-b-words-or-the-p-words-loans-addendum-28) |
+| Are the \*b words, which side with Central Timor, loans from a lost Austronesian language? | No for Idaté (20 of 20 words follow one pattern), and none of 13 Lakalei words breaks it once two later sources are added. The \*p words are too few to tell | [E71](results/LITERATURE.md#eighteenth-round-are-the-b-words-or-the-p-words-loans-addendum-28) |
 
 ## Where the evidence for each part of the paper is
 

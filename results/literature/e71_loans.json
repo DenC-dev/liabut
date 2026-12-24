@@ -163,18 +163,19 @@
      "verdict": "not loans from a lost language",
      "missing": [],
      "main_outcome": "h",
-     "words": 21,
+     "words": 22,
      "by_position": {
-      "initial": 18,
+      "initial": 19,
       "medial": 3
      },
      "leftovers": 0,
      "unclear": [
+      "*buRay?",
       "*buRuk",
       "*Rabut"
      ],
-     "largest_native_share_missed": 0.133,
-     "testable": 16,
+     "largest_native_share_missed": 0.127,
+     "testable": 17,
      "foreign_marked": 0,
      "native_marked": {
       "Central_Timor": 2,
@@ -183,21 +184,21 @@
      "published_layers_with_outcome": []
     },
     "Lakalei": {
-     "verdict": "can't tell",
-     "missing": [
-      "11 words, 12 needed"
-     ],
+     "verdict": "not loans from a lost language",
+     "missing": [],
      "main_outcome": "h",
-     "words": 11,
+     "words": 13,
      "by_position": {
-      "initial": 11
+      "initial": 12,
+      "medial": 1
      },
      "leftovers": 0,
      "unclear": [
+      "*buRay?",
       "*Rabut"
      ],
-     "largest_native_share_missed": 0.238,
-     "testable": 8,
+     "largest_native_share_missed": 0.206,
+     "testable": 10,
      "foreign_marked": 0,
      "native_marked": {
       "Central_Timor": 0,
@@ -209,9 +210,9 @@
      "verdict": "not loans from a lost language",
      "missing": [],
      "main_outcome": "h",
-     "words": 20,
+     "words": 21,
      "by_position": {
-      "initial": 17,
+      "initial": 18,
       "medial": 3
      },
      "leftovers": 0,
@@ -219,8 +220,8 @@
       "*buRuk",
       "*Rabut"
      ],
-     "largest_native_share_missed": 0.139,
-     "testable": 16,
+     "largest_native_share_missed": 0.133,
+     "testable": 17,
      "foreign_marked": 0,
      "native_marked": {
       "Central_Timor": 2,
@@ -245,6 +246,7 @@
      "leftovers": 0,
      "unclear": [
       "*paŋudaN",
+      "*putiq",
       "*putput"
      ],
      "largest_native_share_missed": 0.259,
@@ -273,6 +275,7 @@
      "leftovers": 0,
      "unclear": [
       "*paŋudaN",
+      "*putiq",
       "*putput"
      ],
      "largest_native_share_missed": 0.283,
@@ -320,8 +323,8 @@
  "borrowability": {
   "means": {
    "b": {
-    "words": 20,
-    "mean": 0.205
+    "words": 21,
+    "mean": 0.212
    },
    "p": {
     "words": 9,
@@ -334,16 +337,16 @@
   },
   "tests": {
    "*b above *p": {
-    "difference": 0.043,
-    "p_one_sided": 0.2614
+    "difference": 0.05,
+    "p_one_sided": 0.2166
    },
    "*b above other words": {
-    "difference": 0.072,
-    "p_one_sided": 0.0127
+    "difference": 0.079,
+    "p_one_sided": 0.0076
    },
    "*p above other words": {
     "difference": 0.029,
-    "p_one_sided": 0.2468
+    "p_one_sided": 0.2462
    }
   }
  }

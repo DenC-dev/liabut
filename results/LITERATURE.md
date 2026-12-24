@@ -1091,20 +1091,21 @@ The \*b words side with Central Timor and the \*p words with Timor-Babar. If one
 | \*b | Both, pooled | 20 | *h* in all | 0 | 16, 0 | none | **Not loans from a lost language** |
 | \*b | Idaté | 20 | *h* in all | 0 | 16, 0 | none | **Not loans from a lost language** |
 | \*b | Lakalei | 9 | *h* in all | 0 | 8, 0 | none | **Can't tell**: 9 words, 12 needed |
+| \*b | Lakalei, with two later sources | 13 | *h* in all | 0 | 10, 0 | none | **Not loans from a lost language** |
 | \*p | Both, pooled | 10 | lost in all | 0 | 5, 0 | Alor, one word | **Can't tell**: 10 words, 12 needed, and a published layer also loses \*p |
 
 - **The loan explanation does not remove the conflict.** The \*b words behave like native vocabulary. They cover 'stone', 'moon', 'star', 'woman', 'seed', 'flower', 'rat', 'fall' and 'hide', and no secure word was found with another outcome.
-- **The strength of this rests on Idaté.** With 20 words and no leftover, a native layer of up to 14% of the vocabulary could still have been missed.
-- **Lakalei stays open by itself.** Two words from sources read after the rules were written bring it to 11, one short: *hahi* 'pig' and *hou* 'new' in *manhou* 'son-in-law' (ALK1-026). Hull (2006: 19) gives *hulu* 'fine bamboo' (\*buluq₂), which would make 12. It is not counted, because the book was not searched for every \*b word, and adding only a word that fits would tilt the result.
+- **Idaté carries the result under the sources named beforehand.** With 20 words and no leftover, a native layer of up to 14% of the vocabulary could still have been missed.
+- **Lakalei agrees once two later sources are added.** Both were read after the rules were written, and both were gone through in full, for words that fit and words that do not. ALK1-026 adds *hahi* 'pig' and *hou* 'new' in *manhou* 'son-in-law'. Hull (2006: 19-20) adds *hulu* 'fine bamboo' (\*buluq₂) and *tehu* 'sugarcane'. That makes 13 words, where up to 21% could have been missed. The rules did not name these sources, so this row counts for less than the Idaté one.
 - **'New' is the clearest sign of age.** The everyday word is *morin*, but the older \*baqəRu survives with *h* inside 'son-in-law' and 'daughter-in-law'.
 - **The words that do look borrowed have *b*, not *h*.** 'Areca nut' is *bua* beside *huan* 'fruit', both from \*buaq, and *bua* is the form in Tetun, Galoli, Habu and Welaun too. 'Large bamboo' *betu(k)* is a Malay loan according to Hull. *b* for \*b is also what Huber and Schapper (2019), Schapper and Wellfelt (2018) and Edwards (2016) find in loans from unidentified Austronesian languages.
 - **No living donor explains the \*b words.** Central Timor languages have *g* for \*ŋ, but Idaté has *n* in *hunan* 'flower' and *hanu* 'wake someone'. Galoli passes every sound test, but has other words for 'star', 'woman' and 'husked rice'. A smaller number of loans from Galoli cannot be excluded.
 
 ### What points the other way
 
-- **Borrowability.** The \*b words lie in slightly more borrowable meanings than other words of the two languages (mean score 0.205 against 0.133, one-sided p = .013, 10,000 permutations; not corrected for three comparisons). Against the \*p words the difference is not significant (0.205 against 0.162, p = .26). 'Husked rice' and 'price' have the highest scores. The rules allow this test only to support a verdict reached by the others, so it changes nothing, but it is not what native vocabulary predicts.
-- **Two unclear words.** Idaté *laburuk* 'rotten' (\*buRuk, or Malay *buruk*) and *rabut* 'root' (\*Rabut, or the \*Ramut of Grimes and Edwards) have *b*. Counting both as native leftovers would not change the verdict, because they are in different positions and the rules ask for two in the same one. The pattern would then no longer be without exception.
-- **Pandanus.** Lakalei *hedek* and Idaté *hedan* (Hull 2006: 17) have *h*, not loss, for \*p in \*paŋudaN. Tetun *hedan* is the same as the Idaté form. It is listed as unclear.
+- **Borrowability.** The \*b words lie in slightly more borrowable meanings than other words of the two languages (mean score 0.212 against 0.133, one-sided p = .008, 10,000 permutations; not corrected for three comparisons). Against the \*p words the difference is not significant (0.212 against 0.162, p = .22). 'Husked rice' and 'price' have the highest scores. The rules allow this test only to support a verdict reached by the others, so it changes nothing, but it is not what native vocabulary predicts.
+- **Two unclear \*b words.** Idaté *laburuk* 'rotten' (\*buRuk, or Malay *buruk*) and *rabut* 'root' (\*Rabut, or the \*Ramut of Grimes and Edwards) have *b*. Counting both as native leftovers would not change the verdict, because they are in different positions and the rules ask for two in the same one. The pattern would then no longer be without exception.
+- **Two unclear \*p words with *h*, not loss.** Lakalei *hedek*, Idaté *hedan* 'pandanus' (\*paŋudaN; Tetun has *hedan* too) and Lakalei *liis-hutin* 'garlic', literally white onion (perhaps \*putiq), both from Hull (2006: 14, 17). If both were accepted as native, \*p would have a second outcome in Lakalei. The verdict for \*p would still be can't tell.
 
 ### What this does not show
 
@@ -1122,7 +1123,7 @@ E69 calls recent copying from Tetun less likely for the \*p words, because Tetun
 - Haspelmath, Martin and Uri Tadmor (eds.). 2009. *World Loanword Database*. CLDF version: github.com/lexibank/wold.
 - Huber, Juliette and Antoinette Schapper. 2019. The Austronesian-Papuan contact history of eastern Timor: what lexical borrowing can tell us. Conference handout.
 - Schapper, Antoinette and Emilie Wellfelt. 2018. Reconstructing contact between Alor and Timor: evidence from language and beyond. *NUSA* 64: 95–116.
-- Hull, Geoffrey. 2006. *Timorese plant names and their origins*. Dili: Instituto Nacional de Linguística. Pages 16 to 19 only, for this round.
+- Hull, Geoffrey. 2006. *Timorese plant names and their origins*. Dili: Instituto Nacional de Linguística. The word forms on pp. 9 to 59 were listed in full for this round.
 
 ## Not yet used, and worth getting
 

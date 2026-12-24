@@ -6,7 +6,7 @@ Rules are in PROTOCOL.md, Addendum 28, committed before the words below were col
 LexiRumah 3.0.1 (all concepts), Alcantara (2015), the Grimes and Edwards tables and Ferreira (2005), after a listing of
 every Austronesian Comparative Dictionary etymon with *b or *p whose gloss and shape resemble a Lakalei or Idaté form.
 A form marked + is from a source read after the rules were committed: ALK1-026 (Kline and do Rego Fernandes 2026) and
-Hull (2006). The verdict is given without and with those forms.
+Hull (2006), whose main text was gone through in full. The verdict is given without and with those forms.
 Writes e71_words.csv and e71_loans.json to results/literature/.
 """
 import json
@@ -48,7 +48,7 @@ WORDS = [
     ("b", "*buliR", "ear of grain", "initial", "h", "main", "", "hulin", "l=l", "", "in batar hulin 'corn cob'"),
     ("b", "*bayu", "pound", "initial", "h", "main", "", "hai", "", "to pound", ""),
     ("b", "*baŋun", "wake someone", "initial", "h", "main", "", "hanu", "ŋ=n", "to wake up", "Alcantara (2015) 'acordar alguém'"),
-    ("b", "*təbuh", "sugarcane", "medial", "h", "main", "", "tehu", "t=t", "the sugar cane", "Tetun has o, not e"),
+    ("b", "*təbuh", "sugarcane", "medial", "h", "main", "tehu+", "tehu", "t=t", "the sugar cane", "Tetun has o, not e; Lakalei form from Hull (2006: 20)"),
     ("b", "*balabaw", "rat", "medial", "h", "main", "", "malaho", "l=l", "the mouse or rat", "initial m- for *b also elsewhere"),
     ("b", "*nabuq", "fall", "medial", "h", "main", "", "manahu", "n=n", "to fall", "Kemak manahu"),
     ("b", "*bobo", "upper surface, above", "initial", "h", "probable", "hɔhɔn", "houk", "", "above", ""),
@@ -56,7 +56,7 @@ WORDS = [
     ("b", "*bubun", "crown of the head", "initial", "h", "probable", "", "huhun 'head'", "n=n", "the head", ""),
     ("b", "*buhat", "lift, take", "initial", "h", "probable", "", "huat 'take'", "t=t", "", ""),
     ("b", "*buqaya", "crocodile", "initial", "h", "probable", "", "lahaek", "", "", "irregular shape, as in Tetun lafaek"),
-    ("b", "*buluq₂", "slender bamboo", "initial", "h", "probable", "hulu+", "lahulu+", "l=l", "", "Hull (2006: 19); not counted, because the book was not searched for every *b word"),
+    ("b", "*buluq₂", "slender bamboo", "initial", "h", "main", "hulu+", "lahulu+", "l=l", "the bamboo", "Hull (2006: 19); Kemak hulo, Tetun fafulu"),
     ("b", "*qubi", "yam", "medial", "h", "apart", "ai-uhi+", "uhi", "", "the yam", "Tetun medial *b is also h, so a Tetun loan is possible"),
     ("b", "*qabu", "ash", "medial", "h", "apart", "ahouk", "ahuk", "", "the ash", "Tetun ahuk"),
     ("b", "*Ribu", "thousand", "medial", "h", "apart", "", "rihun", "", "", "Tetun rihun"),
@@ -66,6 +66,7 @@ WORDS = [
     ("b", "*babaq", "low, short", "medial", "d", "apart", "badak", "badak", "", "", "not this etymon; Tetun badak"),
     ("b", "*qabaRa", "shoulder", "medial", "b", "apart", "", "labas", "", "", "not this etymon (s for *R); Tetun kabas"),
     ("b", "*bañən", "sneeze", "initial", "f", "apart", "fani+", "", "", "", "Tetun fani"),
+    ("b", "*buRay?", "bean", "initial", "h", "unclear", "hura-+", "", "", "", "Hull (2006: 29-30), in hura-kasa and hura-laku; he does not link the Lakalei form to this etymon himself"),
     ("b", "*buRuk", "rotten", "initial", "b", "unclear", "", "laburuk", "", "", "final k kept and vowels as in Malay buruk"),
     ("b", "*Rabut", "root (uproot)", "medial", "b", "unclear", "rabut", "rabut", "", "", "Grimes and Edwards give *Ramut 'root'; Tetun abut"),
     ("p", "*pija", "how much", "initial", "∅", "main", "ʔila", "yila", "", "how much?", ""),
@@ -80,13 +81,14 @@ WORDS = [
     ("p", "*hapuy", "fire", "medial", "∅", "main", "wai", "wai", "", "the fire", "w is a glide"),
     ("p", "*pitu", "seven", "initial", "h", "apart", "hitu", "hitu", "", "", "Tetun hitu"),
     ("p", "*ma-nipis", "thin", "medial", "h", "apart", "mihis", "mihis", "", "", "Tetun mihis"),
-    ("p", "*pahuq", "mango", "initial", "∅", "apart", "", "as", "", "", "Tetun haas"),
+    ("p", "*pahuq", "mango", "initial", "∅", "apart", "aas+", "as", "", "", "Tetun haas"),
     ("p", "*sapu", "wipe", "medial", "p", "apart", "", "sapu", "", "", "Malay sapu"),
     ("p", "*paniki", "bat", "initial", "∅", "apart", "", "niʔi", "", "", "whole syllable lost, as in Tetun and Galoli"),
     ("p", "*sa-ŋa-puluq", "ten", "medial", "∅", "apart", "sakulu", "sanulu", "", "", "contracted compound"),
     ("p", "*palu", "hit", "initial", "b", "apart", "baʔu", "baʔu", "", "", "not this etymon; Tetun baku"),
     ("p", "*ma-p", "white, hot, full", "initial", "b", "apart", "butin, banas, benu", "butin, banas, nabeno", "", "", "separate development *ma-p > b (E59)"),
     ("p", "*paŋudaN", "pandanus", "initial", "h", "unclear", "hedek+", "hedan+", "", "", "Hull (2006: 17); Tetun hedan is the same as the Idaté form"),
+    ("p", "*putiq", "white (in garlic)", "initial", "h", "unclear", "liis-hutin+", "", "", "", "Hull (2006: 14), who gives no etymon; the ordinary word is butin, from *ma-p"),
     ("p", "*putput", "blow", "initial", "p, f", "unclear", "fuː", "sapuː", "", "", "sound-symbolic"),
 ]
 LAYERS = {  # outcomes in published layers of loans from unidentified languages in the region

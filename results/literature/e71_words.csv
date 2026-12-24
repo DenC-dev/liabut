@@ -17,7 +17,7 @@ b,*buni,hide,initial,h,main,,ahunik,n=n,to hide,a- is a verb prefix,True,False,F
 b,*buliR,ear of grain,initial,h,main,,hulin,l=l,,in batar hulin 'corn cob',True,False,False,False
 b,*bayu,pound,initial,h,main,,hai,,to pound,,False,False,False,False
 b,*baŋun,wake someone,initial,h,main,,hanu,ŋ=n,to wake up,Alcantara (2015) 'acordar alguém',True,False,True,False
-b,*təbuh,sugarcane,medial,h,main,,tehu,t=t,the sugar cane,"Tetun has o, not e",True,False,False,False
+b,*təbuh,sugarcane,medial,h,main,tehu+,tehu,t=t,the sugar cane,"Tetun has o, not e; Lakalei form from Hull (2006: 20)",True,False,False,False
 b,*balabaw,rat,medial,h,main,,malaho,l=l,the mouse or rat,initial m- for *b also elsewhere,True,False,False,False
 b,*nabuq,fall,medial,h,main,,manahu,n=n,to fall,Kemak manahu,True,False,False,False
 b,*bobo,"upper surface, above",initial,h,probable,hɔhɔn,houk,,above,,False,False,False,False
@@ -25,7 +25,7 @@ b,*baqbaq,mouth,initial,h,probable,,hahar 'lips',,the mouth,Grimes and Edwards g
 b,*bubun,crown of the head,initial,h,probable,,huhun 'head',n=n,the head,,True,False,False,False
 b,*buhat,"lift, take",initial,h,probable,,huat 'take',t=t,,,True,False,False,False
 b,*buqaya,crocodile,initial,h,probable,,lahaek,,,"irregular shape, as in Tetun lafaek",False,False,False,False
-b,*buluq₂,slender bamboo,initial,h,probable,hulu+,lahulu+,l=l,,"Hull (2006: 19); not counted, because the book was not searched for every *b word",True,False,False,False
+b,*buluq₂,slender bamboo,initial,h,main,hulu+,lahulu+,l=l,the bamboo,"Hull (2006: 19); Kemak hulo, Tetun fafulu",True,False,False,False
 b,*qubi,yam,medial,h,apart,ai-uhi+,uhi,,the yam,"Tetun medial *b is also h, so a Tetun loan is possible",False,False,False,False
 b,*qabu,ash,medial,h,apart,ahouk,ahuk,,the ash,Tetun ahuk,False,False,False,False
 b,*Ribu,thousand,medial,h,apart,,rihun,,,Tetun rihun,False,False,False,False
@@ -35,6 +35,7 @@ b,*batad,"millet, maize",initial,b,apart,batar,batar,,,Tetun batar,False,False,F
 b,*babaq,"low, short",medial,d,apart,badak,badak,,,not this etymon; Tetun badak,False,False,False,False
 b,*qabaRa,shoulder,medial,b,apart,,labas,,,not this etymon (s for *R); Tetun kabas,False,False,False,False
 b,*bañən,sneeze,initial,f,apart,fani+,,,,Tetun fani,False,False,False,False
+b,*buRay?,bean,initial,h,unclear,hura-+,,,,"Hull (2006: 29-30), in hura-kasa and hura-laku; he does not link the Lakalei form to this etymon himself",False,False,False,False
 b,*buRuk,rotten,initial,b,unclear,,laburuk,,,final k kept and vowels as in Malay buruk,False,False,False,False
 b,*Rabut,root (uproot),medial,b,unclear,rabut,rabut,,,Grimes and Edwards give *Ramut 'root'; Tetun abut,False,False,False,False
 p,*pija,how much,initial,∅,main,ʔila,yila,,how much?,,False,False,False,False
@@ -49,11 +50,12 @@ p,*əpat,four,medial,∅,main,ʔaːt,aːt,t=t,four,Tetun haat,True,False,False,F
 p,*hapuy,fire,medial,∅,main,wai,wai,,the fire,w is a glide,False,False,False,False
 p,*pitu,seven,initial,h,apart,hitu,hitu,,,Tetun hitu,False,False,False,False
 p,*ma-nipis,thin,medial,h,apart,mihis,mihis,,,Tetun mihis,False,False,False,False
-p,*pahuq,mango,initial,∅,apart,,as,,,Tetun haas,False,False,False,False
+p,*pahuq,mango,initial,∅,apart,aas+,as,,,Tetun haas,False,False,False,False
 p,*sapu,wipe,medial,p,apart,,sapu,,,Malay sapu,False,False,False,False
 p,*paniki,bat,initial,∅,apart,,niʔi,,,"whole syllable lost, as in Tetun and Galoli",False,False,False,False
 p,*sa-ŋa-puluq,ten,medial,∅,apart,sakulu,sanulu,,,contracted compound,False,False,False,False
 p,*palu,hit,initial,b,apart,baʔu,baʔu,,,not this etymon; Tetun baku,False,False,False,False
 p,*ma-p,"white, hot, full",initial,b,apart,"butin, banas, benu","butin, banas, nabeno",,,separate development *ma-p > b (E59),False,False,False,False
 p,*paŋudaN,pandanus,initial,h,unclear,hedek+,hedan+,,,Hull (2006: 17); Tetun hedan is the same as the Idaté form,False,False,False,False
+p,*putiq,white (in garlic),initial,h,unclear,liis-hutin+,,,,"Hull (2006: 14), who gives no etymon; the ordinary word is butin, from *ma-p",False,False,False,False
 p,*putput,blow,initial,"p, f",unclear,fuː,sapuː,,,sound-symbolic,False,False,False,False
