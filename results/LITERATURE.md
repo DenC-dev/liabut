@@ -858,7 +858,7 @@ Script: `src/45_addendum17.py`. Outputs in `results/literature/e58_*` and `e59_*
 
 Grimes and Edwards's Central Timor tables carry no Lakalei or Idaté forms, so the obvious test had not been made: does Lakalei-Idate share any innovation that goes back to Proto-Central-Timor? Of the 15 changes with usable data (`e58_ct_innovations.csv`):
 
-- **Proto-Central-Timor innovations: two of four not shared, two unclear.** The first version said none of the four was shared.
+- **Proto-Central-Timor innovations: \*ŋ > g/k not shared, \*R > ∅ unclear.** The first version said none of four was shared. Addendum 27 removes two of the four: \*z > s belongs to single languages, and \*-uR > o is Nuclear Central Timor, without Welaun.
   - \*ŋ > g/k: Lakalei-Idate has *talina* 'ear', *naran* 'name', *sanulu* 'ten'. The one *k*, Lakalei *saˈkulu* 'ten', is probably a Mambae loan.
   - \*z > s: it has *lala* 'path' and *wari* / *huʔan* 'rain'. 'Far' (*arook*, *roon*) has *r* as in Mambae *roo*.
   - Unclear, \*R > ∅: it keeps *r* in 'red', 'water', Idaté *lurik* 'bone' and *oor* 'bamboo', but Mambae keeps it in *mera*, *eer* and *oor* too. Lakalei *rui-n* 'bone' and *rius* 'bathe' lose it. *Morin* 'new' is marked non-cognate in table 04-10.
@@ -891,7 +891,7 @@ Token tests (`e58_token_tests.csv`, both atlases, Lakalei-Idate tokens near-iden
 | \*k > ∅/ʔ : k | 85 : 30 | 6 : 0 | 15 : 28 | 9 : 6 | 0.36 | 0.13 |
 
 - **Reading.** The evidence leans towards **Timor-Babar** and is provisional.
-  - It lacks two innovations reconstructible to Proto-Central-Timor; two more are unclear.
+  - It lacks \*ŋ > g/k, the main innovation of Proto-Central-Timor; \*R > ∅ is unclear (Addendum 27).
   - It has the two changes that separate Timor-Babar from Central Timor. Only Timor-Babar has both: Welaun has \*p > h but \*ŋ > k, and Sika has \*ŋ > n but keeps \*p.
   - Its likenesses to Central Timor are of two kinds: late lenitions it shares with Galoli as well as with Mambae and Kemak, and the vocabulary, which on this evidence reflects contact with Mambae.
   - Welaun is the same case reversed: Central Timor by \*ŋ > k, \*z > s and \*j > l, with an areal \*p > h.
@@ -1051,15 +1051,30 @@ Table: `results/literature/e70_candidates.csv`, assessed by hand from the source
 - **Mandaru, Haan and Liufeto (1998)**, in part: Kemak affixes and negators.
 - **Hull's language page** for the Instituto Nacional de Linguística (archived 2006). He calls Idalaka closely related to Tetum and Habun, with features shared with Galoli. His later view was thus less one-sided than the Ramelaic grouping suggests.
 
+### The 2026 Lakalei word list (read 24 December 2026)
+
+Kline and do Rego Fernandes (2026), ALK1-026: 163 items, Tetun to Lakalei, read in full and tested under the same rules. The list itself is not copied here. **The verdict does not change: not settled.**
+
+- **'No' is *tai*.** This looks like Central Timor: Kemak *tai*, Tokodede *taʔi*, some Mambae *tai* or *tais*. It fails Rule 2 three times. The base is inherited (ACD \*taq₃ 'no, not'), so it is no innovation in itself. Close forms are in Timor-Babar: Galoli and Dadu'a *taik*, Midiki and Kairui *daʔi*. Idaté has *bi* and *laek* instead, and a loan from Mambae or Kemak cannot be excluded.
+- **A correction.** The table first said that the Lakalei word for 'not' had not been reached. It was already in D1 (Klamer 2002), with the same form.
+- **Three words of E70 recur in a second source:** 'cry' *sero*, 'new' *morin* and 'salt' *masi*. The list has no word for 'belly'.
+- **'New' has an older layer.** 'Son-in-law' *manhou* and 'daughter-in-law' *hinhou* match Tetun *mane-foun* and *feto-foun*, literally 'new man' and 'new woman'. They keep \*baqəRu 'new', with \*b > *h*. *Morin* therefore replaced an inherited word. That fits a change shared with Waima'a, Midiki and Naueti, but also a later spread by contact.
+- **No new sound evidence.** The list adds no \*ŋ word, and none of its \*p words that E58 counts has a different outcome. 'Paddy' *are* (\*pajay) has lost \*p as expected; the Central Timor forms were not checked. The E58 and E67 counts are unchanged.
+- **No verb paradigms.** Verbs are given in one form each, so the list cannot supply the grammar that is still missing.
+
+### Hull's later view (reported at second hand)
+
+Greksáková (2018: 122, note 80) reports that Hull (2001b: 99; her 2001a) changed his account: Tokodede, Kemak and Mambae became offshoots of Idalaka, and Idalaka was now grouped with the Fabronic languages. Albuquerque (2009) lists Idalaka as Ramelaic, but also says that the Ramelaic languages descend from Old Idalaka. Hull's article itself has not been read. This concerns who held which view; it is not evidence for either position.
+
 ### What could not be reached, and what it could change (Rule 4)
 
 | Source | Why not reached | What it could change |
 |---|---|---|
-| Kline and do Rego Fernandes, *Lakalei Wordlist and Interview* (Kaipuleohone ALK1-026, 2026, hdl:10125/737824) | The site checks for automated visitors. A person can download it. | New Lakalei field data: more \*p, \*ŋ and \*b words, and whether 'cry', 'new' and 'belly' recur |
 | Klamer's 2002 survey, Idaté and Lakalei word lists and sentences (The Language Archive, hdl:1839/00-0000-0000-001E-A64D-7 and 00-0000-0000-001E-AC54-F) | Archive closed for maintenance on 24 December 2026 | Lakalei negators, prefixes and sentence grammar |
-| Hull (2001b), morphological overview | In print only | **Most likely to matter:** grammar of Lakalei beside every neighbor |
+| Hull (2001b), morphological overview | In print only | **Most likely to matter:** grammar of Lakalei beside every neighbor, and Hull's own later view (p. 99) |
 | Hull (1998), "The basic lexical affinities" | In print only | Hull's own reasons for the Ramelaic group; a longer Lakalei list |
 | Dawson et al. (2014), PARADISEC VD1 | Site refused the connection | Idaté texts, so verb forms in use |
+| dos Santos (2006), *Dialetu idaté* | Undergraduate thesis in Dili; no copy found online | Idaté dialect description, perhaps grammar |
 
 Grammar is the best remaining hope. Lakalei grammar is known here only through Schapper's tables.
 
@@ -1106,6 +1121,7 @@ Grammar is the best remaining hope. Lakalei grammar is known here only through S
 - Fogaça, Helem Andressa de Oliveira. 2013. *Estudo fonético e fonológico do Mambae de Same*. MA thesis, Universidade de Brasília.
 - Fogaça, Jessé Silveira. 2015. *Aspectos gramaticais da língua Makasae de Timor-Leste*. PhD thesis, Universidade de Brasília.
 - Gomes, Sibylle M. et al. 2015. Human settlement history between Sunda and Sahul: a focus on East Timor (Timor-Leste) and the Pleistocenic mtDNA diversity. *BMC Genomics* 16: 70.
+- Greksáková, Zuzana. 2018. *Tetun in Timor-Leste: the role of language contact in its development*. PhD thesis, Universidade de Coimbra.
 - Grimes, Charles E. and Owen Edwards. 2026. *The Austronesian languages of eastern Indonesia and Timor-Leste*. Berlin: Language Science Press.
 - Hull, Geoffrey. 1998. The basic lexical affinities of Timor's Austronesian languages: a preliminary investigation. *Studies in Languages and Cultures of East Timor* 1.
 - Hull, Geoffrey. 1998. The languages of Timor 1772–1997: a literature review. *Studies in Languages and Cultures of East Timor* 1: 1–38.

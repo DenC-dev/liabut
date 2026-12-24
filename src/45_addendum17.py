@@ -37,7 +37,7 @@ TB_OTHER = ["Tetun", "Habu", "ET", "Galoli"]
 NED_LOOKALIKE = 0.34
 
 # (GE table, change, scope within Central Timor, Lakalei-Idate forms, status, Timor-Babar comparanda, class)
-# class: proto_ct_not_shared | proto_ct_unclear | ct_retention_li_tb | partial | shared_not_proto_ct | shared_not_exclusive |
+# class: proto_ct_not_shared | proto_ct_unclear | nuclear_ct_unclear | separate_ct_not_shared | ct_retention_li_tb | partial | shared_not_proto_ct | shared_not_exclusive |
 #        sub_ct_not_shared | no_data
 CODING = [
     ("05-04", "*ŋ > **g/k", "Proto-CT (Mambae, Kemak, Tokodede, Welaun)",
@@ -49,11 +49,11 @@ CODING = [
      "rius/a-rius 'bathe'; morin 'new' is marked non-cognate in table 04-10",
      "Unclear; Mambae keeps r in the same words (mera 'red', eer 'water', oor 'bamboo')",
      "∅ too (E. Tetun, Habun rui-n 'bone'), so the loss does not separate the two sides", "proto_ct_unclear"),
-    ("05-11", "*-uR# > o", "Proto-CT", "telor 'egg' (o, but R kept); Lakalei hiʔon, Idaté yiʔan 'tail'",
+    ("05-11", "*-uR# > o", "Nuclear Central Timor (not Welaun)", "telor 'egg' (o, but R kept); Lakalei hiʔon, Idaté yiʔan 'tail'",
      "Unclear; the vowel is o in 'egg' and in Lakalei 'tail' (cf. Kemak hiʔo-r), but 'egg' keeps r",
-     "Tetun tolun, Habun telin; but Midiki htelo", "proto_ct_unclear"),
-    ("05-14", "*z > s", "Proto-CT, Welaun included", "lal/lala 'path', huʔan/wari 'rain' (no s); arook/roon 'far' (r, cf. C. Mambae roo)",
-     "Not shared in 'path' or 'rain'; 'far' has r on both sides", "d/y (Tetun dalan, dook; Habun yala)", "proto_ct_not_shared"),
+     "Tetun tolun, Habun telin; but Midiki htelo", "nuclear_ct_unclear"),
+    ("05-14", "*z > s", "Each language separately (Welaun s/d, Tokodede s/r)", "lal/lala 'path', huʔan/wari 'rain' (no s); arook/roon 'far' (r, cf. C. Mambae roo)",
+     "Not shared in 'path' or 'rain'; 'far' has r on both sides", "d/y (Tetun dalan, dook; Habun yala); but s in Galolen, Iliʔuun, Tugun", "separate_ct_not_shared"),
     ("05-13", "*j > l", "Nuclear Central Timor (Welaun l/r)",
      "yila/ila 'how much', lelo 'sun', melu-k 'bile' (l); naran, maran, huran (r); inun (n)",
      "Partial (3 l, 3 r)", "r in Tetun, Habun, Eastern Timor; Galoli l/r, like Lakalei-Idate", "partial"),
@@ -285,7 +285,7 @@ def e58():
             word_tests[tgt][v] = dict(TB_type=tb, informative_words=n,
                                       sign_test_p=float(binomtest(tb, n).pvalue) if n else None)
     summ = dict(
-        note="Post hoc (Addendum 17, corrected by Addendum 19). Not part of the pre-registered decision, which stays 'unresolved'.",
+        note="Post hoc (Addendum 17, corrected by Addenda 19 and 27). Not part of the pre-registered decision, which stays 'unresolved'.",
         ct_changes_with_data=int((coding["class"] != "no_data").sum()),
         by_class=coding["class"].value_counts().to_dict(),
         proto_ct_innovations_tested=int(coding["class"].str.startswith("proto_ct_").sum()),
@@ -296,8 +296,8 @@ def e58():
         li_tokens=int((t.G == "LI").sum()), li_tetun_like=int(t[t.G == "LI"].tetun_like.sum()),
         tests={r["target"]: {k: r[k] for k in ("NCT_ct_tb", "Galoli", "TB_other", "LI_non_Tetun_like",
                                                "LI_distinct_etyma", "p_LI_vs_NCT", "p_LI_vs_TB_other")} for r in rows},
-        reading=("Of the four Proto-Central-Timor innovations with data, Lakalei-Idate lacks two (*ŋ > g/k, *z > s); "
-                 "two are unclear (*R > ∅, *-uR > o). Of eleven informative *p and *ŋ words, Idaté has the "
+        reading=("Lakalei-Idate lacks *ŋ > g/k, the main innovation defining Central Timor; *R > ∅ is unclear. "
+                 "*z > s and *-uR > o are not Proto-Central-Timor (Addendum 27). Of eleven informative *p and *ŋ words, Idaté has the "
                  "Timor-Babar reflex in ten and Lakalei in nine; the exceptions are 'blow' in both (possibly sound-symbolic) and "
                  "Lakalei saˈkulu 'ten' (possibly a loan). Token p-values count one word many times and should not "
                  "be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not "
