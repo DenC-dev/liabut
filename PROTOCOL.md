@@ -870,3 +870,12 @@ Written and committed before any new source was opened for this addendum. Known 
 - **Rule 3, the verdict.** B or C is *settled* with two independent diagnostics on one side and none on the other; it *leans* with one and none. Diagnostics on both sides, or none on either, means **not settled**.
 - **Rule 4, when it cannot be settled from available material.** If the verdict is *not settled* after every source that can be reached has been searched, the report says so, and names each source that could not be reached and what it could still change. This is a legitimate end, not a failure to finish.
 - **Search.** Every candidate found is listed, also those that fail and those that favor the other side. Negative statements ("not found in Central Timor") are made only from sources actually read.
+
+### Addendum 27 (2026-12-24): two changes wrongly called Proto-Central-Timor (corrects E58)
+
+Written after the results were known. A correction, not a new test.
+
+- **\*z > *s*.** E58 classed it as Proto-Central-Timor. Grimes and Edwards (2026, ch. 5) list it only under Welaun, Kemak, Tokodede and Mambae one by one, with different outcomes in Welaun and Tokodede, and their table 04-21 shows *s* in Galolen, Ili'uun and Tugun as well. It is no longer counted.
+- **\*-uR# > *o*.** They place it in Nuclear Central Timor, which excludes Welaun. It stays unclear for Lakalei-Idate and no longer counts as Proto-Central-Timor.
+- **What is left.** Lakalei-Idate lacks \*ŋ > g/k, the change they call the strongest evidence for Central Timor; \*R > ∅ is unclear. "Two of the four" becomes "one missing innovation" wherever it was said, except in earlier addenda, which stand as written. Rule 1 of Addendum 26 rested on the same mistake and was not met anyway.
+- The reading gets weaker, not different. C1 stays **unresolved**.
