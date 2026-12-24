@@ -1046,7 +1046,7 @@ Table: `results/literature/e70_candidates.csv`, assessed by hand from the source
 ### New sources
 
 - **Purwa et al. (1994)**, read in full from the scan's text, which has many recognition errors. A grammar of Laclubar Idaté with ten speakers.
-- **Grimes and Edwards (2026)**, the chapters on Timor-Babar and Central Timor. They say that Lakalei-Idate may belong with Eastern Timor, and that \*p weakening is very weak evidence.
+- **Grimes and Edwards (2026)**, the chapters on Timor-Babar and Central Timor. They say that Lakalei-Idate may belong with Eastern Timor. They define Timor-Babar by \*p > *h*, a change they find only there in the region (ch. 4). They call the weakening of \*p very weak evidence only for a larger group that would join Timor-Babar with Ambon-Seram, Aru, Banda and Seram-Tanimbar-Bomberai (§13.1).
 - **Schapper (2020)**, preprint: prefixes and suffixes for the languages of eastern Timor. Its Lakalei data come from Hull (2001b).
 - **Mandaru, Haan and Liufeto (1998)**, in part: Kemak affixes and negators.
 - **Hull's language page** for the Instituto Nacional de Linguística (archived 2006). He calls Idalaka closely related to Tetum and Habun, with features shared with Galoli. His later view was thus less one-sided than the Ramelaic grouping suggests.
