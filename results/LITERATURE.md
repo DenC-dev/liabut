@@ -909,6 +909,21 @@ Token tests (`e58_token_tests.csv`, both atlases, Lakalei-Idate tokens near-iden
 - **Not Indonesian.** Indonesian *putih* cannot give *b-…-n*.
 - **Reading.** Idaté /butin/ is inherited. The LOAN-INDONESIAN codes on `idat1237-white-1` (*puˈtin*) and `idat1237-hot-1` (*panɑs*) are false positives, triggered by the Dawson list's [p], an allophone of /b/ (Alcantara 2015:142). Because the change is regular on both sides of the dispute, the item says nothing about C1. The exclusions stay in place so the principal estimates are unchanged.
 
+## Thirteenth round: Idaté and Lakalei separately (Addendum 20)
+
+Script: `src/47_addendum20_separate.py`. Rules for E60 and E61 were committed before the run. Output: `e60_e61_separate.json`.
+
+| Coding | Idaté list | D (95% interval) | Pair similarity : next best | Pair support |
+|---|---|---|---|---|
+| LexStat | Klamer | 0.078 (0.028 to 0.134) | 0.70 : 0.53 | 99.9% |
+| LexStat | Dawson | 0.069 (-0.001 to 0.139) | 0.66 : 0.56 | 97.0% |
+| SCA | Klamer | 0.039 (-0.015 to 0.093) | 0.70 : 0.58 | 98.0% |
+| SCA | Dawson | -0.003 (-0.079 to 0.071) | 0.66 : 0.58 | 92.5% |
+
+- **E60: a difference in affiliation is not established.** D is above 0 in one of four runs. Under LexStat the difference sits in the less stable concepts (0.113, 0.049 to 0.186; and 0.092, 0.001 to 0.182) and is not found in the stable ones, which would point to contact.
+- **E61: the pair is not supported under the declared rule**, which needed 95% in all four runs and got it in three. Each is still the other's closest list in every run on all concepts.
+- **E62, descriptive** (`e62_idate_lakalei_sounds.csv`). Where the two differ on \*R, Lakalei has lost it and Idaté kept it ('bone', 'fry'), the same direction as Edwards (2018) reports for initial \*R. Laclubar Idaté (Ferreira 2005, digitized in the Out of Papua database, CC BY-NC 4.0) adds *usar* 'navel' < \*pusəj, with \*p lost.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
