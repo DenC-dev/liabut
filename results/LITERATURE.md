@@ -1220,7 +1220,7 @@ E77 appears to be new. If right, Galoli has the same two labial changes as Lakal
 - Bracks, Christoph and Owen Edwards. 2026. The languages of Atauro Island. *Oceanic Linguistics* 65(1): 94–128.
 - dos Santos, Hercu Pereira. 2006. *Dialetu idaté*. Undergraduate thesis, Universidade Timor Lorosa’e.
 - Ferreira, Luísa. 2005. *Ma Ta Su’ar Idate, Mai Ita Koalia Idate*. Timor Loro Sa’e-Nippon Culture Center.
-- Capell, Arthur. 1944. Peoples and languages of Timor. *Oceania* 14(4): 311–337.
+- Capell, Arthur. 1944. Peoples and languages of Timor. *Oceania* 14(4): 311–337; 15(1): 19–48.
 - Carvalho (2001), as cited in J. Fogaça (2015); not seen.
 - Donohue, Mark and Charles E. Grimes. 2008. Yet more on the position of the languages of eastern Indonesia and East Timor. *Oceanic Linguistics* 47(1): 114–158.
 - de Jesus, Gabriel and Sérgio Nunes. 2024. Data collection pipeline for low-resource languages: a case study on constructing a Tetun text corpus. *LREC-COLING 2024*, 4368–4380.

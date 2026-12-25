@@ -72,6 +72,16 @@ The other listed meanings were not found in the pages read. New words that can b
 
 **Where this leaves the claim.** The part about the numerals is now better supported than before. The part about \*p outside the numerals is still short of its own rule, and *hihir* is its first possible counterexample.
 
+## Third result: Capell 1944
+
+Read on 25 December 2026 from the machine-read text: the comparative word list (*Oceania* 14(4): 332–337) and, in the second part (15(1)), the pages on Galoli sound changes and on numerals (pp. 21–22, 24–27, 41–42). The rest was not read.
+
+**Capell states the opposite rule.** His table (p. 22) gives Galoli *h* for \*p at the start of a word and between vowels, with *p* as a second outcome between vowels. The Galoli words with *h* that he gives for it (p. 25) are 'four' (*i-ha:t*), 'how many' and 'seven', all from the numeral series. For 'hunger', on the same page, his Galoli form has no *h*.
+
+**He saw that 'eight' does not fit.** He calls its form irregular and doubts that it continues \*walu at all (p. 27), partly because the \*l is lost too, and gives no reason for the *h*. The prefix account would explain the *h*, but not the lost \*l. His pages on numerals (pp. 41–42) discuss prefixes in Waimaha, Leti and Kisar, not the Galoli *i-*.
+
+**What it adds to the test.** The word list has *h* in 4, 7 and 8 (*iˈhait*, *iˈhitu*, *iˈhau*) and none in 3 (*iˈtelu*), which is a third source for prediction 3. It has 'hungry' without *h* (*-abˈla*), already counted. It has no new \*p word, with or without *h*, and no word for 'choose'. The count stays at three, and **"not tested" stands**.
+
 ## The proposal
 
 **Galoli lost \*p.** Eight words outside the numeral series have nothing where \*p was (one more, *hihir* 'choose', may have *h* for it): *aur* 'lime', *miis* 'thin', *aas* 'mango', *elun* 'gall', *niʔi* 'bat', *edan* 'pandanus', *-anan* 'shoot', *-blá* 'hungry'. The *h* of 'four', 'seven', 'eight' and 'how much' is part of the old numeral prefix:
@@ -85,7 +95,7 @@ The other listed meanings were not found in the pages read. New words that can b
 
 Galoli has *h* where its relatives have a glottal stop, between the prefix and a vowel. \*p cannot explain 'eight', which comes from \*walu.
 
-**What is new and what is not.** Schapper (2020: note 9) already takes the *i-* of Galoli 'two' to 'five' as the fossil prefix, but divides 'four' as *i-haat*, with the *h* in the root. Edwards (2021: table 3.18) prints *ih-aat* beside *i-hitu* and *i-hila*. Edwards (2018) gives zero and *h* for \*p, and Grimes and Edwards (2026, table 04-01) mark the *h* as \*p. No source was found that assigns all four *h*s to the prefix and concludes that Galoli lost \*p outright. Hull et al. 2003, da Silva 1900 and 1905 and Capell 1944 could not be read (da Silva 1903 was, in part), so one of them may say it.
+**What is new and what is not.** Schapper (2020: note 9) already takes the *i-* of Galoli 'two' to 'five' as the fossil prefix, but divides 'four' as *i-haat*, with the *h* in the root. Edwards (2021: table 3.18) prints *ih-aat* beside *i-hitu* and *i-hila*. Edwards (2018) gives zero and *h* for \*p, and Grimes and Edwards (2026, table 04-01) mark the *h* as \*p. Capell (1944) gives \*p > *h* for Galoli and leaves the *h* of 'eight' unexplained. No source was found that assigns all four *h*s to the prefix and concludes that Galoli lost \*p outright. Hull et al. 2003 and da Silva 1900 and 1905 could not be read, and da Silva 1903 and Capell 1944 were read only in part, so one of them may say it.
 
 **What follows if it is right.**
 
@@ -97,4 +107,4 @@ Galoli has *h* where its relatives have a glottal stop, between the prefix and a
 
 **Ideas tried in this round: six.** One dropped before any rules were written (*w* for \*p in 'fire'), E74, its subsidiary claim about place, E75, E76 and this one. Five failed.
 
-Sources read online on 25 December 2026: Hinton, *The languages of Wetar* (doi:10.15144/PL-503.105); Hull, *Timorese plant names and their origins*; Hull, *The languages* (archived copy, asianlang.mq.edu.au); Schapper 2020; and fourteen Galoli school books (RUMACCC, University of Melbourne, 2012 and 2013). Added later that day: da Silva 1903 (HathiTrust, hvd.hnjmcs).
+Sources read online on 25 December 2026: Hinton, *The languages of Wetar* (doi:10.15144/PL-503.105); Hull, *Timorese plant names and their origins*; Hull, *The languages* (archived copy, asianlang.mq.edu.au); Schapper 2020; and fourteen Galoli school books (RUMACCC, University of Melbourne, 2012 and 2013). Added later that day: da Silva 1903 (HathiTrust, hvd.hnjmcs) and Capell, *Peoples and languages of Timor*, *Oceania* 14(4): 311–337 and 15(1): 19–48 (JSTOR 40328034 and 40328039).
