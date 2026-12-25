@@ -36,3 +36,17 @@ Committed on 25 December 2026, before the word lists and languages named under "
 ### What would follow
 
 If H stands, \*b > *h* in Lakalei-Idate came after \*p had left *h*, or \*p never passed through *h*. E72 (T3, T4) had noted this order for these two languages only. H does not place them by itself, and it cannot change the C1 decision, which stays **unresolved**.
+
+## Result, after the rules
+
+**Dropped, by the rule declared above.** Makuva, at the eastern tip of Timor, has *h* for both sounds at the start of a word: *hene* 'pandanus' and *huter* 'navel' (\*p), *haku* 'stone' and *heli* 'buy' (\*b). Van Engelenhoven (2009: 417–424) gives the forms and already says that this merger is "exclusive to Makuva". So the claim is false as stated, and what is true in it was in print. The study had cited the \*b half of this from the same pages (E66) without the \*p half.
+
+| Test | Result |
+|---|---|
+| 1. Galoli | **Holds.** Five \*p words that are not numerals: *aur* 'lime', *miis* 'thin', *niʔi* 'bat', *aas* 'mango', *elun* 'gall'. None has *h*, though Tetun has *haas* 'mango'. *Ihao* 'eight' has *h* without any \*p. Talur, the Galoli of Wetar, has *ʔun* 'tree' |
+| 2. Outside the region | **Fails.** Most \*b > *h* languages of Seram and Ambon have lost \*p or have *f* or *w* (Boano, Saleman, Larike, Laha, Seit, Manipa, Batu Merah, Asilulu, Paulohi, Teluti), but Manusela (*hila* 'how much', *hitu* 'seven') and Saparua (*halal* 'rice', *hitu*) have *h* for both |
+| 3. Counterexamples | None among 265 Austronesian varieties in LexiRumah (`e74_scan.csv`; 28 have *h* for \*b in two words), but LexiRumah has no Makuva list. **Makuva** is one, in the region |
+| 4. Place, three split groups | **Not shown.** 41 km against 56 km expected, p = 0.07 |
+| 5. Place, inside Mambae | **Not shown.** 26 km against 32 km expected, p = 0.09. The *f* area does cut across Fogaça's groups: all four Central varieties and Letefoho, a South variety |
+
+**What is left.** The *h* of Galoli *i-haat* 'four', *i-hitu* 'seven' and *i-hila* 'how much' is better read as the old numeral prefix (Iliʔuun *haʔ-*, Tugun *faʔ-*, Daduʔa *waʔ-*) than as \*p. Grimes and Edwards (2026, table 04-01) mark it as \*p. *Hinila* 'when' has *h* as well and contains the same root as 'how much'. On this reading Galoli has simply lost \*p, as Lakalei and Idaté have. No published statement of this was found, but Edwards (2021, table 3.18) already divides one of the forms as *ih-aat*.
