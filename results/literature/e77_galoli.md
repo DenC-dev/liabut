@@ -42,9 +42,39 @@ Committed on 25 December 2026. E74 (test 1) suggested this from LexiRumah and th
 
 Words set aside: *banas* 'warm', *buti* 'white', *benu* 'full' (\*ma-); *umbla* 'rice', a Moluccan loan (Hull 2006: 18); *muʔu* 'banana' and *imorin* 'fire', other words. No Galoli word with *h* for \*p was found outside the numerals, 'how much' and 'when'.
 
+## Second result: da Silva 1903
+
+Read on 25 December 2026: 60 of the 288 pages (Portuguese and facing Galoli), most of them chosen by searching the whole book's Portuguese for about 70 meanings, and search excerpts from others. The text is the scan's machine-read text; the page with 'seventy' was checked against the image. The rest of the book has not been read page by page.
+
+**The numerals support the claim (prediction 4 met for 'seventy').**
+
+| | with the prefix | in the tens, without it |
+|---|---|---|
+| 3 | *itelo* | *telo nulo* 30 (p. 35) |
+| 4 | *ihaate* (pp. 113, 115) | *áate nulo* 40 (pp. 13, 257, 281) |
+| 7 | *ihito* (pp. 67, 103, 135) | ***ito nulo* 70** (p. 15) |
+| 8 | *ihau* (pp. 71, 135) | 'eighty' not found |
+
+Where the prefix is absent, so is the *h*. This also weakens the idea that 'four' and 'seven' are the Tetun words *haat* and *hitu*, whose *h* stays in the tens. 'Forty' suggested the prediction, so only 'seventy' tests it. 'Four', 'seven' and 'eight times' were not found.
+
+**One form goes the other way.** 'Four thousand' is *rihum háate* (p. 15), with *h* and without *i-*, beside *rihum ilima* 'five thousand' (p. 279). Since *rihum* takes the prefixed numeral, *háate* can be *ihaate* with its first vowel lost, but that is an explanation after the fact.
+
+**The word count is still short: "not tested" stands.**
+
+| Meaning | Form | Judged |
+|---|---|---|
+| hungry | *na-blá* (p. 113) < \*ma-lapaR | **No *h*.** The third new word. LexiRumah has it too (*rabalaː*), but E74 did not count it |
+| choose | *hihir* (pp. 17, 25, 37, 87) | **Has *h*.** Possibly \*piliq, which would count against the claim. Undecided: *r* for \*l is not regular in Galoli (*lima*, *telo*, *lanit*), and Daduʔa has *hihi* 'choose' beside *rili*. It is not the same as Tetun *hili*, so it is not set aside as a loan |
+| carry on the shoulder | *san* (pp. 37, 279), perhaps < \*pasaqaN | Set aside: the whole first syllable is gone, as if it were a prefix |
+| fire, navel, strike, nail, ash | *imorin*, none, *héas*, *neta*, *ahum* | Other words, or not found |
+
+The other listed meanings were not found in the pages read. New words that can be judged: three without *h* (*edan*, *-anan*, *-blá*), or three of four if *hihir* is \*piliq. Five were needed.
+
+**Where this leaves the claim.** The part about the numerals is now better supported than before. The part about \*p outside the numerals is still short of its own rule, and *hihir* is its first possible counterexample.
+
 ## The proposal
 
-**Galoli lost \*p.** All seven words outside the numeral series that can be judged have nothing where \*p was: *aur* 'lime', *miis* 'thin', *aas* 'mango', *elun* 'gall', *niʔi* 'bat', *edan* 'pandanus', *-anan* 'shoot'. The *h* of 'four', 'seven', 'eight' and 'how much' is part of the old numeral prefix:
+**Galoli lost \*p.** Eight words outside the numeral series have nothing where \*p was (one more, *hihir* 'choose', may have *h* for it): *aur* 'lime', *miis* 'thin', *aas* 'mango', *elun* 'gall', *niʔi* 'bat', *edan* 'pandanus', *-anan* 'shoot', *-blá* 'hungry'. The *h* of 'four', 'seven', 'eight' and 'how much' is part of the old numeral prefix:
 
 | | 4 | 7 | 8 | how much | before a consonant (3) |
 |---|---|---|---|---|---|
@@ -55,7 +85,7 @@ Words set aside: *banas* 'warm', *buti* 'white', *benu* 'full' (\*ma-); *umbla* 
 
 Galoli has *h* where its relatives have a glottal stop, between the prefix and a vowel. \*p cannot explain 'eight', which comes from \*walu.
 
-**What is new and what is not.** Schapper (2020: note 9) already takes the *i-* of Galoli 'two' to 'five' as the fossil prefix, but divides 'four' as *i-haat*, with the *h* in the root. Edwards (2021: table 3.18) prints *ih-aat* beside *i-hitu* and *i-hila*. Edwards (2018) gives zero and *h* for \*p, and Grimes and Edwards (2026, table 04-01) mark the *h* as \*p. No source was found that assigns all four *h*s to the prefix and concludes that Galoli lost \*p outright. Hull et al. 2003, da Silva 1900 and 1905 and Capell 1944 could not be read, so one of them may say it.
+**What is new and what is not.** Schapper (2020: note 9) already takes the *i-* of Galoli 'two' to 'five' as the fossil prefix, but divides 'four' as *i-haat*, with the *h* in the root. Edwards (2021: table 3.18) prints *ih-aat* beside *i-hitu* and *i-hila*. Edwards (2018) gives zero and *h* for \*p, and Grimes and Edwards (2026, table 04-01) mark the *h* as \*p. No source was found that assigns all four *h*s to the prefix and concludes that Galoli lost \*p outright. Hull et al. 2003, da Silva 1900 and 1905 and Capell 1944 could not be read (da Silva 1903 was, in part), so one of them may say it.
 
 **What follows if it is right.**
 
@@ -67,4 +97,4 @@ Galoli has *h* where its relatives have a glottal stop, between the prefix and a
 
 **Ideas tried in this round: six.** One dropped before any rules were written (*w* for \*p in 'fire'), E74, its subsidiary claim about place, E75, E76 and this one. Five failed.
 
-Sources read online on 25 December 2026: Hinton, *The languages of Wetar* (doi:10.15144/PL-503.105); Hull, *Timorese plant names and their origins*; Hull, *The languages* (archived copy, asianlang.mq.edu.au); Schapper 2020; and fourteen Galoli school books (RUMACCC, University of Melbourne, 2012 and 2013).
+Sources read online on 25 December 2026: Hinton, *The languages of Wetar* (doi:10.15144/PL-503.105); Hull, *Timorese plant names and their origins*; Hull, *The languages* (archived copy, asianlang.mq.edu.au); Schapper 2020; and fourteen Galoli school books (RUMACCC, University of Melbourne, 2012 and 2013). Added later that day: da Silva 1903 (HathiTrust, hvd.hnjmcs).
