@@ -1,0 +1,367 @@
+{
+ "laka1255": {
+  "all": {
+   "Mambae": {
+    "same": 20,
+    "of": 26,
+    "rate": 0.769,
+    "first": 0.45
+   },
+   "Iliʔuun": {
+    "same": 12,
+    "of": 17,
+    "rate": 0.706,
+    "first": 0.179
+   },
+   "Tokodede": {
+    "same": 11,
+    "of": 16,
+    "rate": 0.688,
+    "first": 0.1
+   },
+   "Kemak": {
+    "same": 18,
+    "of": 27,
+    "rate": 0.667,
+    "first": 0.045
+   },
+   "Midiki": {
+    "same": 14,
+    "of": 21,
+    "rate": 0.667,
+    "first": 0.076
+   },
+   "Galoli": {
+    "same": 12,
+    "of": 19,
+    "rate": 0.632,
+    "first": 0.044
+   },
+   "Habu": {
+    "same": 15,
+    "of": 24,
+    "rate": 0.625,
+    "first": 0.05
+   },
+   "Daduʔa": {
+    "same": 11,
+    "of": 18,
+    "rate": 0.611,
+    "first": 0.048
+   },
+   "Naueti": {
+    "same": 8,
+    "of": 16,
+    "rate": 0.5,
+    "first": 0.007
+   },
+   "Welaun": {
+    "same": 11,
+    "of": 24,
+    "rate": 0.458,
+    "first": 0.001
+   },
+   "Tetun": {
+    "same": 10,
+    "of": 25,
+    "rate": 0.4,
+    "first": 0.0
+   }
+  },
+  "without_p_b": {
+   "Mambae": {
+    "same": 15,
+    "of": 19,
+    "rate": 0.789,
+    "first": 0.373
+   },
+   "Midiki": {
+    "same": 14,
+    "of": 18,
+    "rate": 0.778,
+    "first": 0.283
+   },
+   "Habu": {
+    "same": 15,
+    "of": 20,
+    "rate": 0.75,
+    "first": 0.217
+   },
+   "Daduʔa": {
+    "same": 10,
+    "of": 15,
+    "rate": 0.667,
+    "first": 0.069
+   },
+   "Kemak": {
+    "same": 13,
+    "of": 20,
+    "rate": 0.65,
+    "first": 0.051
+   },
+   "Welaun": {
+    "same": 10,
+    "of": 19,
+    "rate": 0.526,
+    "first": 0.001
+   },
+   "Tetun": {
+    "same": 9,
+    "of": 18,
+    "rate": 0.5,
+    "first": 0.006
+   }
+  },
+  "without_tetun_like": {}
+ },
+ "idat1237": {
+  "all": {
+   "Mambae": {
+    "same": 15,
+    "of": 24,
+    "rate": 0.625,
+    "first": 0.277
+   },
+   "Iliʔuun": {
+    "same": 11,
+    "of": 18,
+    "rate": 0.611,
+    "first": 0.29
+   },
+   "Kemak": {
+    "same": 16,
+    "of": 27,
+    "rate": 0.593,
+    "first": 0.201
+   },
+   "Daduʔa": {
+    "same": 11,
+    "of": 21,
+    "rate": 0.524,
+    "first": 0.063
+   },
+   "Tetun": {
+    "same": 15,
+    "of": 29,
+    "rate": 0.517,
+    "first": 0.107
+   },
+   "Habu": {
+    "same": 12,
+    "of": 25,
+    "rate": 0.48,
+    "first": 0.02
+   },
+   "Galoli": {
+    "same": 9,
+    "of": 19,
+    "rate": 0.474,
+    "first": 0.022
+   },
+   "Welaun": {
+    "same": 9,
+    "of": 21,
+    "rate": 0.429,
+    "first": 0.013
+   },
+   "Midiki": {
+    "same": 8,
+    "of": 20,
+    "rate": 0.4,
+    "first": 0.002
+   },
+   "Naueti": {
+    "same": 6,
+    "of": 16,
+    "rate": 0.375,
+    "first": 0.005
+   }
+  },
+  "without_p_b": {
+   "Tetun": {
+    "same": 14,
+    "of": 22,
+    "rate": 0.636,
+    "first": 0.451
+   },
+   "Daduʔa": {
+    "same": 10,
+    "of": 17,
+    "rate": 0.588,
+    "first": 0.266
+   },
+   "Mambae": {
+    "same": 10,
+    "of": 18,
+    "rate": 0.556,
+    "first": 0.085
+   },
+   "Habu": {
+    "same": 12,
+    "of": 22,
+    "rate": 0.545,
+    "first": 0.032
+   },
+   "Kemak": {
+    "same": 11,
+    "of": 21,
+    "rate": 0.524,
+    "first": 0.118
+   },
+   "Welaun": {
+    "same": 8,
+    "of": 16,
+    "rate": 0.5,
+    "first": 0.034
+   },
+   "Midiki": {
+    "same": 8,
+    "of": 17,
+    "rate": 0.471,
+    "first": 0.014
+   }
+  },
+  "without_tetun_like": {
+   "Mambae": {
+    "same": 9,
+    "of": 15,
+    "rate": 0.6,
+    "first": 0.521
+   },
+   "Kemak": {
+    "same": 9,
+    "of": 15,
+    "rate": 0.6,
+    "first": 0.463
+   },
+   "Tetun": {
+    "same": 4,
+    "of": 15,
+    "rate": 0.267,
+    "first": 0.016
+   }
+  }
+ },
+ "idat1237-cribas": {
+  "all": {
+   "Iliʔuun": {
+    "same": 11,
+    "of": 15,
+    "rate": 0.733,
+    "first": 0.435
+   },
+   "Mambae": {
+    "same": 15,
+    "of": 22,
+    "rate": 0.682,
+    "first": 0.167
+   },
+   "Kemak": {
+    "same": 16,
+    "of": 24,
+    "rate": 0.667,
+    "first": 0.101
+   },
+   "Welaun": {
+    "same": 12,
+    "of": 19,
+    "rate": 0.632,
+    "first": 0.159
+   },
+   "Midiki": {
+    "same": 12,
+    "of": 20,
+    "rate": 0.6,
+    "first": 0.029
+   },
+   "Habu": {
+    "same": 13,
+    "of": 22,
+    "rate": 0.591,
+    "first": 0.034
+   },
+   "Galoli": {
+    "same": 10,
+    "of": 17,
+    "rate": 0.588,
+    "first": 0.034
+   },
+   "Tetun": {
+    "same": 13,
+    "of": 23,
+    "rate": 0.565,
+    "first": 0.035
+   },
+   "Daduʔa": {
+    "same": 12,
+    "of": 22,
+    "rate": 0.545,
+    "first": 0.004
+   },
+   "Naueti": {
+    "same": 7,
+    "of": 15,
+    "rate": 0.467,
+    "first": 0.001
+   }
+  },
+  "without_p_b": {
+   "Mambae": {
+    "same": 13,
+    "of": 19,
+    "rate": 0.684,
+    "first": 0.174
+   },
+   "Welaun": {
+    "same": 10,
+    "of": 15,
+    "rate": 0.667,
+    "first": 0.207
+   },
+   "Tetun": {
+    "same": 12,
+    "of": 18,
+    "rate": 0.667,
+    "first": 0.228
+   },
+   "Midiki": {
+    "same": 12,
+    "of": 18,
+    "rate": 0.667,
+    "first": 0.152
+   },
+   "Kemak": {
+    "same": 13,
+    "of": 20,
+    "rate": 0.65,
+    "first": 0.122
+   },
+   "Habu": {
+    "same": 13,
+    "of": 20,
+    "rate": 0.65,
+    "first": 0.064
+   },
+   "Daduʔa": {
+    "same": 11,
+    "of": 18,
+    "rate": 0.611,
+    "first": 0.053
+   }
+  },
+  "without_tetun_like": {
+   "Kemak": {
+    "same": 10,
+    "of": 16,
+    "rate": 0.625,
+    "first": 0.804
+   },
+   "Mambae": {
+    "same": 9,
+    "of": 16,
+    "rate": 0.562,
+    "first": 0.196
+   }
+  }
+ }
+}

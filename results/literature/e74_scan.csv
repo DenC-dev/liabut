@@ -1,0 +1,266 @@
+Lect_ID,Name,b_words,b_h,p_words,p_h,both_h,b_forms,p_forms
+alor1247-bana,"Alorese, Bana",4,0,2,0,False,*bulan wulaŋ; *batu watɔ; *bulu wuluk; *babuy wawɛ,*pusəj puhɔr; *pija pira
+alor1247-baran,"Alorese, Baranusa",3,0,2,0,False,*bulan fulaŋ; *batu fato; *bulu wuˈluk,*pusəj kaˈpuˌhɔr; *pija pirːa
+alor1247-baran-YS,"Alorese, Baranusa",4,0,2,0,False,*bulan wulaŋ; *batu watɔ; *bulu wuluk; *babuy wawe,*pahuq pao; *pusəj kapuhɔr
+alor1247-beaon,"Alorese, Beaong Onong",5,0,2,0,False,*bulan wulaŋ; *batu wato; *bulu warɛŋ_uluka; *babuy wawe; *bəli weliŋ,*pahuq pao; *pusəj kapuhɔr
+alor1247-besar,"Alorese, Alor-Besar",5,0,4,0,False,*bulan fulaŋ; *batu fatɔ; *bulu fuˈlukuŋ; *babuy fafe; *bəli feliŋ,*pajay pari; *pahuq pao; *pusəj kapuˈhɔrɔŋ; *pija pira
+alor1247-buaya,"Alorese, Buaya",5,0,3,0,False,*bulan fulaŋ; *batu fato; *bulu fulukuŋ; *babuy fafe; *bəli feli,*pahuq pao; *pusəj kəpuhoru; *pija pira
+alor1247-dulol,"Alorese, Dulolong",3,0,3,0,False,*bulan fulaŋ; *batu fato; *babuy fafe,*pajay pari; *pahuq pao; *pusəj kəpuhoruŋ
+alor1247-helan,"Alorese, Helandohi",4,0,3,0,False,*bulan wulaŋ; *batu watɔ; *bulu wuluk; *babuy wawe,*pajay pare; *pusəj puhɔr; *pija pira
+alor1247-kecil,"Alorese, Kecil",4,0,4,0,False,*bulan fulaŋ; *batu fato; *bulu fulukuŋ; *babuy fafe,*pajay pari; *pahuq pao; *pusəj kəpuhɔrɔŋ; *pija pira
+alor1247-maric,"Alorese, Marica",5,0,3,0,False,*bulan ulaŋ; *batu watɔ; *bulu ulːu; *babuy wawe; *bəli weliŋ,*pahuq pao; *pusəj kəpuhɔr; *pija pirːa
+alor1247-munas,"Alorese, Munaseli",5,0,3,0,False,*bulan wulaŋ; *batu watɔ; *bulu wuluk; *babuy wawe; *bəli weliŋ,*pajay pare_ˈnawaŋ; *pusəj puhɔr; *pija pira
+alor1247-pandai,"Alorese, Pandai",5,0,3,0,False,*bulan wulaŋ; *batu watɔ; *bulu wuluk; *babuy wawe; *bəli weliŋ,*pahuq pao; *pusəj puhor; *pija pira
+alor1247-terna,"Alorese, Ternate",5,0,3,0,False,*bulan fulaŋ; *batu fato; *buaq buah; *bulu fulukuŋ; *babuy fafe,*pajay pari; *pahuq pao; *pusəj kəpuhɔruŋ
+alor1247-waila,"Alorese, Wailawar",4,0,4,0,False,*bulan wulaŋ; *batu watɔ; *bulu wulu; *babuy wawe,*pajay pare; *pahuq pao; *pusəj puhɔr; *pija pira
+bara1372,"Laiyolo, Barang-Barang",4,0,2,0,False,*bulu bulu; *bulan bula; *batu batu; *babuy bafu,*puqun puʔu; *piliq lapiliki
+batu1258,Batuley,2,0,0,0,False,*babuy ɸaeɸ; *bulan ɸulan,
+bedo1237,Bedoanas,1,0,0,0,False,*batu uat,
+bima1247,Bima,2,0,5,0,False,*buaq wua; *babuy wawi,*puqun fuʔu; *pajay fare; *pija pila; *pəñu fonu; *panaq fana
+bino1238,"Tukang Besi, Binongko",3,0,2,1,False,*bulu fulu; *bituqən fituʔo; *batu watu,*puqun huʔu; *piliq pili
+bino1238-popal,"Tukang Besi, Binongko Popalia",4,0,0,0,False,*bulu ˈβulu; *bituqən βiˈtuʔɔ; *batu ˈβatu; *babuy ˈbabi,
+bobo1254,Bobot,4,0,1,0,False,*bulan vulan; *batu vatḁ; *buaq ai_vuan; *bulu vulin,*panaq bana
+bone1254,Bonerate,3,0,3,2,False,*bulu ˈwulu; *bituqən wiˈtuo; *batu ˈwatu,*puqun huʔu; *piliq ˈpili; *pəñu ˈhonu
+bone1254-kalao,"Bonerate, Kalaotoa",3,0,2,1,False,*bulu ˈvulu; *bituqən viˈtuo; *batu ˈvatu,*puqun huʔu; *piliq pili
+bura1274,"Cia-Cia, Burangasi",4,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko,*puqun pukuano_sau; *piliq pili; *panaq pipana
+buru1303,Buru,4,0,5,0,False,*bulan fula+n; *batu fatu; *buaq fua+n; *babuy fafu,*puqun kau; *pajay pala; *pusəj puse+n; *pija pila; *pəñu penu
+buso1238,Busoa,4,0,3,1,False,*bulan wula; *buaq wua; *bulu wulu; *babuy wewi,*puqun puhu; *pusəj puhe; *pəñu ponu
+cent2072,Central Masela,2,0,0,0,False,*bulan ˈvol+e; *bulu ˈwul+li,
+cent2355-boaw,"Nage, Central",3,0,0,0,False,*babuy wawi; *batu watu; *bulan wula,
+ciac1237-bahar,"Cia-Cia, Bahari",4,0,1,0,False,*bulu βulu_manu; *buaq βua; *bulan βulaβo; *bituqən βit͡ʃuko,*panaq pipana
+ciac1237-bangu,"Cia-Cia, Bangun",3,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula,*puqun sau; *piliq pili; *panaq pipana
+ciac1237-batu,"Cia-Cia, Batu Atas",4,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko,*puqun sau; *piliq pili; *panaq pipana
+ciac1237-batua,"Cia-Cia, Batu Atas",3,0,1,0,False,*buaq wua; *bulan wula; *bulu wulu,*puqun puku
+ciac1237-bola,"Cia-Cia, Bola",3,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula,*puqun sau; *piliq pili; *panaq pipana
+ciac1237-gonda,"Cia-Cia, Gonda Baru",5,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko; *batu vat͡ʃu,*pusəj puhe; *puqun pukuno_sau; *panaq pana
+ciac1237-gunun,"Cia-Cia, Gunung Sejuk",5,0,4,0,False,*bulu vulu; *buaq vua; *bulan vula; *bituqən vit͡ʃuko; *batu vat͡ʃu,*pusəj puhe; *puqun sau; *piliq pili; *panaq pana
+ciac1237-kaind,"Cia-Cia, Kaindea",6,0,4,0,False,*bulu wulu; *buaq wua; *bulan wula; *bituqən wit͡ʃuko; *batu wat͡ʃu; *babuy wawi,*puqun puku; *piliq pili; *panaq pipana; *pəñu ponu
+ciac1237-kaisa,"Cia-Cia, Kaisabu Baru",4,0,1,0,False,*bulu ˈβulu; *bulan ˈβula; *batu ˈβatu; *babuy ˈβaβi,*puqun ˈxapu
+ciac1237-kaong,"Cia-Cia, Kaongkeongkea",4,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko,*pusəj puhe; *puqun sau; *panaq pipana
+ciac1237-karya,"Cia-Cia, Karya Baru",5,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko; *batu βat͡ʃu,*pusəj puhe; *piliq pili; *panaq pana
+ciac1237-kase,"Cia-Cia, Kase",5,0,4,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko; *batu βat͡ʃu,*pusəj puhe; *puqun sau; *piliq pili; *panaq pana
+ciac1237-kondo,"Cia-Cia, Kondowa",3,0,3,0,False,*buaq βua; *bituqən βit͡ʃuko; *batu βat͡ʃu,*puqun puku; *piliq pili; *panaq pana
+ciac1237-lande,"Cia-Cia, Lande",5,0,1,0,False,*bulu wulu; *buaq wua; *bulan wula; *bituqən wit͡ʃuko; *batu wat͡ʃu,*puqun sau
+ciac1237-lapan,"Cia-Cia, Lapandewa",5,0,4,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko; *babuy βaβi,*pusəj puhe; *piliq pili; *panaq pana; *pəñu ponu
+ciac1237-liwum,"Cia-Cia, Liwumpacu",5,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən bit͡ʃiko; *batu βat͡ʃu,*pusəj puhe; *puqun asau; *panaq pana
+ciac1237-mambu,"Cia-Cia, Mambulu",3,0,2,0,False,*bulu βulu; *buaq βua; *bulan βula,*piliq pili; *panaq pana
+ciac1237-matan,"Cia-Cia, Matanauwe",5,0,1,0,False,*bulu wulu; *buaq wua; *bulan wula; *bituqən wit͡ʃuko; *batu wat͡ʃu,*puqun sau
+ciac1237-pasar,"Cia-Cia, Pasarwajo",6,0,2,0,False,*bulu wulu; *buaq wua; *bulan wula; *bituqən wit͡ʃuko; *batu wat͡su; *babuy wawi,*panaq panaʔe; *pəñu ponu
+ciac1237-rongi,"Cia-Cia, Rongi",3,0,4,0,False,*bulu βulu; *buaq βua; *bulan βula,*pusəj puhe; *puqun sau; *piliq pili; *panaq pipana
+ciac1237-tira,"Cia-Cia, Tira",4,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko,*puqun sau; *piliq pili; *panaq pana
+ciac1237-wagol,"Cia-Cia, Wagola",5,0,4,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃuko; *batu βat͡ʃu,*pusəj puhe; *puqun puku; *piliq pili; *panaq pana
+ciac1237-wasam,"Cia-Cia, Wasambua",4,0,5,0,False,*bulu vulu; *buaq vua; *bulan vula; *babuy vavi,*pusəj puhe; *puqun asau; *piliq pili+e; *panaq pepana; *pəñu ponu
+dadu1237,Dadu'a,6,0,3,0,False,*bulan wula; *batu watu; *buaq ai_wua; *bulu wulu; *babuy wawi; *bəli weli,*puqun ai_uː; *pusəj lahmusah; *pija waʔira
+daii1240,Dai,1,0,1,0,False,*batu ˈwatʔ+on,*pija ˈirə
+dawe1237,Dawera-Daweloor,3,0,1,0,False,*bulan ˈwull+ol; *batu ˈwatək; *bulu ˈwulk+ol,*pija ˈirei
+dela1252,Dela,4,0,3,1,False,*bulan fulan; *batu fatu; *bulu fuluʔ; *babuy fafi,*puqun huːʔ; *pahuq ᵐbao; *pusəj ʔusan
+dhao1237,Dhao,2,2,2,0,False,*buaq hua; *babuy hahi,*pajay ʔare; *pahuq pao
+dobe1238,Dobel,5,0,1,0,False,*bulan ɸulan; *batu ɸatu; *bulu ɸulu+m; *babuy ɸaɸi; *bəli ɸeli,*panaq ʔa+wana
+east2462,East Masela,2,0,0,0,False,*bulan ˈvol; *bulu ˈvul,
+east2472,East Damar,4,0,1,0,False,*bulan ˈvulnɔ; *batu ˈwatu; *buaq ˈbuan; *bulu ˈvulu+m,*pija woiˈre
+elat1240,Banda,4,0,1,0,False,*bulan fulan; *batu fatu; *buaq fuan; *bulu fulu+n,*piliq ᵐbili
+ende1246,Ende,2,0,5,0,False,*babuy wawi; *batu watu,*pahuq pau; *pusəj puse; *pajay are; *panaq pana; *puqun puʔu_kad͡ʒu
+eray1237,Ili'uun,6,6,3,0,False,*bulan hulan; *batu hatu; *buaq huan; *bulu hulun; *babuy hahi; *bəli heliŋ,*puqun uːn; *pusəj kusan; *pəñu enu
+erok1237,Erokwanas,1,0,0,0,False,*batu pwat,
+funa1237,Funai Helong,4,0,3,0,False,*bulan bulan; *batu batu; *bulu bulu; *babuy bahi,*pajay ale; *pahuq makas; *pija ila
+galo1243,Galolen,5,5,1,0,False,*bulan hulan; *batu hatu; *buaq huan; *babuy hahi; *bəli helin,*pahuq aːs
+gese1240,Geser-Gorom,2,0,4,3,False,*bulan ˈulan; *batu ˈwatu,*pəñu ˈhenu; *piliq ˈhiliʔ; *punti ˈhudi; *pusəj ˈusal
+gese1240-geser,Geser,2,0,2,0,False,*bulan ulan; *batu watu,*piliq filik; *panaq fanak
+guuu1237-bombo,"Muna, Bombonawulu",2,0,1,0,False,*buaq ˈβua; *bulan ˈβula,*puqun ˈpuʔu
+guuu1237-kolow,"Muna, Kolowa",3,0,0,0,False,*bulu ˈβulu; *bulan ˈwula; *babuy ˈβeβi,
+guuu1237-lolib,Southern Muna,3,0,1,0,False,*bulu wulu; *buaq wua; *bulan wula,*puqun puʔuno sau
+guuu1237-lombe,"Muna, Lombe",1,0,0,0,False,*bulan ˈβula,
+habu1241,Habun,5,0,2,1,False,*bulan wulan; *bituqən witun; *batu watu; *buaq uan; *bulu wulun,*puqun kau; *pija hira
+idat1237,Idate,5,5,2,0,False,*bulan hula; *bituqən hitu; *batu hatu; *buaq huˈan; *bulu huˈluk,*puqun ɑi_ˈuːn; *pusəj uˈsɑr
+idat1237-cribas,Idate,5,5,2,0,False,*bulan hula; *bituqən hitu; *batu hatu; *buaq ai_huan; *bulu hulu,*pajay arek; *pija ila
+ilma1240,"Ili'uun, Ilmaumau",4,4,2,0,False,*buaq huã; *bulan hulã; *batu hatu; *bulu huluŋ,*puqun uːn; *pija haʔira
+ilpu1239,Aputai,4,0,2,0,False,*batu fatu; *buaq fuaŋ; *bulan fulan; *bulu fulun,*puqun uːn; *pija faʔira
+imro1237,Imroing,1,0,1,0,False,*bulu wul+mu_ˈrakal+mu,*pija wo+ˈiru
+indo1316-lexi,Indonesian,5,0,3,0,False,*babuy babi; *batu batu; *buaq buah; *bulan bulan; *bulu bulu,*pəñu pəɲu; *piliq pilih; *pusəj pusat
+indo1317,Bajau,4,0,0,0,False,*bulu ˈbulu; *buaq ˈbuaʔ; *bulan ˈbulaŋ; *batu ˈbatu,
+irar1238,Irarutu,0,0,1,0,False,,*punti ɸudə
+kaba1285,Moronene,4,0,0,0,False,*bulu ˈβulu; *buaq ˈβua; *batu ˈβatu; *babuy ˈβaβi,
+kaba1285-kaba,"Moronene, Kabaena",4,0,0,0,False,*bulu ˈβulu; *buaq ˈβua; *batu ˈwatu; *babuy ˈβaβi,
+kada1289,"Muna, Kadatua",2,0,1,0,False,*bulan wula; *bulu wulu,*puqun sau
+kaes1237,Kaisabu,4,0,4,0,False,*bulu βulu; *bulan βula; *batu βatu; *babuy βaβi,*pusəj puhe; *piliq pili; *panaq pepana; *pəñu ponu
+kaha1239,Tugun,4,0,1,0,False,*batu fatu; *buaq fuaŋ; *bulan fulan; *bulu fulun,*pija faʔira
+kaim1241,Kaimbulawa,4,0,5,0,False,*bulu βuluno_baɗa; *bulan βula; *batu βatu; *babuy βeβi,*pusəj puhe; *puqun sau; *piliq pili; *panaq pana; *pəñu ponuˌ_koila
+kala1394,Kalao,4,0,3,0,False,*bulu bulu; *bulan bula; *batu batu; *babuy bavu,*puqun puʔu; *piliq pili; *panaq pana
+kala1394-lambe,"Kalao, Lambego",4,0,2,0,False,*bulu bulu; *bulan ˈbula; *batu ˈbatu; *babuy ˈbavu,*piliq ˈpili; *panaq pana
+kale1247,"Pancana, Kalende",3,0,0,0,False,*bulu ˈβulu; *bulan ˈβula; *batu ˈβatu,
+kama1364-b,Kamaru 2,2,0,2,0,False,*batu batu; *babuy bawu,*puqun puʔu; *piliq pili
+kamb1299,Kambera,5,0,3,0,False,*buaq ᵐbua; *batu watu; *bulan wulaŋ; *bulu wulu; *babuy wei,*pahuq pɑu; *pija piraŋ; *pusəj puhu
+kamb1300,Kambowa,2,0,4,0,False,*bulu βulu; *bulan βula,*pusəj puhe; *puqun rapu; *piliq nepili; *pəñu ponu
+kamb1300-lagu,"Kambowa, Lagundi",2,0,1,0,False,*bulan wula; *bulu wulu,*puqun rapu
+kapo1248,"Pancana, Kapontori Soropia",4,0,2,0,False,*bulu oˈβulu; *bulan oˈβula; *batu oˈβat͡ʃu; *babuy ˈβeβi,*puqun oˈpuʔu; *pəñu ˈponu
+kato1242,"Muna, Katobengke",1,0,0,0,False,*bulan ˈβula,
+kato1242-lakar,"Muna, Lakaramba",3,0,0,0,False,*buaq vua; *bulan wula; *bulu wulu,
+keda1252,Kedang,1,0,0,0,False,*buaq wuan,
+keda1252-leuba,"Kedang, Leubatang",4,0,1,0,False,*bulan wuˈla; *buaq uan; *babuy wawi; *bəli welin,*pusəj puˈhɛː
+keda1252-leuwa,"Kedang, Léuwayang",2,0,0,0,False,*bulan u̘la_lɔjɔ; *buaq u̘an,
+kema1243,Kemak,5,5,3,0,False,*bulan hula; *bituqən hitu; *batu hatu; *buaq ʔɑi_ˈhũãn; *bulu hulur,*puqun ʔɑi_ˈpuːn; *pusəj pusˈrɑr; *pija pila
+kema1243-diir,"Kemak, Diirbati",5,5,1,0,False,*bulan hula; *bituqən hitu; *batu hatu; *buaq ai_hoaˑ; *bulu limar_huluˑ,*pija pila
+kema1243-kaila,"Kemak, Kailaku",7,4,5,0,False,*bulan hula; *bituqən itu; *batu atu; *buaq ai_huan; *bulu hulur; *babuy ahi; *bəli helin,*puqun ai_puːn; *pahuq paːs; *pusəj pusar; *pija pila; *pəñu nenuk
+kema1243-kutu,"Kemak, Kutubaba",5,5,0,0,False,*bulan hula; *bituqən hitu; *batu hatu; *buaq huaŋ; *bulu huluŋ,
+kema1243-lemi,"Kemak, Lemia",5,5,1,0,False,*bulan hula; *bituqən hitu; *batu hatu; *buaq hoaˑ; *bulu huluˑ,*pija pila
+kema1243-leol,"Kemak, Leolima",5,5,1,0,False,*bulan hula; *bituqən hitu; *batu hatu; *buaq hoaŋ; *bulu huluŋ,*pija pila
+kema1243-leos,"Kemak, Leosibe",5,3,1,0,False,*bulan hula; *bituqən itu; *batu atu; *buaq huan; *bulu hulu_kuːn,*pija hopila
+kema1243-sane,"Kemak, Saneri",4,0,1,0,False,*bulan ula; *batu at͡ʃu; *buaq uan; *bulu ulur,*pija pila
+keoo1238,"Keo, Udiworowatu",2,0,3,0,False,*babuy wawi; *batu watu,*pija pira; *pahuq pau; *pusəj puse
+keoo1238-doli,"Keo, Dolima",3,0,0,0,False,*babuy wawi; *batu watu; *bulan wula,
+keoo1238-gero,"Keo, Gero",3,0,0,0,False,*babuy wawi; *batu watu; *bulan wula,
+keoo1238-kele,"Keo, Kelewae",3,0,0,0,False,*babuy wawi; *batu watu; *bulan wula,
+keoo1238-kota,"Keo, Kota Keo",3,0,1,0,False,*batu watu; *babuy wawi; *bulan wula,*panaq pana
+keoo1238-ndor,"Keo, Ndora",3,0,0,0,False,*babuy wawi; *batu watu; *bulan wula,
+keoo1238-ute,"Keo, Ute",2,0,0,0,False,*batu watu; *babuy wawi,
+kisa1266,Kisar,2,0,1,0,False,*bulan ˈwollo; *bulu ˈwullə,*pija woˈira
+kodi1247,Kodi,3,0,1,0,False,*bulu wuːlu; *bulan wulːa; *batu waːtu,*pajay paːri
+komo1261,Komodo,3,0,7,0,False,*buaq wua; *bulan wulaŋ; *batu batu,*pija pira; *pahuq pau; *pusəj puse; *pajay pare; *panaq fana; *puqun puː; *pəñu pənu
+kona1243,"Tolaki, Konawe",4,0,1,0,False,*bulu ˈβulu; *buaq ˈβua; *bulan ʔoˈbula; *batu ʔoˈwatu,*puqun ˈpuʔu
+koto1251,Kotos Amarasi,3,0,2,0,False,*batu fatu; *buaq fua+f; *babuy fafi,*puqun hau; *pusəj usa+f
+kuli1254,Kulisusu,3,0,2,0,False,*bulu βulu; *bulan βula; *batu βat͡ʃu,*pusəj puhe; *puqun puʔu
+kumb1274,Kumbewaha,4,0,3,0,False,*bulan wula; *batu wat͡ʃu; *bulu wulu; *bituqən βit͡ʃiko,*piliq pili; *panaq pana; *pəñu ponu
+kumb1274-wakol,Wakole,4,0,4,0,False,*bulu βulu; *bulan βula; *bituqən βit͡ʃuko; *batu βat͡ʃu,*puqun puku; *piliq pili; *panaq pipana; *pəñu ponu
+kumb1274-wolow,Wolowa,4,0,3,0,False,*bulu βulu; *bulan βula; *bituqən βit͡ʃuko; *batu βat͡ʃu,*piliq pili; *panaq pepana; *pəñu ponu
+kusa1252,Kusa-Manea,3,0,1,0,False,*batu fatuk; *buaq fuaʔ; *babuy fafi,*pusəj usa+f
+laka1255,Lakalei,5,5,3,0,False,*bulan hul_ˈkai; *bituqən hitu; *batu hatuk; *buaq ˈhuɑn; *bulu hulun,*puqun ʔɑi_ˈʔuːn; *pusəj uˈsar; *pija ʔila
+laku1237,"Muna, Lakudo",1,0,1,0,False,*bulan ˈβula,*puqun ˈpuʔu
+lama1277-adona,Adonara Lamaholot,5,0,3,0,False,*bulan ˈwulɑ̃; *batu watɔ; *buaq kajo_ˈwuã; *babuy ˈwawe; *bəli ˈwelĩ,*pahuq ˈpau; *pusəj kɜˈpuhuˈrɜt; *pija ˈpira
+lama1277-baipi,"Ile Mandiri Lamaholot, Baipito",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-bama,"Ile Mandiri Lamaholot, Bama",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-belan,"Kawela Lamaholot, Belang",2,0,0,0,False,*batu wato; *buaq wua,
+lama1277-botun,"Adonara Lamaholot, Botun",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-dulhi,"Adonara Lamaholot, Dulhi",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-horow,"Adonara Lamaholot, Horowura",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-ileap,Ile Ape Lamaholot,2,0,0,0,False,*batu wato; *buaq wuan,
+lama1277-imulo,"Labalekan, Imulolo",2,0,0,0,False,*batu fator; *buaq fuak,
+lama1277-kalik,"Central Lembata, Kalikasa",5,0,4,0,False,*bulan vuˈlan; *batu vaˈtɔr; *buaq vuˈak; *babuy vavi; *bəli veˈli,*pahuq ˈpau; *pusəj kəpuˈsər; *pija ˈpira; *piliq ˈpili
+lama1277-kiwan,"Adonara Lamaholot, Kiwangona",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-lamah,"Lebatukan Lamaholot, Lamahora",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-lamak,"Adonara Lamaholot, Lamakera",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-lamal,Lamalera Lamaholot,2,0,0,0,False,*batu fato; *buaq fuã,
+lama1277-lamat,Lamatuka,1,0,0,0,False,*batu wato,
+lama1277-lerek,"Painara, Lerek",5,0,3,0,False,*bulan ˈvulan_d͡ʒe_kəˈləm; *batu ˈvator; *buaq ˈvuak; *babuy vaˈver; *bəli ˈvelin,*pahuq ˈpaor; *pusəj kəpuˈhər; *pija pira
+lama1277-lewob,Lewotobi Lamaholot,2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-lewoe,Lewo Eleng,1,0,0,0,False,*batu wato,
+lama1277-lewog,"Ile Mandiri Lamaholot, Lewolaga",1,0,0,0,False,*batu wato,
+lama1277-lewoi,"Ile Mandiri Lamaholot, Lewoingu",5,0,3,0,False,*bulan ˈwula; *batu ˈwatɔ; *buaq ˈwuaŋ; *babuy ˈwawe; *bəli ˈweliŋ,*pahuq ˈpaːu; *pusəj kəpuˈhur; *pija ˈpira
+lama1277-lewok,"Central Lembata, Lewokukun",2,0,0,0,False,*batu watoru; *buaq wuak,
+lama1277-lewom,"Ile Mandiri Lamaholot, Lewolema",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-lewop,"Labalekan, Lewopenutu",2,0,0,0,False,*batu fatoru; *buaq fuak,
+lama1277-lewot,"Labalekan, Lewotala",1,0,0,0,False,*buaq uak,
+lama1277-lewuk,"Central Lembata, Lewuka",2,0,0,0,False,*batu wator; *buaq wuak,
+lama1277-merde,"Lebatukan Lamaholot, Merdeka",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-minga,Mingar,2,0,0,0,False,*batu wato; *buaq fuak,
+lama1277-mulan,Mulan Lamaholot,1,0,0,0,False,*batu wato,
+lama1277-paina,Painara,2,0,0,0,False,*batu wator; *buaq wuakən,
+lama1277-pukau,Pukaunu Lamaholot,1,0,0,0,False,*batu wato,
+lama1277-ritae,"Ile Mandiri Lamaholot, Ritaebang",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-tanju,"Ile Mandiri Lamaholot, Tanjung",2,0,0,0,False,*batu wato; *buaq wua,
+lama1277-waiba,"Ile Mandiri Lamaholot, Waibalun",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-waiwa,"Adonara Lamaholot, Waiwadan",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-watan,"Adonara Lamaholot, Watan",2,0,0,0,False,*batu wato; *buaq wuã,
+lama1277-wuake,"Kawela Lamaholot, Wuakerong",2,0,0,0,False,*batu wato; *buaq wuã,
+lamb1273,Lamboya,3,0,3,0,False,*bulan ˈwula; *batu ˈwaːtu; *bulu ˈwulu,*puqun puː; *pajay ˈpaːre; *pija ˈpira
+lasa1237,Lasalimu,2,0,4,0,False,*bulu βulu; *babuy βaβi,*puqun kau; *piliq pili; *panaq pana; *pəñu ponu
+liab1237,Liabuku,3,0,1,0,False,*bulan wula; *batu wat͡ʃu; *bulu wula_mohaᵑku,*puqun hapu
+lioo1240,Lio,0,0,5,0,False,,*pahuq pau; *pusəj puse; *pajay pare; *piliq pili; *puqun puʔu_kad͡ʒu
+lole1239,Lole,0,0,3,2,False,,*pahuq ᵐbao; *pusəj huse; *pija hiɗa
+luan1264,Luang,2,0,2,0,False,*bulan ˈwollə; *batu ˈwatu,*punti ˈudi; *pija woˈirə
+mamb1306,"Southern Mambae, Ainaro",5,5,2,0,False,*bulan hulˈkai; *bituqən hiːt; *batu haːt; *buaq hua; *bulu hulu,*pusəj pusaʔ; *pija piːl
+mamb1306-Caile,"Central Mambae, Aileu Vila",6,6,0,0,False,*bulan hula; *bituqən hiut+a; *batu haut+a; *buaq ai_hua+n; *bulu hulu+n; *babuy haih+a,
+mamb1306-Chatu,"Central Mambae, Hatu-Builico",5,5,0,0,False,*bulan hula; *batu haut+a; *buaq ai_hua+n; *bulu hulu+n; *babuy haih+a,
+mamb1306-Claul,"Central Mambae, Laulara",6,6,0,0,False,*bulan hula; *bituqən hiut+a; *batu haut+a; *buaq ai_hua+n; *bulu hulu+n; *babuy haih+a,
+mamb1306-Cliqu,"Central Mambae, Liquidoe",6,6,0,0,False,*bulan hula; *bituqən hiut+a; *batu haut+a; *buaq ai_hua+n; *bulu hulu+n; *babuy haɛh+a,
+mamb1306-NWbar,"Northwest Mambae, Barzatete",5,5,0,0,False,*bulan hula; *bituqən hito; *batu hato; *buaq ai_hua+n; *bulu hulu+n,
+mamb1306-NWhat,"Northwest Mambae, Hatulia",5,5,0,0,False,*bulan hula; *bituqən hito; *batu hato; *buaq ai_hua+n; *bulu hulu+n,
+mamb1306-NWrai,"Northwest Mambae, Railaco",5,5,0,0,False,*bulan hula; *bituqən hiut+a; *batu hato; *buaq ai_hua+n; *bulu hulu+n,
+mamb1306-Sbeta,"South Mambae, Betano",5,5,0,0,False,*bituqən hiːt; *batu haːt; *buaq ai_hua; *bulu hulu; *babuy haɛh,
+mamb1306-Slete,"South Mambae, Letefoho",6,6,1,0,False,*bulan hulai; *bituqən hiut; *batu haut; *buaq ai_hua; *bulu hulu; *babuy haɛh,*puqun ai_fuː
+mamb1306-Sudo,"South Mambae, Hatu-Udo",6,6,0,0,False,*bulan hulai; *bituqən hiːt; *batu haːt; *buaq ai_hua; *bulu hulu; *babuy hae,
+mang1405,Manggarai,0,0,4,0,False,,*pahuq pau; *panaq pana; *puqun puʔu; *pəñu pənu
+mano1275,Manombai,3,0,0,0,False,*bulan βulan; *batu βatu; *babuy βaβu,
+masi1266,Masiwang,4,4,2,1,False,*bulan hulan; *batu hati; *buaq huan; *bulu hulhulin,*piliq pili; *panaq hana
+masi1269,"Cia-Cia, Masiri",4,0,3,0,False,*bulu βulu; *buaq βua; *bulan βula; *babuy βaβi,*piliq pili; *panaq pepana; *pəñu ponu
+mawa1264,"Muna, Mawasangka",1,0,1,0,False,*bulan ˈβula,*puqun ˈpuʔu
+mawa1264-masil,"Muna, Wasilomata",3,0,0,0,False,*bulu ˈβulu; *buaq ˈβua; *bulan ˈβula,
+meko1237,"Tolaki, Mekongga",4,0,1,0,False,*bulu ˈβulu; *buaq ˈβua; *bulan ʔoˈbula; *batu ʔoˈwatu,*puqun ˈpuʔu
+midi1237,Midiki,4,0,2,2,False,*bulan wula; *batu watu; *buaq wua; *bulu wulu,*punti hudi; *pija kaihira
+nage1237,"Nage, East",0,0,3,0,False,,*pahuq ˈpau; *pusəj ˈpuse; *puqun ˌpuʔu_ˈkat͡ʃu
+naue1237,Naueti,4,0,4,3,False,*buaq wua; *batu watu; *bulan wula; *bulu wulu,*pahuq hau; *punti hudi; *pija kaihira; *pusəj wusa
+ngad1267,Ngadha,5,0,4,0,False,*buaq vua; *bulan vula; *babuy vavi; *bəli vəli; *batu vatu,*pahuq pau; *pusəj puse; *pajay pare; *puqun puʔu_kad͡zu
+ngao1245-oja,"Nga'o, Oja",0,0,2,0,False,,*pahuq ˈpau; *pusəj ˈpuse
+ngao1245-watum,"Nga'o, Watumite",0,0,2,0,False,,*pahuq ˈpau; *pusəj ˈpuse
+nila1244,Nila,4,2,1,0,False,*bulan ˈhulna; *batu ˈhatu; *buaq m̩ˈfua; *bulu ˈfulru,*pija ˈira
+nort2860,North Babar,0,0,2,0,False,,*punti ˈudvi+ja; *pija ˈire
+nucl1574,Kioko,2,0,1,0,False,*bulan wula; *bulu vulu,*puqun puʔu
+nucl1574-boneg,"Kioko, Bonegunu",4,0,2,0,False,*bulu βulu_moxuna; *bulan βula; *batu βat͡ʃu; *babuy βeβi,*puqun puʔu; *pəñu ponu
+nucl1577,Laiyolo,4,0,1,0,False,*bulu bulu; *bulan bula; *batu batu; *babuy bafu,*piliq pili
+onin1245,Onin,1,0,2,0,False,*batu ˈpati,*pija ˈfiras; *panaq a+fana
+p-aust1307-abvd,proto-AN-ABVD,4,0,2,0,False,*bulan bulalʲ; *bituqən bituqən; *batu batu; *buaq buaq,*piliq piliq; *panaq panaq
+p-cent2245-abvd,proto-Central-MP-ABVD,5,0,2,0,False,*bulan bulan; *bituqən bituqən; *batu batu; *buaq buaq; *bulu bulu,*piliq piliq; *panaq panaq
+p-mala1545-abvd,proto-MP-ABVD,5,0,2,0,False,*bulan bulan; *bituqən bituqən; *batu batu; *buaq buaq; *bulu bulu,*piliq piliq; *panaq panaq
+p-mala1545-acd,proto-MP-ACD,7,0,4,0,False,*bulan bulan; *bituqən bituqən; *batu batu; *buaq buaq; *bulu bulu; *babuy babuj; *bəli bəli,*punti punti; *pusəj puʃəgʲ; *pəñu pəɲu; *piliq piliq
+palu1252,Palu'e,0,0,1,0,False,,*puqun kad͡ʒu_ɓuʔun
+panc1247-kaken,"Pancana, Kakenauwe",3,0,1,0,False,*bulan ˈβula; *batu ˈβat͡ʃu; *bulu ˈβulu,*puqun ˈfuː
+panc1247-kampe,"Pancana, Kampeonaho",3,0,1,0,False,*bulu wulu; *bulan wula; *batu watu,*puqun puʔu
+panc1247-labun,"Pancana, Labundoua",2,0,1,0,False,*bulu wulu; *bulan wula,*puqun puʔu
+panc1247-lambu,"Pancana, Lambusango",2,0,1,0,False,*bulan ˈβula; *batu ˈβatu,*puqun puː
+panc1247-lawel,"Pancana, Lawele",3,0,3,0,False,*bulan βula; *batu βatu; *babuy βeβi,*piliq mepili; *panaq pana; *pəñu ponu
+panc1247-palow,"Pancana, Palowata",3,0,0,0,False,*bulu ˈβulu; *bulan ˈwula; *batu ŭˈat͡ʃu,
+panc1247-todan,"Pancana, Todanga",2,0,1,0,False,*bulu wulu; *bulan wula,*puqun puʔu
+panc1247-wasua,"Pancana, Wasuamba",4,0,1,0,False,*bulu wulu; *bulan wula; *bituqən wituʔo; *batu watu,*puqun puʔu
+panc1247-watum,"Pancana, Watumotobe",3,0,1,0,False,*bulu wulu; *bulan wula; *batu wat͡ʃu,*puqun puʔu
+pati1239,Patipi,3,0,2,0,False,*batu ˈbati; *buaq ˈbuan; *babuy kwaiˈkɛni,*punti ˈɸudi; *panaq ˈɸana
+remb1250,Rembong,5,0,3,0,False,*bulan bulan; *batu watu; *buaq wuaʔ; *bulu wulu; *babuy wawi,*pahuq pauʔ; *pija pid͡za; *piliq piliʔ
+ring1244,Rikou,5,0,1,1,False,*bulan bulaʔ; *batu batu; *buaq boaʔ; *babuy bafi; *bəli beli,*puqun ai+huːʔ
+rois1241,Ro'is Amarasi,3,0,2,0,False,*batu fatu; *buaq fuaʔ; *babuy fafi,*puqun hau; *pusəj usu+f
+roma1332,Roma,3,0,1,0,False,*bulan ˈwulan; *batu ˈwatu; *bulu ˈwullu,*pija woˈʔira
+rong1269,Rongga,3,0,4,0,False,*bulan wula; *babuy wawi; *batu watu,*pahuq pau; *pusəj puse; *pajay pare; *puqun puʔu
+rumb1240,"Moronene, Rumbia",4,0,0,0,False,*bulu ˈwulu; *buaq ˈβua; *batu ˈwatu; *babuy ˈβaβi,
+samp1253-buka,"Cia-Cia, Buka",3,0,1,0,False,*buaq wua; *bulan wula; *bulu wulu,*puqun puku
+samp1253-mambu,"Cia-Cia, Mambulu",4,0,0,0,False,*bulu ˈβulu; *buaq ˈβua; *bulan ˈβula; *babuy ˈβaβi,
+sawa1247,Sawai,0,0,1,0,False,,*piliq pili
+seba1248,"Hawu, Seba",1,0,1,0,False,*babuy vavi,*pajay ʔare
+seka1247,Sekar,1,0,3,0,False,*batu ˈbati,*punti ˈfudi; *pija ˈfiras; *panaq a+fanak
+seri1255,Serili,2,0,0,0,False,*bulan ˈbol+ɛ; *bulu ˈbul,
+seru1245,Serua,4,0,1,0,False,*bulan ˈwulna; *batu ˈwatu; *buaq n̩ˈwua; *bulu ˈwulu,*pija ˈira
+seti1246,Seti,2,0,1,1,False,*batu fatwa; *bulu fulʔa,*panaq hana
+sika1262-hewa,"Sika, Hewa",0,0,4,0,False,,*pahuq pau; *pusəj puhɛr; *pija pira; *panaq pana
+sika1262-maume,"Sika, Maumere",2,0,0,0,False,*batu vat̪u; *buaq vuan,
+sika1262-tanai,"Sika, Tana Ai",6,0,3,0,False,*bulan βula+n; *batu βatu; *buaq βua+ŋ; *bulu ʔraha+ŋ_βulu+ŋ; *babuy βaβi; *bəli βeli+ŋ,*pajay pare; *pusəj puhe; *pija pira
+siom1237,"Muna, Siompu",2,0,0,0,False,*bulu ˈβulu; *bulan ˈβula,
+siom1237-molon,"Muna, Siompu Molona",1,0,1,0,False,*bulan ˈβula,*puqun ˈsau
+soaa1237,So'a,1,1,3,0,False,*babuy ˈhaʔe,*pahuq ˈpau; *piliq ˈpili; *puqun ˌpuʔu_ˈkazu
+sout2883,"Southeast Babar, Kokwari",2,0,0,0,False,*bulan ˈwol+ol; *bulu ˈwul,
+sout2883-letwu,"Southeast Babar, Letwurung",1,0,0,0,False,*bulan wol,
+stan1308,Muna,2,0,2,0,False,*bulu wulu; *bulan wula,*pusəj puhe; *panaq aepana
+taki1249,"Cia-Cia, Takimpo",5,0,4,0,False,*bulu βulu; *buaq βua; *bulan βula; *bituqən βit͡ʃiko; *batu βat͡ʃu,*pusəj puhe; *puqun sau; *piliq pili; *panaq pipana
+tela1241,Tela-Masbuar,0,0,1,0,False,,*pija wɔˈiri
+term1237,Termanu,6,0,3,2,False,*bulan bula+k; *batu batu; *buaq boa+k; *bulu ao_bulu; *babuy bafi; *bəli beli+n,*punti huni; *pusəj use+k; *pija deu_beː_hida
+tetu1245-suai,"Tetun, Suai",2,0,7,7,False,*buaq ʔaiˈfuaŋ; *babuy ˈfahi,*puqun ʔai_ˈhun; *pajay hare_ˈʔoan; *punti ˈhudi; *pahuq ˈhaːs; *pusəj ˈhusar; *pija ˈhira; *piliq ˈhili
+tetu1246,Tetun Dili,5,0,3,3,False,*bulan fulɑn; *bituqən fitun; *batu faˈtuk; *buaq fuɑn; *bulu fulun,*puqun ʔɑi_ˈhuːn; *pusəj husɑr; *pija hira
+teun1241,Teun,3,0,0,0,False,*bulan ˈfula; *buaq n̩ˈfua; *bulu ˈfuli,
+tiii1241,Tii,0,0,3,3,False,,*puqun huː; *pusəj huse; *pija hiɗa
+tome1238,"Tukang Besi, Tomea",3,0,1,1,False,*bituqən ɸituʔo; *batu ɸatu; *bulu βulu,*puqun huʔu
+tuku1254,Tokodede,4,4,3,0,False,*bulan hula; *bituqən hitu; *batu hatu; *bulu hulu,*puqun kɑi_ˈpuː; *pusəj kuˈpusa; *pija piːl
+uhak1237,Perai,4,0,1,0,False,*batu fatu; *buaq fuaŋ; *bulan fulaŋ; *bulu fuluŋ,*pija faʔira
+urua1244,Uruangnirin,1,0,2,0,False,*batu ˈpatin,*pija ˈfira; *pusəj ˈfusal
+wabu1242,"Cia-Cia, Wabula",6,0,3,0,False,*bulu wulu; *buaq wua; *bulan wula; *bituqən wit͡ʃuko; *batu wat͡ʃu; *babuy wawi,*piliq pili; *panaq panaʔe; *pusəj puhe
+waer1237,Waerana,5,0,3,0,False,*bulan wulan; *batu watu; *buaq wuaʔ; *bulu wulu; *babuy wawi,*puqun puʔun; *pahuq pau; *pusəj pusor
+waim1252,Waima'a,4,0,5,5,False,*bulan wulo; *batu watu; *bulu wulu; *babuy wau,*punti hudi; *pahuq hau; *pusəj huso; *pija hire; *panaq hana
+wali1265,"Cia-Cia, Wali",5,0,4,0,False,*bulu βuluno_mata; *buaq βua; *bulan βula; *bituqən βit͡ʃuko; *babuy βaβi,*puqun pukuno_sau; *piliq pili; *panaq pana; *pəñu ponu
+wanc1238,"Tukang Besi, Wanci",2,0,1,1,False,*batu βatu; *bulu βulu,*puqun huʔu
+watu1247,Watubela,2,0,1,0,False,*bulan ulan; *batu watu,*panaq fanak
+west2547-mahein,"Welaun, Mahein",5,0,3,3,False,*bulan fulan; *bituqən fitun; *batu fatu; *buaq ai_fua+n; *bulu fulu+n,*pajay hare; *punti hudi; *pija hira
+west2547-welaun,Welaun,7,0,7,6,False,*bulan fulan; *bituqən fitun; *batu fatu; *buaq ai_fuan; *bulu fulun; *babuy fahi; *bəli folin,*puqun ai_huːn; *pajay hare; *punti hudi; *pusəj husaraːt; *pija hira; *pəñu nenuk; *piliq hili
+west2548,West Damar,3,0,0,0,False,*bulan uˈlonni; *batu ˈwoth+o; *bulu wul+ˈwulh+a,
+weta1243,Wetan,7,0,3,0,False,*bulan wolla; *bituqən witiona; *batu wati; *buaq woa; *bulu wuli; *babuy wawi; *bəli weli,*punti udi; *pija woira; *pəñu eni
+woli1241,Wolio,0,0,4,0,False,,*puqun puː; *pusəj puse; *pəñu ponu; *panaq pe+pana
+woli1241-baadi,"Wolio, Baadia",2,0,5,0,False,*bulu bulu; *bulan bula,*pusəj puse; *puqun puː; *piliq pili; *panaq pana; *pəñu ponu
+woli1241-bauba,"Wolio, Baubau",4,0,2,0,False,*bulu ˈbulu; *bulan ˈbula; *batu ˈbatu; *babuy ˈbawu,*puqun puːna_ˈkau; *pəñu ˈponu
+woli1241-betom,"Wolio, Betoambari",3,0,1,0,False,*bulan bula; *batu batu; *bulu bulu,*puqun puː
+woli1241-bone,"Wolio, Bone-Bone",2,0,5,0,False,*bulu bulu; *bulan bula,*pusəj puse; *puqun puː; *piliq pili; *panaq pana; *pəñu ponu
+woli1241-talag,"Wolio, Talaga",2,0,4,0,False,*bulu bulu; *bulan bula,*pusəj puse; *puqun puːna_kau; *piliq piliˌ_meᵐpili; *pəñu ponu
+wotu1240,Wotu,4,0,0,0,False,*bulu bulu; *bulan bula; *batu batu; *babuy bau,
+wotu1240-bawal,"Wotu, Bawalipu",3,0,0,0,False,*bulu buluʔ; *bulan bula; *batu batu,

@@ -1,0 +1,112 @@
+{
+ "varieties": 265,
+ "b_h_in_two_words": 28,
+ "p_h_in_two_words": 12,
+ "both": [],
+ "test4_split_groups": {
+  "observed_km": 41.1,
+  "null_mean_km": 55.6,
+  "ways": 240,
+  "p": 0.0708
+ },
+ "test5_mambae": {
+  "observed_km": 25.8,
+  "null_mean_km": 31.9,
+  "ways": 252,
+  "p": 0.0873,
+  "km": {
+   "Slete": [
+    10.5,
+    "f"
+   ],
+   "Sbeta": [
+    20.1,
+    "p"
+   ],
+   "Chatu": [
+    21.0,
+    "f"
+   ],
+   "Cliqu": [
+    24.4,
+    "f"
+   ],
+   "Sudo": [
+    25.6,
+    "p"
+   ],
+   "Caile": [
+    32.6,
+    "f"
+   ],
+   "Claul": [
+    40.4,
+    "f"
+   ],
+   "NWrai": [
+    43.7,
+    "p"
+   ],
+   "NWhat": [
+    46.8,
+    "p"
+   ],
+   "NWbar": [
+    54.3,
+    "p"
+   ]
+  }
+ },
+ "test5_with_ainaro": {
+  "observed_km": 25.8,
+  "null_mean_km": 31.4,
+  "ways": 462,
+  "p": 0.1104,
+  "km": {
+   "Slete": [
+    10.5,
+    "f"
+   ],
+   "Sbeta": [
+    20.1,
+    "p"
+   ],
+   "Chatu": [
+    21.0,
+    "f"
+   ],
+   "Cliqu": [
+    24.4,
+    "f"
+   ],
+   "Sudo": [
+    25.6,
+    "p"
+   ],
+   "Ainaro": [
+    26.0,
+    "p"
+   ],
+   "Caile": [
+    32.6,
+    "f"
+   ],
+   "Claul": [
+    40.4,
+    "f"
+   ],
+   "NWrai": [
+    43.7,
+    "p"
+   ],
+   "NWhat": [
+    46.8,
+    "p"
+   ],
+   "NWbar": [
+    54.3,
+    "p"
+   ]
+  }
+ }
+}
