@@ -16,6 +16,8 @@ Committed on 25 December 2026. E74 (test 1) suggested this from LexiRumah and th
 
 *Added after reading Hinton 2000, Edwards 2021 and ten school books, which gave fewer than five words that can be judged, and before reading the Galoli words of the next sources:* Hull 2006 (Timorese plant names), and any older printed list that can be found.
 
+*Added on 25 December 2026, after the first result below and before any Galoli word of it was read:* da Silva 1903, *Catecismo da doutrina christã em Portuguez e Galoli* (Macau: Noronha; 288 pages, HathiTrust record 100502125, full view). It is a bilingual text, so it has two extra rules. (1) A word's meaning comes from the Portuguese text beside it, not from its likeness to a reconstructed form. (2) Words are looked for by meaning, and every one found is reported, with or without *h*: fire, grandparent or lord (\*əmpu), choose, dream, navel, fold, plant, extinguish, turn, return, strike, squeeze, board, roof, sew, rice plant, ray, sibling-in-law, heart. Any other inherited \*p word met on the way is judged by the same rules. The causative prefix \*pa- is reported apart and not counted as a word. The counts and thresholds do not change.
+
 **Counting.** Every word that continues a PMP word with \*p at the start or between vowels, checked in the *Austronesian Comparative Dictionary*. The five words of E74 (*aur, miis, niʔi, aas, elun*) and *ʔun* are not counted again. Numerals, 'how much' and 'when' are not counted. A word with *h* that is the same as the Tetun word is set aside as a possible loan and listed. A word whose \*p follows \*ma- is set aside, since \*map > *b* there.
 
 **Predictions.**
