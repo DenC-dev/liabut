@@ -1174,6 +1174,19 @@ Full account: `results/literature/e73_welaun_loans.md`. Rules were committed bef
 - **One marker failed.** The rules took *o* for \*ə as a sign of a native word, but Tetun has it too, so it was dropped.
 - **Two Idaté words.** 'Swim' is *nani* in one pair of sources and *namuʔa* or *mua* in Klamer and Alcantara (2015: 143). Without it the \*ŋ count is 3 of 3, and no reading changes. 'Soul' is *sumalar* (Alcantara 2015: 142), with *l* for \*ŋ, and counts for neither side.
 
+## Twentieth round: looking for something new (Addenda 31 to 34)
+
+Four claims were tested, each with its rules committed first. None places Lakalei and Idaté, and C1 stays unresolved.
+
+| Test | Claim | Result |
+|---|---|---|
+| [E74](literature/e74_labial_chain.md) | \*b became *h* only where \*p had not | **Dropped.** Makuva has *h* for both, as van Engelenhoven (2009) says |
+| [E75](literature/e75_neighbours.md) | Galoli is the closest language in sound changes | **Not shown.** It ranks sixth or seventh; no language stands out |
+| [E76](literature/e76_shared_words.md) | Lakalei and Idaté share at least five words found nowhere else | **Dropped.** Three, of which one at most is a real innovation |
+| [E77](literature/e77_galoli.md) | Galoli lost \*p, and the *h* of its numerals is a prefix | **Supported proposal.** Seven words of seven agree, but only two are new, and the rule asked for five |
+
+E77 appears to be new. If right, Galoli has the same two labial changes as Lakalei and Idaté (\*p lost, \*b > *h*), and the loss of \*p runs through all of Wetar-Atauro.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
@@ -1220,6 +1233,7 @@ Full account: `results/literature/e73_welaun_loans.md`. Rules were committed bef
 - Gomes, Sibylle M. et al. 2015. Human settlement history between Sunda and Sahul: a focus on East Timor (Timor-Leste) and the Pleistocenic mtDNA diversity. *BMC Genomics* 16: 70.
 - Greksáková, Zuzana. 2018. *Tetun in Timor-Leste: the role of language contact in its development*. PhD thesis, Universidade de Coimbra.
 - Grimes, Charles E. and Owen Edwards. 2026. *The Austronesian languages of eastern Indonesia and Timor-Leste*. Berlin: Language Science Press.
+- Hinton, Bryan. 2000. The languages of Wetar: recent survey results and word lists, with notes on Tugun grammar. In Charles E. Grimes (ed.), *Spices from the East*, 105–129. Canberra: Pacific Linguistics. doi:10.15144/PL-503.105.
 - Hull, Geoffrey. 1998. The basic lexical affinities of Timor's Austronesian languages: a preliminary investigation. *Studies in Languages and Cultures of East Timor* 1.
 - Hull, Geoffrey. 1998. The languages of Timor 1772–1997: a literature review. *Studies in Languages and Cultures of East Timor* 1: 1–38.
 - Hull, Geoffrey. 2001a. O mapa linguístico de Timor Leste: uma orientação dialectológica. *Studies in Languages and Cultures of East Timor* 4: 1–19.
