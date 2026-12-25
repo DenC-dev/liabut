@@ -12,6 +12,8 @@ Committed on 25 December 2026. E74 (test 1) suggested this from LexiRumah and th
 
 **Sources.** Those that can be reached of: da Silva 1900 (grammar) and 1905 (dictionary), Hull et al. 2003, Capell 1944, Hinton 2000 (the Talur list), school books in Galoli.
 
+*Added on 25 December 2026, before its Galoli words were read:* Edwards 2021 (*Rote-Meto Comparative Dictionary*), which quotes Galoli words from an unpublished dictionary by Cristo Rei and Donohue (2012, 1,128 headwords). Only its table 3.18 had been seen. LexiRumah's list is by the same two authors, so these are new words but not independent witnesses.
+
 **Counting.** Every word that continues a PMP word with \*p at the start or between vowels, checked in the *Austronesian Comparative Dictionary*. The five words of E74 (*aur, miis, niʔi, aas, elun*) and *ʔun* are not counted again. Numerals, 'how much' and 'when' are not counted. A word with *h* that is the same as the Tetun word is set aside as a possible loan and listed. A word whose \*p follows \*ma- is set aside, since \*map > *b* there.
 
 **Predictions.**
