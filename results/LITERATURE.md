@@ -1183,7 +1183,7 @@ Four claims were tested, each with its rules committed first. None places Lakale
 | [E74](literature/e74_labial_chain.md) | \*b became *h* only where \*p had not | **Dropped.** Makuva has *h* for both, as van Engelenhoven (2009) says |
 | [E75](literature/e75_neighbours.md) | Galoli is the closest language in sound changes | **Not shown.** It ranks sixth or seventh; no language stands out |
 | [E76](literature/e76_shared_words.md) | Lakalei and Idaté share at least five words found nowhere else | **Dropped.** Three, of which one at most is a real innovation |
-| [E77](literature/e77_galoli.md) | Galoli lost \*p, and the *h* of its numerals is a prefix | **Supported proposal.** Seven words of seven agree, but only two are new, and the rule asked for five |
+| [E77](literature/e77_galoli.md) | Galoli lost \*p, and the *h* of its numerals is a prefix | **Supported proposal.** Eight words agree, but only three are new, and the rule asked for five. *Hihir* 'choose' may count against it. In a 1903 Galoli text the *h* is gone where the prefix is: *ihito* 7, *ito nulo* 70 |
 
 E77 appears to be new. If right, Galoli has the same two labial changes as Lakalei and Idaté (\*p lost, \*b > *h*), and the loss of \*p runs through all of Wetar-Atauro.
 
@@ -1220,7 +1220,7 @@ E77 appears to be new. If right, Galoli has the same two labial changes as Lakal
 - Bracks, Christoph and Owen Edwards. 2026. The languages of Atauro Island. *Oceanic Linguistics* 65(1): 94–128.
 - dos Santos, Hercu Pereira. 2006. *Dialetu idaté*. Undergraduate thesis, Universidade Timor Lorosa’e.
 - Ferreira, Luísa. 2005. *Ma Ta Su’ar Idate, Mai Ita Koalia Idate*. Timor Loro Sa’e-Nippon Culture Center.
-- Capell, Arthur. 1944. Peoples and languages of Timor. *Oceania* 14(4): 311–337.
+- Capell, Arthur. 1944. Peoples and languages of Timor. *Oceania* 14(4): 311–337; 15(1): 19–48.
 - Carvalho (2001), as cited in J. Fogaça (2015); not seen.
 - Donohue, Mark and Charles E. Grimes. 2008. Yet more on the position of the languages of eastern Indonesia and East Timor. *Oceanic Linguistics* 47(1): 114–158.
 - de Jesus, Gabriel and Sérgio Nunes. 2024. Data collection pipeline for low-resource languages: a case study on constructing a Tetun text corpus. *LREC-COLING 2024*, 4368–4380.
@@ -1251,6 +1251,7 @@ E77 appears to be new. If right, Galoli has the same two labial changes as Lakal
 - Schapper, Antoinette and Erik Zobel. 2024. Languages of Timor and southern Maluku. In *The Oxford Guide to the Malayo-Polynesian Languages of Southeast Asia*, chapter 35. Oxford: Oxford University Press.
 - Usher, Timothy and Antoinette Schapper. 2022. The Greater West Bomberai language family. *Oceanic Linguistics* 61(1): 469–527. doi:10.1353/ol.2022.0004.
 - Schapper, Antoinette. 2020. The origins of isolating word structure in eastern Timor. In David Gil and Antoinette Schapper (eds.), *Austronesian undressed*, 391–446. Amsterdam: Benjamins.
+- Silva, Manuel Maria Alves da. 1903. *Catecismo da doutrina christã em Portuguez e Galoli*. Macau: Noronha. HathiTrust, hvd.hnjmcs.
 - Souto, Luis et al. 2006. Y-STR haplotype diversity in distinct linguistic groups from East Timor. *American Journal of Human Biology* 18(5): 691–701.
 - Tumonggor, Meryanne K. et al. 2014. Isolation, contact and social behavior shaped genetic diversity in West Timor. *Journal of Human Genetics* 59(9): 494–503.
 - Wichmann, Søren, Eric W. Holman and Cecil H. Brown (eds.). ASJP Database, v21 (CLDF release v21.1, github.com/lexibank/asjp).
