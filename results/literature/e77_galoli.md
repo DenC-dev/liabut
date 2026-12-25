@@ -26,6 +26,8 @@ Committed on 25 December 2026. E74 (test 1) suggested this from LexiRumah and th
 2. The *h* of numerals stands only before a root that begins with a vowel once \*p or \*w is gone (4, 7, 8), and never in 2, 3, 5, 6 and 9.
 3. 'Eight', which never had \*p, has *h* in at least one source independent of LexiRumah.
 
+**Prediction 4, added on 25 December 2026 after reading about 30 pages of da Silva 1903, before looking up the words it is about.** 'Thirty' there is *telo nulo* (p. 35), without the prefix of *itelo* 'three', and 'forty' is *áate nulo* (pp. 13, 281), without *h*. 'Forty' suggested the prediction and does not count. If the *h* is part of the prefix, 'seventy' and 'eighty' have no *h* either (*itu nulo*, *ao nulo* or the like), and nor do 'four', 'seven' and 'eight times' (*nahite na-*, as in *narua* 'twice', *natelo* 'three times'). If the *h* belongs to the root, 'seventy' is *hitu nulo* and H is wrong about 'seven'. Prediction 4 stands beside the verdict below and does not replace the count of five words.
+
 **Verdict.** *H holds* if all three are met. *Not tested* if fewer than five new words can be judged. Otherwise it is dropped.
 
 ## Result, after the rules
