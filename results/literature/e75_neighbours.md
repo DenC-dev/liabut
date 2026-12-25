@@ -17,3 +17,15 @@ Committed on 25 December 2026, after E74 was dropped. This is the fourth idea tr
 - **Verdict.** *Closest*: Galoli ranks first in at least 95% of resamplings for Lakalei and for both Idaté lists. *Closest for one language only*, if so. Otherwise *not shown*.
 - **Two checks, which can only weaken the verdict.** (a) Without \*p and \*b, which suggested H. (b) Without words where the Lakalei or Idaté form is nearly the same as Tetun (normalized distance at most 0.2), which may be loans. If Galoli is not first in the point estimate of a check, the claim is limited to what remains.
 - **What this cannot show.** Closeness is not descent. Idaté borders Galoli, so contact is as good an explanation. C1 stays **unresolved**.
+
+## Result, after the rules
+
+**Not shown.** Galoli ranks sixth or seventh, not first, and is first in 2 to 4% of resamplings.
+
+| List | Best | Second | Galoli |
+|---|---|---|---|
+| Lakalei | Mambae 20 of 26 (first in 45%) | Iliʔuun 12 of 17 (first in 18%) | Galoli 12 of 19 (first in 4%), rank 6 |
+| Idaté (Klamer) | Mambae 15 of 24 (first in 28%) | Iliʔuun 11 of 18 (first in 29%) | Galoli 9 of 19 (first in 2%), rank 7 |
+| Idaté (Cribas) | Iliʔuun 11 of 15 (first in 44%) | Mambae 15 of 22 (first in 17%) | Galoli 10 of 17 (first in 3%), rank 7 |
+
+No language reaches 95% for any list, so no other language can be named closest either. Mambae, Kemak and Iliʔuun, which belong to different groups, are all near the top. In check (a) Galoli has fewer than 15 votes. Check (b) leaves Lakalei with too few votes for any language, and Idaté with two or three. The likeness to Galoli seen beforehand rests on a few sounds (\*p, \*b, \*j), and counting all changed consonants does not bear it out.
