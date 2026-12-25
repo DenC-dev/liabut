@@ -32,3 +32,9 @@ Committed on 25 December 2026, after E74 and E75 failed. This is the fifth idea 
 - Otherwise it is dropped.
 
 **What this cannot show.** Lakalei and Idaté are neighbors, so one may have borrowed from the other. A word may also be old and lost elsewhere, or present in a language with a short list. The result says nothing about where the pair belongs. C1 stays **unresolved**.
+
+## Result, after the rules
+
+**Dropped.** The pair shares 236 concepts, and step 1 finds only three words that no other language has: *wai ahuk* 'ash', *nain* 'person' and *loosa* 'why'. That is more than chance (mean 0.1, at most 2 in 1,000 shuffles), but too few for the claim, and only *loosa* could survive step 2: 'ash' is 'fire' plus the ordinary word for ash, and *nain* is also Tetun, 'owner'. By this count the pair ranks 21st of 447. Files: `e76_candidates.csv`, `e76_pairs.csv`.
+
+So the pair rests on shared sound changes, not on words of its own.
